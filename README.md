@@ -34,9 +34,6 @@ Editor de vídeo leve e gratuito para Windows, da 1Byte Labs.
 ![Configurações da IA: funciona só no seu computador.](./assets/ia.png)
 *Configurações da IA: funciona só no seu computador.*
 
-![Configurações gerais.](./assets/configuracoes.png)
-*Configurações gerais.*
-
 ## Requisitos
 Windows 10 ou 11, 64 bits.
 
