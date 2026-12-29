@@ -3814,7 +3814,9 @@ function homeRender(){
       const r=b.getBoundingClientRect(),m=document.createElement('div');m.className='hmenu';m.style.left=Math.min(r.left,innerWidth-190)+'px';m.style.top=(r.bottom+4)+'px';
       m.innerHTML=tr?`<div data-pa="restore" data-id="${id}">${I18N.tr('Restaurar')}</div><div class="dg" data-pa="del" data-id="${id}">${I18N.tr('Excluir definitivamente')}</div>`
         :`<div data-pa="open" data-id="${id}">${I18N.tr('Abrir')}</div><div data-pa="ren" data-id="${id}">${I18N.tr('Renomear')}</div><div data-pa="dup" data-id="${id}">${I18N.tr('Duplicar')}</div><div class="dg" data-pa="trash" data-id="${id}">${I18N.tr('Excluir')}</div>`;
-      document.body.appendChild(m);return}
+      document.body.appendChild(m);
+      /* sem espaço embaixo, o menu abre para cima */
+      if(r.bottom+4+m.offsetHeight>innerHeight-8)m.style.top=Math.max(8,r.top-4-m.offsetHeight)+'px';return}
     if(b=e.target.closest('[data-pcont]')){homeOpen(b.dataset.pcont);return}
     if(b=e.target.closest('[data-pnew]')){const v=b.dataset.pnew;await homeNew(v==='more'?'16:9':v,v==='more');return}
     if(b=e.target.closest('[data-ptab]')){HOME.tab=b.dataset.ptab;homeRender();return}
