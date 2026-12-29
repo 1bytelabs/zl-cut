@@ -14,6 +14,29 @@ Editor de vídeo leve e gratuito para Windows, da 1Byte Labs.
 - Exportação usando a placa de vídeo quando disponível
 - Português, inglês e espanhol
 
+## Capturas
+
+![Editor: linha do tempo, reprodutor e detalhes do projeto.](./assets/editor.png)
+*Editor: linha do tempo, reprodutor e detalhes do projeto.*
+
+![Tela inicial: continue de onde parou ou comece um projeto.](./assets/inicio.png)
+*Tela inicial: continue de onde parou ou comece um projeto.*
+
+![Gravação: tela, webcam e narração sem sair do editor.](./assets/gravar.png)
+*Gravação: tela, webcam e narração sem sair do editor.*
+
+![Detalhes do clipe: imagem, áudio, velocidade, animação e cor.](./assets/detalhes.png)
+*Detalhes do clipe: imagem, áudio, velocidade, animação e cor.*
+
+![IA: descreva a edição e a IA do seu computador monta.](./assets/ia-pedir.png)
+*IA: descreva a edição e a IA do seu computador monta.*
+
+![Configurações da IA: funciona só no seu computador.](./assets/ia.png)
+*Configurações da IA: funciona só no seu computador.*
+
+![Configurações gerais.](./assets/configuracoes.png)
+*Configurações gerais.*
+
 ## Requisitos
 Windows 10 ou 11, 64 bits.
 
