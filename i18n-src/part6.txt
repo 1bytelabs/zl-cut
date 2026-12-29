@@ -1,0 +1,55 @@
+✎ Desenhar com a caneta ⇒ ✎ Draw with the pen ⇒ ✎ Dibujar con el lápiz
+Caneta (desenhar) ⇒ Pen (draw) ⇒ Lápiz (dibujar)
+Suavizar cantos do desenho ⇒ Smooth the drawing's corners ⇒ Suavizar esquinas del dibujo
+Arraste os pontos no reprodutor para ajustar o desenho. Clique no + entre dois pontos para criar outro; duplo clique num ponto o remove. ⇒ Drag the points in the player to adjust the drawing. Click the + between two points to add another; double-click a point to remove it. ⇒ Arrastra los puntos en el reproductor para ajustar el dibujo. Haz clic en el + entre dos puntos para crear otro; doble clic en un punto lo elimina.
+◆ Keyframe da máscara ⇒ ◆ Mask keyframe ⇒ ◆ Keyframe de la máscara
+Remover animação ⇒ Remove animation ⇒ Quitar animación
+Para animar: coloque o cursor num ponto, clique em ◆ e depois mude a máscara em outro ponto do clipe. O desenho (pontos) não anima, mas a posição, o tamanho e a rotação sim. ⇒ To animate: place the cursor at a point, click ◆, then change the mask at another point of the clip. The drawing (points) does not animate, but position, size and rotation do. ⇒ Para animar: coloca el cursor en un punto, haz clic en ◆ y luego cambia la máscara en otro punto del clip. El dibujo (puntos) no se anima, pero la posición, el tamaño y la rotación sí.
+✎ Caneta: arraste para desenhar ou clique para marcar pontos · Enter conclui · Esc cancela ⇒ ✎ Pen: drag to draw or click to place points · Enter finishes · Esc cancels ⇒ ✎ Lápiz: arrastra para dibujar o haz clic para marcar puntos · Enter termina · Esc cancela
+Reduzir o reprodutor (Ctrl + roda do mouse) ⇒ Zoom out the player (Ctrl + mouse wheel) ⇒ Reducir el reproductor (Ctrl + rueda del ratón)
+Ampliar o reprodutor (Ctrl + roda do mouse) ⇒ Zoom in the player (Ctrl + mouse wheel) ⇒ Ampliar el reproductor (Ctrl + rueda del ratón)
+Voltar para Ajustar ⇒ Back to Fit ⇒ Volver a Ajustar
+Ajustar ⇒ Fit ⇒ Ajustar
+Selecione um clipe de vídeo ou imagem ⇒ Select a video or image clip ⇒ Selecciona un clip de vídeo o imagen
+Marque ao menos 3 pontos para fechar a máscara ⇒ Mark at least 3 points to close the mask ⇒ Marca al menos 3 puntos para cerrar la máscara
+Keyframe da máscara adicionado. Mude a máscara em outro ponto do clipe para animar. ⇒ Mask keyframe added. Change the mask at another point of the clip to animate. ⇒ Keyframe de la máscara añadido. Cambia la máscara en otro punto del clip para animar.
+Desenhe a máscara no reprodutor: arraste para traçar à mão livre ou clique para marcar pontos ⇒ Draw the mask in the player: drag to trace freehand or click to place points ⇒ Dibuja la máscara en el reproductor: arrastra para trazar a mano alzada o haz clic para marcar puntos
+Marca o estado atual da máscara neste ponto da linha do tempo ⇒ Marks the current state of the mask at this point of the timeline ⇒ Marca el estado actual de la máscara en este punto de la línea de tiempo
+Remove a animação da máscara e mantém o valor atual ⇒ Removes the mask animation and keeps the current value ⇒ Quita la animación de la máscara y mantiene el valor actual
+Espessura da borda ⇒ Border thickness ⇒ Grosor del borde
+Marque o objeto no reprodutor ⇒ Mark the object in the player ⇒ Marca el objeto en el reproductor
+Deixe o cursor onde o objeto começa e clique em Rastrear ⇒ Put the cursor where the object starts and click Track ⇒ Deja el cursor donde empieza el objeto y haz clic en Rastrear
+Escolha o texto ou sticker que vai seguir o objeto ⇒ Choose the text or sticker that will follow the object ⇒ Elige el texto o sticker que seguirá al objeto
+Escolha como marcar o objeto: com um retângulo ou desenhando em volta dele com a caneta. ⇒ Choose how to mark the object: with a rectangle or by drawing around it with the pen. ⇒ Elige cómo marcar el objeto: con un rectángulo o dibujando a su alrededor con el lápiz.
+▭ Marcar com retângulo ⇒ ▭ Mark with rectangle ⇒ ▭ Marcar con rectángulo
+✎ Marcar com a caneta ⇒ ✎ Mark with the pen ⇒ ✎ Marcar con el lápiz
+Arraste um retângulo em volta do objeto no reprodutor ⇒ Drag a rectangle around the object in the player ⇒ Arrastra un rectángulo alrededor del objeto en el reproductor
+Desenhe em volta do objeto no reprodutor ⇒ Draw around the object in the player ⇒ Dibuja alrededor del objeto en el reproductor
+Arraste um retângulo em volta do objeto no reprodutor. ⇒ Drag a rectangle around the object in the player. ⇒ Arrastra un rectángulo alrededor del objeto en el reproductor.
+Desenhe em volta do objeto no reprodutor. ⇒ Draw around the object in the player. ⇒ Dibuja alrededor del objeto en el reproductor.
+▭ Arraste um retângulo em volta do objeto · Esc cancela ⇒ ▭ Drag a rectangle around the object · Esc cancels ⇒ ▭ Arrastra un rectángulo alrededor del objeto · Esc cancela
+✎ Desenhe em volta do objeto (arraste ou clique) · Enter conclui · Esc cancela ⇒ ✎ Draw around the object (drag or click) · Enter finishes · Esc cancels ⇒ ✎ Dibuja alrededor del objeto (arrastra o haz clic) · Enter termina · Esc cancela
+Marque ao menos 3 pontos em volta do objeto ⇒ Mark at least 3 points around the object ⇒ Marca al menos 3 puntos alrededor del objeto
+Selecione um clipe de vídeo ⇒ Select a video clip ⇒ Selecciona un clip de vídeo
+A marcação ficou muito pequena; tente de novo. ⇒ The mark is too small; try again. ⇒ La marca quedó muy pequeña; inténtalo de nuevo.
+✎ Caneta: arraste para desenhar ou clique para marcar pontos · Shift = linha reta · Enter conclui · Esc cancela ⇒ ✎ Pen: drag to draw or click to place points · Shift = straight line · Enter finishes · Esc cancels ⇒ ✎ Lápiz: arrastra para dibujar o haz clic para marcar puntos · Shift = línea recta · Enter termina · Esc cancela
+▭ Arraste um retângulo em volta do objeto (Shift = quadrado) · Esc cancela ⇒ ▭ Drag a rectangle around the object (Shift = square) · Esc cancels ⇒ ▭ Arrastra un rectángulo alrededor del objeto (Shift = cuadrado) · Esc cancela
+✎ Desenhe em volta do objeto (arraste ou clique) · Shift = linha reta · Enter conclui · Esc cancela ⇒ ✎ Draw around the object (drag or click) · Shift = straight line · Enter finishes · Esc cancels ⇒ ✎ Dibuja alrededor del objeto (arrastra o haz clic) · Shift = línea recta · Enter termina · Esc cancela
+Qualidade do áudio ⇒ Audio quality ⇒ Calidad del audio
+Normalizar volume ⇒ Normalize volume ⇒ Normalizar volumen
+Intensidade da normalização ⇒ Normalization strength ⇒ Intensidad de la normalización
+Medindo o volume do trecho… ⇒ Measuring the clip's volume… ⇒ Midiendo el volumen del tramo…
+Reduzir ruído ⇒ Reduce noise ⇒ Reducir ruido
+Intensidade da redução de ruído ⇒ Noise reduction strength ⇒ Intensidad de la reducción de ruido
+Isolar voz ⇒ Isolate voice ⇒ Aislar voz
+(reduz música e ruído) ⇒ (reduces music and noise) ⇒ (reduce música y ruido)
+▶ Ouvir original ⇒ ▶ Play original ⇒ ▶ Escuchar original
+▶ Ouvir com efeitos ⇒ ▶ Play with effects ⇒ ▶ Escuchar con efectos
+Toca 8 segundos do áudio sem os efeitos, a partir do cursor ⇒ Plays 8 seconds of the audio without effects, from the cursor ⇒ Reproduce 8 segundos del audio sin efectos, desde el cursor
+Toca os mesmos 8 segundos com os efeitos e as intensidades escolhidas, igual ao que será exportado ⇒ Plays the same 8 seconds with the chosen effects and strengths, just like the export ⇒ Reproduce los mismos 8 segundos con los efectos e intensidades elegidos, igual que la exportación
+A normalização já soa ao tocar a linha do tempo. Para ouvir a redução de ruído e o isolamento de voz, use "Ouvir com efeitos" (trecho de 8 s a partir do cursor) e ajuste a intensidade até ficar bom. ⇒ Normalization is already audible when you play the timeline. To hear noise reduction and voice isolation, use "Play with effects" (8 s from the cursor) and adjust the strength until it sounds right. ⇒ La normalización ya se oye al reproducir la línea de tiempo. Para oír la reducción de ruido y el aislamiento de voz, usa "Escuchar con efectos" (8 s desde el cursor) y ajusta la intensidad hasta que suene bien.
+Pronto. Ajuste a intensidade e ouça de novo. ⇒ Done. Adjust the strength and listen again. ⇒ Listo. Ajusta la intensidad y escucha de nuevo.
+Gerando a pré-escuta com os efeitos… ⇒ Generating the preview with the effects… ⇒ Generando la preescucha con los efectos…
+Gerando o trecho original… ⇒ Generating the original clip… ⇒ Generando el tramo original…
+Tocando 8 s a partir do cursor… ⇒ Playing 8 s from the cursor… ⇒ Reproduciendo 8 s desde el cursor…
+Mídia indisponível ⇒ Media unavailable ⇒ Medio no disponible

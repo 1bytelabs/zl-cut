@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>ZL Cut</title>
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden;cursor:none}
+canvas{position:fixed;left:0;top:0;width:100%;height:100%;display:block}
+#h{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#000c;color:#fff;font:13px "Segoe UI",sans-serif;padding:8px 16px;border-radius:20px;opacity:0;transition:opacity .4s;pointer-events:none;white-space:nowrap}
+body.m{cursor:default}
+</style></head><body>
+<canvas id="c"></canvas><div id="h"></div>
+<script>
+const c=document.getElementById('c'),g=c.getContext('2d'),h=document.getElementById('h');
+const bc=new BroadcastChannel('zlcut-mirror'),HOST=window.chrome&&window.chrome.webview;
+let frames=0,last=null,lw=0,lh=0,lum=0,hideT=0;
+const small=document.createElement('canvas');small.width=16;small.height=9;const sg=small.getContext('2d',{willReadFrequently:true});
+function fit(){const d=window.devicePixelRatio||1,w=Math.max(1,Math.round(innerWidth*d)),hh=Math.max(1,Math.round(innerHeight*d));if(c.width!==w||c.height!==hh){c.width=w;c.height=hh;if(last)paint(last)}}
+function paint(b){
+  g.fillStyle='#000';g.fillRect(0,0,c.width,c.height);
+  const s=Math.min(c.width/b.width,c.height/b.height),w=b.width*s,hh=b.height*s;
+  g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';
+  g.drawImage(b,(c.width-w)/2,(c.height-hh)/2,w,hh);
+}
+bc.onmessage=e=>{
+  const m=e.data;if(!m)return;
+  if(m.t==='f'&&m.bmp){
+    const b=m.bmp;if(last&&last.close)last.close();last=b;lw=b.width;lh=b.height;paint(b);frames++;
+    bc.postMessage({t:'ack'});
+  }else if(m.t==='hint'){h.textContent=m.text||'';h.style.opacity=1;clearTimeout(hideT);hideT=setTimeout(()=>h.style.opacity=0,3500)}
+};
+function stat(){
+  try{if(last){sg.drawImage(c,0,0,16,9);const d=sg.getImageData(0,0,16,9).data;let s=0;for(let i=0;i<d.length;i+=4)s+=d[i]+d[i+1]+d[i+2];lum=Math.round(s/(16*9*3))}}catch(e){lum=-1}
+  if(HOST)HOST.postMessage({type:'mirror-stat',frames,w:lw,h:lh,cw:c.width,ch:c.height,lum});
+}
+setInterval(stat,1000);
+function closeMe(){if(HOST)HOST.postMessage({type:'mirror-close'})}
+addEventListener('keydown',e=>{if(e.key==='Escape'||e.key==='F11'){e.preventDefault();closeMe()}});
+addEventListener('dblclick',closeMe);
+let mt=0;addEventListener('mousemove',()=>{document.body.classList.add('m');clearTimeout(mt);mt=setTimeout(()=>document.body.classList.remove('m'),1800)});
+addEventListener('resize',fit);fit();
+bc.postMessage({t:'hello'});
+</script></body></html>

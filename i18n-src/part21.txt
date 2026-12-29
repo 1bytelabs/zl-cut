@@ -1,0 +1,80 @@
+Conta-gotas: clique numa cor do reprodutor ⇒ Eyedropper: click a color in the player ⇒ Cuentagotas: haz clic en un color del reproductor
+Seleção ⇒ Selection ⇒ Selección
+Adicionar foco ⇒ Add focus ⇒ Añadir foco
++ Adicionar foco ⇒ + Add focus ⇒ + Añadir foco
+O Foco aproxima uma área da imagem. Adicione e desenhe a área no reprodutor. ⇒ Focus zooms into an area of the image. Add it and draw the area in the player. ⇒ El foco acerca una zona de la imagen. Añádelo y dibuja la zona en el reproductor.
+Se o bloco for curto, ele estica sozinho. ⇒ If the block is short, it stretches by itself. ⇒ Si el bloque es corto, se estira solo.
+Quando terminar ⇒ When it ends ⇒ Al terminar
+Ficar no foco ⇒ Stay focused ⇒ Quedarse en el foco
+Desenhar de novo ⇒ Draw again ⇒ Dibujar de nuevo
+▭ Desenhar de novo ⇒ ▭ Draw again ⇒ ▭ Dibujar de nuevo
+Selecione um clipe com imagem na linha do tempo ⇒ Select a clip with an image on the timeline ⇒ Selecciona un clip con imagen en la línea de tiempo
+Recorta o que está em primeiro plano na imagem. O arquivo original não é alterado. ⇒ Cuts out the foreground of the image. The original file is not changed. ⇒ Recorta el primer plano de la imagen. El archivo original no se modifica.
+Analisando a imagem… ⇒ Analyzing the image… ⇒ Analizando la imagen…
+O recorte precisa do arquivo original. ⇒ The cutout needs the original file. ⇒ El recorte necesita el archivo original.
+Como o programa abre e guarda o seu trabalho. ⇒ How the program opens and keeps your work. ⇒ Cómo el programa abre y guarda tu trabajo.
+Ao iniciar ⇒ On startup ⇒ Al iniciar
+Segurança do trabalho ⇒ Keeping your work safe ⇒ Seguridad del trabajo
+Volta direto para onde você parou. ⇒ Goes straight back to where you stopped. ⇒ Vuelve directo a donde lo dejaste.
+Os projetos já são salvos sozinhos. Esta cópia extra serve se o programa fechar de repente. ⇒ Projects are saved automatically. This extra copy helps if the program closes unexpectedly. ⇒ Los proyectos ya se guardan solos. Esta copia extra sirve si el programa se cierra de repente.
+Cores e idioma. A mudança aparece na hora. ⇒ Colors and language. Changes show right away. ⇒ Colores e idioma. El cambio se ve al momento.
+Valores usados em projetos e clipes novos. ⇒ Values used in new projects and clips. ⇒ Valores usados en proyectos y clips nuevos.
+Duração padrão ⇒ Default duration ⇒ Duración predeterminada
+Ao colocar uma foto na linha do tempo. ⇒ When placing a photo on the timeline. ⇒ Al poner una foto en la línea de tiempo.
+Entre dois clipes. ⇒ Between two clips. ⇒ Entre dos clips.
+Aviso sonoro ao terminar ⇒ Sound when finished ⇒ Aviso sonoro al terminar
+Clique no ▶ para ouvir antes de escolher. ⇒ Click ▶ to listen before choosing. ⇒ Haz clic en ▶ para escuchar antes de elegir.
+Como o ZL Cut usa o computador. ⇒ How ZL Cut uses the computer. ⇒ Cómo ZL Cut usa el ordenador.
+Placas encontradas ⇒ Graphics cards found ⇒ Tarjetas encontradas
+integrada ⇒ integrated ⇒ integrada
+em uso ⇒ in use ⇒ en uso
+Menos memória deixa a exportação mais lenta. ⇒ Less memory makes export slower. ⇒ Menos memoria hace la exportación más lenta.
+Quanto do computador a exportação pode usar. ⇒ How much of the computer the export may use. ⇒ Cuánto del ordenador puede usar la exportación.
+Leve ⇒ Light ⇒ Ligero
+Legendas e áudio ⇒ Captions and audio ⇒ Subtítulos y audio
+Baixe ou remova o que o programa usa. ⇒ Download or remove what the program uses. ⇒ Descarga o elimina lo que usa el programa.
+Onde ficam os arquivos e quanto ocupam. ⇒ Where files are and how much space they take. ⇒ Dónde están los archivos y cuánto ocupan.
+Temporários ⇒ Temporary ⇒ Temporales
+Pastas ⇒ Folders ⇒ Carpetas
+Limpeza ⇒ Cleanup ⇒ Limpieza
+Uma IA instalada neste computador pode ver e editar o seu projeto. ⇒ An AI installed on this computer can view and edit your project. ⇒ Una IA instalada en este ordenador puede ver y editar tu proyecto.
+Funciona só neste computador ⇒ Works only on this computer ⇒ Funciona solo en este ordenador
+Protegido por uma senha (token). Não passa pelo navegador. ⇒ Protected by a password (token). Does not go through the browser. ⇒ Protegido por una contraseña (token). No pasa por el navegador.
+A IA não acessa o programa. ⇒ The AI cannot access the program. ⇒ La IA no accede al programa.
+Somente leitura: a IA vê, mas não altera. ⇒ Read only: the AI can see but not change. ⇒ Solo lectura: la IA ve, pero no cambia.
+A IA vê e edita o projeto. Ctrl+Z desfaz. ⇒ The AI views and edits the project. Ctrl+Z undoes. ⇒ La IA ve y edita el proyecto. Ctrl+Z deshace.
+Aplicativos ⇒ Apps ⇒ Aplicaciones
+Acesso ⇒ Access ⇒ Acceso
+Editor de vídeo leve, feito para ser direto e rápido. ⇒ A light video editor, made to be direct and fast. ⇒ Editor de video ligero, hecho para ser directo y rápido.
+Contribua pelo LivePix ⇒ Contribute via LivePix ⇒ Contribuye por LivePix
+Componentes usados ⇒ Components used ⇒ Componentes usados
+Componentes baixados só quando você precisa, direto das fontes oficiais. ⇒ Components downloaded only when you need them, straight from official sources. ⇒ Componentes descargados solo cuando los necesitas, directo de las fuentes oficiales.
+ocupados ⇒ used ⇒ ocupados
+Essencial ⇒ Essential ⇒ Esencial
+necessário ⇒ required ⇒ necesario
+recomendado ⇒ recommended ⇒ recomendado
+Legendas automáticas · uma já basta ⇒ Automatic captions · one is enough ⇒ Subtítulos automáticos · con uno basta
+Inteligência artificial ⇒ Artificial intelligence ⇒ Inteligencia artificial
+Instalado ⇒ Installed ⇒ Instalado
+Necessário para exportar e para a maior parte da edição. Baixado de gyan.dev. ⇒ Required to export and for most editing. Downloaded from gyan.dev. ⇒ Necesario para exportar y para la mayor parte de la edición. Descargado de gyan.dev.
+Preciso, na placa de vídeo ⇒ Accurate, on the graphics card ⇒ Preciso, en la tarjeta gráfica
+Whisper medium na placa (DirectX 11): o mais rápido. Precisa de cerca de 2,5 GB de memória de vídeo. ⇒ Whisper medium on the card (DirectX 11): the fastest. Needs about 2.5 GB of video memory. ⇒ Whisper medium en la tarjeta (DirectX 11): el más rápido. Necesita unos 2,5 GB de memoria de video.
+Rápido, no processador ⇒ Fast, on the processor ⇒ Rápido, en el procesador
+Modelo pequeno: rápido, mas erra mais palavras. Inclui o detector de voz. ⇒ Small model: fast, but misses more words. Includes the voice detector. ⇒ Modelo pequeño: rápido, pero falla más palabras. Incluye el detector de voz.
+Preciso, no processador ⇒ Accurate, on the processor ⇒ Preciso, en el procesador
+Modelo grande: mais lento e bem fiel. Inclui o detector de voz. ⇒ Large model: slower and very faithful. Includes the voice detector. ⇒ Modelo grande: más lento y muy fiel. Incluye el detector de voz.
+Remover fundo (ONNX Runtime) ⇒ Background removal (ONNX Runtime) ⇒ Quitar fondo (ONNX Runtime)
+Tira o fundo de vídeos e imagens, usando a placa de vídeo (DirectML). Baixado uma única vez. ⇒ Removes the background from videos and images using the graphics card (DirectML). Downloaded once. ⇒ Quita el fondo de videos e imágenes usando la tarjeta gráfica (DirectML). Se descarga una vez.
+Automático ⇒ Automatic ⇒ Automático
+Automática ⇒ Automatic ⇒ Automática
+Exportação ⇒ Export ⇒ Exportación
+Memória para exportar ⇒ Memory for export ⇒ Memoria para exportar
+Automático (recomendado) ⇒ Automatic (recommended) ⇒ Automático (recomendado)
+Perfil de exportação ⇒ Export profile ⇒ Perfil de exportación
+Projetos e salvamento automático. Pode ser uma pasta do Google Drive: ao reinstalar, aponte a mesma e os projetos voltam. ⇒ Projects and autosave. It can be a Google Drive folder: after reinstalling, point to it and your projects come back. ⇒ Proyectos y guardado automático. Puede ser una carpeta de Google Drive: al reinstalar, señala la misma y vuelven los proyectos.
+Áudios gerados e gravados que ainda não estão em projetos salvos. ⇒ Generated and recorded audio not yet in saved projects. ⇒ Audios generados y grabados que aún no están en proyectos guardados.
+Restaurar padrões ⇒ Restore defaults ⇒ Restaurar valores
+Conectar grava só o trecho do ZL Cut na configuração da IA, com cópia do arquivo anterior. Com o ZL Cut aberto, você pede a edição na própria IA. ⇒ Connecting writes only the ZL Cut entry in the AI settings, keeping a copy of the previous file. With ZL Cut open, ask for edits in the AI itself. ⇒ Conectar escribe solo la parte de ZL Cut en la configuración de la IA, con copia del archivo anterior. Con ZL Cut abierto, pide la edición en la propia IA.
+ffmpeg e modelos de legenda e de IA baixados. ⇒ Downloaded ffmpeg, caption and AI models. ⇒ ffmpeg y modelos de subtítulos e IA descargados.
+Somente leitura ⇒ Read only ⇒ Solo lectura
+ou ⇒ or ⇒ o

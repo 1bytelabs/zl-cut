@@ -1,0 +1,90 @@
+Aumentar a altura das faixas ⇒ Increase track height ⇒ Aumentar la altura de las pistas
+Diminuir a altura das faixas ⇒ Decrease track height ⇒ Reducir la altura de las pistas
+Altura padrão das faixas ⇒ Default track height ⇒ Altura predeterminada de las pistas
+Arraste para mudar a altura da linha do tempo (duplo clique volta ao padrão) ⇒ Drag to change the timeline height (double-click resets) ⇒ Arrastra para cambiar la altura de la línea de tiempo (doble clic restablece)
+Enviar o preview para outro monitor ⇒ Send the preview to another monitor ⇒ Enviar la vista previa a otro monitor
+Fechar o preview no outro monitor ⇒ Close the preview on the other monitor ⇒ Cerrar la vista previa en el otro monitor
+Conecte outro monitor para usar esta função ⇒ Connect another monitor to use this feature ⇒ Conecta otro monitor para usar esta función
+Esc para sair do preview neste monitor ⇒ Press Esc to leave the preview on this monitor ⇒ Pulsa Esc para salir de la vista previa en este monitor
+Disponível só no aplicativo instalado. ⇒ Available only in the installed app. ⇒ Disponible solo en la aplicación instalada.
+Monitor ⇒ Monitor ⇒ Monitor
+principal ⇒ primary ⇒ principal
+esta janela ⇒ this window ⇒ esta ventana
+Adicionar marcador no cursor (M) ⇒ Add marker at the playhead (M) ⇒ Añadir marcador en el cursor (M)
+Adicionar marcador no cursor ⇒ Add marker at the playhead ⇒ Añadir marcador en el cursor
+Já existe um marcador aqui ⇒ There is already a marker here ⇒ Ya hay un marcador aquí
+Marcador adicionado (duplo clique para dar nome) ⇒ Marker added (double-click to name it) ⇒ Marcador añadido (doble clic para nombrarlo)
+Clique para ir até aqui · arraste para mover · duplo clique para renomear · botão direito para mais opções ⇒ Click to jump here · drag to move · double-click to rename · right-click for more options ⇒ Clic para ir aquí · arrastra para mover · doble clic para renombrar · clic derecho para más opciones
+Nome do marcador ⇒ Marker name ⇒ Nombre del marcador
+✎ Renomear… ⇒ ✎ Rename… ⇒ ✎ Renombrar…
+▶ Ir até aqui ⇒ ▶ Go here ⇒ ▶ Ir aquí
+🗑 Excluir marcador ⇒ 🗑 Delete marker ⇒ 🗑 Eliminar marcador
+
+IA ⇒ AI ⇒ IA
+Integração com IA ⇒ AI integration ⇒ Integración con IA
+Deixe uma IA instalada neste computador (Claude Code, Codex, Gemini CLI…) ver e editar o seu projeto: ela lê a linha do tempo, vê o preview, corta, ajusta e adiciona textos. Funciona só neste computador, protegido por uma senha (token). Não passa pelo navegador. ⇒ Let an AI installed on this computer (Claude Code, Codex, Gemini CLI…) see and edit your project: it reads the timeline, sees the preview, cuts, adjusts and adds text. It works only on this computer, protected by a password (token). It does not go through the browser. ⇒ Deja que una IA instalada en este equipo (Claude Code, Codex, Gemini CLI…) vea y edite tu proyecto: lee la línea de tiempo, ve la vista previa, corta, ajusta y añade textos. Funciona solo en este equipo, protegida por una contraseña (token). No pasa por el navegador.
+Desligada ⇒ Off ⇒ Desactivada
+Somente leitura (a IA vê, não altera) ⇒ Read-only (the AI sees, does not change) ⇒ Solo lectura (la IA ve, no cambia)
+Leitura e edição ⇒ Read and edit ⇒ Lectura y edición
+● Ativa neste computador, porta ⇒ ● Active on this computer, port ⇒ ● Activa en este equipo, puerto
+Ela só funciona com o ZL Cut aberto. Cada alteração da IA pode ser desfeita com Ctrl+Z. ⇒ It only works while ZL Cut is open. Every change the AI makes can be undone with Ctrl+Z. ⇒ Solo funciona con ZL Cut abierto. Cada cambio de la IA se puede deshacer con Ctrl+Z.
+Token (senha) ⇒ Token (password) ⇒ Token (contraseña)
+Não compartilhe. ⇒ Do not share. ⇒ No lo compartas.
+Mostrar ⇒ Show ⇒ Mostrar
+Ocultar ⇒ Hide ⇒ Ocultar
+Gerar novo ⇒ Generate new ⇒ Generar nuevo
+Copiado ✓ ⇒ Copied ✓ ⇒ Copiado ✓
+Não foi possível copiar ⇒ Could not copy ⇒ No se pudo copiar
+Gerar um novo token? As IAs já conectadas vão precisar dos comandos novos. ⇒ Generate a new token? AIs that are already connected will need the new commands. ⇒ ¿Generar un nuevo token? Las IA ya conectadas necesitarán los comandos nuevos.
+Codex (arquivo ~/.codex/config.toml) ⇒ Codex (file ~/.codex/config.toml) ⇒ Codex (archivo ~/.codex/config.toml)
+Gemini CLI (arquivo ~/.gemini/settings.json) ⇒ Gemini CLI (file ~/.gemini/settings.json) ⇒ Gemini CLI (archivo ~/.gemini/settings.json)
+Se a porta mudar (outro programa usando a mesma), copie os comandos de novo. Os aplicativos de conversa (Claude Desktop, ChatGPT) ainda não são suportados: só servidores remotos ou por um programa de ponte. ⇒ If the port changes (another program using it), copy the commands again. Chat apps (Claude Desktop, ChatGPT) are not supported yet: they only accept remote servers or a bridge program. ⇒ Si el puerto cambia (otro programa lo usa), copia los comandos de nuevo. Las aplicaciones de chat (Claude Desktop, ChatGPT) aún no son compatibles: solo aceptan servidores remotos o un programa puente.
+Ligue para ver os comandos de conexão de cada IA. ⇒ Turn it on to see the connection commands for each AI. ⇒ Actívala para ver los comandos de conexión de cada IA.
+
+Pedir uma edição à IA ⇒ Ask the AI to edit ⇒ Pedir una edición a la IA
+Usa o Claude Code instalado neste computador. Descreva o vídeo, o roteiro e onde estão os arquivos. Cada alteração pode ser desfeita com Ctrl+Z. ⇒ Uses Claude Code installed on this computer. Describe the video, the script and where the files are. Every change can be undone with Ctrl+Z. ⇒ Usa Claude Code instalado en este equipo. Describe el vídeo, el guion y dónde están los archivos. Cada cambio se puede deshacer con Ctrl+Z.
+Pasta dos arquivos ⇒ Files folder ⇒ Carpeta de archivos
+Opcional ⇒ Optional ⇒ Opcional
+Ex.: Monte um vídeo vertical com as imagens da pasta, 4 segundos cada, com zoom lento, transição suave e um título no começo. Gere as legendas e exporte. ⇒ E.g.: Build a vertical video with the images in the folder, 4 seconds each, with slow zoom, smooth transition and a title at the start. Generate captions and export. ⇒ Ej.: Monta un vídeo vertical con las imágenes de la carpeta, 4 segundos cada una, con zoom lento, transición suave y un título al inicio. Genera los subtítulos y exporta.
+Parar ⇒ Stop ⇒ Detener
+Fechar ⇒ Close ⇒ Cerrar
+Enviar ⇒ Send ⇒ Enviar
+Interrompido. ⇒ Stopped. ⇒ Detenido.
+Terminou com erro ⇒ Finished with an error ⇒ Terminó con error
+Pronto. Se não gostou, use Ctrl+Z para desfazer as alterações. ⇒ Done. If you don't like it, press Ctrl+Z to undo the changes. ⇒ Listo. Si no te gusta, usa Ctrl+Z para deshacer los cambios.
+importando mídia ⇒ importing media ⇒ importando medios
+importando a pasta ⇒ importing the folder ⇒ importando la carpeta
+olhando a pasta ⇒ looking at the folder ⇒ mirando la carpeta
+colocando clipe ⇒ placing clip ⇒ colocando clip
+adicionando texto ⇒ adding text ⇒ añadiendo texto
+cortando ⇒ cutting ⇒ cortando
+removendo clipe ⇒ removing clip ⇒ quitando clip
+ajustando clipe ⇒ adjusting clip ⇒ ajustando clip
+animando ⇒ animating ⇒ animando
+aplicando zoom ⇒ applying zoom ⇒ aplicando zoom
+definindo transição ⇒ setting transition ⇒ definiendo transición
+aplicando filtro ⇒ applying filter ⇒ aplicando filtro
+aplicando efeito ⇒ applying effect ⇒ aplicando efecto
+adicionando sticker ⇒ adding sticker ⇒ añadiendo sticker
+gerando legendas ⇒ generating captions ⇒ generando subtítulos
+removendo silêncios ⇒ removing silences ⇒ quitando silencios
+exportando ⇒ exporting ⇒ exportando
+conferindo o resultado ⇒ checking the result ⇒ comprobando el resultado
+lendo o projeto ⇒ reading the project ⇒ leyendo el proyecto
+definindo a proporção ⇒ setting the aspect ratio ⇒ definiendo la proporción
+movendo clipe ⇒ moving clip ⇒ moviendo clip
+adicionando marcador ⇒ adding marker ⇒ añadiendo marcador
+
+Ver ⇒ View ⇒ Ver
+A IA está trabalhando… ⇒ The AI is working… ⇒ La IA está trabajando…
+O Claude Code ainda não está com login neste computador. Abra o PowerShell e rode uma vez este comando, entre na sua conta e tente de novo: ⇒ Claude Code is not signed in on this computer. Open PowerShell, run this command once, sign in to your account and try again: ⇒ Claude Code aún no tiene sesión iniciada en este equipo. Abre PowerShell, ejecuta este comando una vez, inicia sesión en tu cuenta e inténtalo de nuevo:
+Verificando o Claude Code… ⇒ Checking Claude Code… ⇒ Comprobando Claude Code…
+Claude Code não encontrado neste computador. Instale-o em claude.com/claude-code e abra o ZL Cut de novo. ⇒ Claude Code was not found on this computer. Install it from claude.com/claude-code and reopen ZL Cut. ⇒ No se encontró Claude Code en este equipo. Instálalo desde claude.com/claude-code y abre ZL Cut de nuevo.
+Claude Code encontrado, mas sem login. Abra o PowerShell e rode este comando uma vez: ⇒ Claude Code found, but not signed in. Open PowerShell and run this command once: ⇒ Claude Code encontrado, pero sin sesión iniciada. Abre PowerShell y ejecuta este comando una vez:
+Claude Code conectado e pronto para editar. ⇒ Claude Code connected and ready to edit. ⇒ Claude Code conectado y listo para editar.
+
+Claude Code encontrado, mas ainda sem conexão com a sua conta. ⇒ Claude Code found, but not yet connected to your account. ⇒ Claude Code encontrado, pero aún sin conexión con tu cuenta.
+Conectar ao Claude ⇒ Connect to Claude ⇒ Conectar con Claude
+Entre na sua conta na tela que abriu no navegador. Esta mensagem muda sozinha quando conectar… ⇒ Sign in to your account in the window that opened in your browser. This message updates by itself once connected… ⇒ Inicia sesión en tu cuenta en la ventana que se abrió en el navegador. Este mensaje cambia solo al conectar…
+
+O Claude Code ainda não está conectado à sua conta. Use o botão "Conectar ao Claude" no topo desta janela e tente de novo. ⇒ Claude Code is not connected to your account yet. Use the "Connect to Claude" button at the top of this window and try again. ⇒ Claude Code aún no está conectado a tu cuenta. Usa el botón "Conectar con Claude" en la parte superior de esta ventana e inténtalo de nuevo.

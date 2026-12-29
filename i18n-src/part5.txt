@@ -1,0 +1,229 @@
+Aparência ⇒ Appearance ⇒ Apariencia
+Tema ⇒ Theme ⇒ Tema
+Automático (segue o sistema) ⇒ Automatic (follows the system) ⇒ Automático (sigue el sistema)
+Escuro ⇒ Dark ⇒ Oscuro
+Claro ⇒ Light ⇒ Claro
+Automático acompanha o tema do Windows, inclusive a barra de título. ⇒ Automatic follows the Windows theme, including the title bar. ⇒ Automático sigue el tema de Windows, incluida la barra de título.
+Keyframe: marca o valor neste ponto da linha do tempo ⇒ Keyframe: stores the value at this point of the timeline ⇒ Fotograma clave: guarda el valor en este punto de la línea de tiempo
+Keyframe anterior ⇒ Previous keyframe ⇒ Fotograma clave anterior
+Adicionar keyframe em tudo neste ponto ⇒ Add a keyframe to everything at this point ⇒ Añadir fotograma clave a todo en este punto
+Próximo keyframe ⇒ Next keyframe ⇒ Siguiente fotograma clave
+◆ Keyframe ⇒ ◆ Keyframe ⇒ ◆ Fotograma clave
+Interpolação ⇒ Interpolation ⇒ Interpolación
+Suave ⇒ Smooth ⇒ Suave
+Remover todos os keyframes ⇒ Remove all keyframes ⇒ Quitar todos los fotogramas clave
+Borda ⇒ Border ⇒ Borde
+Cor da borda ⇒ Border color ⇒ Color del borde
+Chroma key ⇒ Chroma key ⇒ Clave de croma
+Remover cor de fundo ⇒ Remove background color ⇒ Quitar color de fondo
+Tolerância ⇒ Tolerance ⇒ Tolerancia
+Suavidade da borda ⇒ Edge softness ⇒ Suavidad del borde
+Velocidade avançada ⇒ Advanced speed ⇒ Velocidad avanzada
+Rampa de velocidade ⇒ Speed ramp ⇒ Rampa de velocidad
+Acelerar ⇒ Speed up ⇒ Acelerar
+Desacelerar ⇒ Slow down ⇒ Desacelerar
+Pulso (rápido, lento, rápido) ⇒ Pulse (fast, slow, fast) ⇒ Pulso (rápido, lento, rápido)
+Câmera lenta no meio ⇒ Slow motion in the middle ⇒ Cámara lenta en el medio
+Impacto (lento no fim) ⇒ Impact (slow at the end) ⇒ Impacto (lento al final)
+Aplicar rampa ⇒ Apply ramp ⇒ Aplicar rampa
+Divide o clipe em 8 trechos com velocidades diferentes ⇒ Splits the clip into 8 segments with different speeds ⇒ Divide el clip en 8 tramos con velocidades distintas
+❄ Congelar quadro ⇒ ❄ Freeze frame ⇒ ❄ Congelar fotograma
+Mantém o quadro do cursor parado por 2 segundos ⇒ Holds the frame at the cursor for 2 seconds ⇒ Mantiene el fotograma del cursor detenido 2 segundos
+Rastreamento ⇒ Tracking ⇒ Seguimiento
+Objeto marcado. Posicione o cursor no início do trecho e clique em Rastrear. ⇒ Object marked. Put the cursor at the start of the section and click Track. ⇒ Objeto marcado. Coloca el cursor al inicio del tramo y haz clic en Seguir.
+Marque o objeto no reprodutor para o texto ou sticker segui-lo. ⇒ Mark the object in the player so a text or sticker can follow it. ⇒ Marca el objeto en el reproductor para que un texto o sticker lo siga.
+Marcar objeto ⇒ Mark object ⇒ Marcar objeto
+Arraste sobre o objeto… ⇒ Drag over the object… ⇒ Arrastra sobre el objeto…
+Rastrear ⇒ Track ⇒ Seguir
+Parar ⇒ Stop ⇒ Detener
+Fazer seguir o objeto ⇒ Make it follow the object ⇒ Hacer que siga el objeto
+Aplicar movimento ao clipe ⇒ Apply motion to the clip ⇒ Aplicar el movimiento al clip
+Adicione um texto, sticker ou forma para usar o movimento rastreado. ⇒ Add a text, sticker or shape to use the tracked motion. ⇒ Añade un texto, sticker o forma para usar el movimiento seguido.
+Reenquadrar automaticamente ⇒ Auto reframe ⇒ Reencuadrar automáticamente
+Aproxima o vídeo para preencher o quadro e acompanha o movimento (útil para 16:9 em 9:16) ⇒ Zooms the video to fill the frame and follows the motion (useful for 16:9 in 9:16) ⇒ Acerca el vídeo para llenar el cuadro y sigue el movimiento (útil para 16:9 en 9:16)
+Abrindo o vídeo… ⇒ Opening the video… ⇒ Abriendo el vídeo…
+Arraste um retângulo sobre o objeto no reprodutor. ⇒ Drag a rectangle over the object in the player. ⇒ Arrastra un rectángulo sobre el objeto en el reproductor.
+Retângulo muito pequeno; tente de novo. ⇒ Rectangle too small; try again. ⇒ Rectángulo demasiado pequeño; inténtalo de nuevo.
+Objeto marcado. Deixe o cursor no início do trecho e clique em Rastrear. ⇒ Object marked. Leave the cursor at the start of the section and click Track. ⇒ Objeto marcado. Deja el cursor al inicio del tramo y haz clic en Seguir.
+Analisando o movimento… ⇒ Analyzing the motion… ⇒ Analizando el movimiento…
+O clipe de destino não cobre o trecho rastreado ⇒ The target clip does not cover the tracked section ⇒ El clip de destino no cubre el tramo seguido
+Dimensões do vídeo indisponíveis ⇒ Video dimensions unavailable ⇒ Dimensiones del vídeo no disponibles
+O vídeo já preenche o quadro; nada a reenquadrar ⇒ The video already fills the frame; nothing to reframe ⇒ El vídeo ya llena el cuadro; nada que reencuadrar
+Posicione o cursor dentro do clipe ⇒ Put the cursor inside the clip ⇒ Coloca el cursor dentro del clip
+Não foi possível congelar aqui ⇒ Could not freeze here ⇒ No se pudo congelar aquí
+Quadro congelado por 2 s ⇒ Frame frozen for 2 s ⇒ Fotograma congelado durante 2 s
+Normalizar volume ⇒ Normalize volume ⇒ Normalizar volumen
+(aplicado ao exportar) ⇒ (applied on export) ⇒ (se aplica al exportar)
+Reduzir ruído ⇒ Reduce noise ⇒ Reducir ruido
+Abaixar quando houver fala (ao exportar) ⇒ Lower when there is speech (on export) ⇒ Bajar cuando haya voz (al exportar)
+RE: ^Rastreando… (\d+)%$ ⇒ Tracking… $1% ⇒ Siguiendo… $1%
+RE: ^Analisando… (\d+)%$ ⇒ Analyzing… $1% ⇒ Analizando… $1%
+RE: ^Parado em (.+)\.$ ⇒ Stopped at $1. ⇒ Detenido en $1.
+RE: ^Objeto perdido em (.+)\. Use a parte rastreada ou marque de novo mais adiante\.$ ⇒ Object lost at $1. Use the tracked part or mark it again further on. ⇒ Objeto perdido en $1. Usa la parte seguida o márcalo de nuevo más adelante.
+RE: ^Pronto: (\d+) pontos\. Escolha o clipe que vai seguir o objeto\.$ ⇒ Done: $1 points. Choose the clip that will follow the object. ⇒ Listo: $1 puntos. Elige el clip que seguirá el objeto.
+RE: ^Erro no rastreamento: (.+)$ ⇒ Tracking error: $1 ⇒ Error en el seguimiento: $1
+RE: ^Erro no reenquadramento: (.+)$ ⇒ Reframe error: $1 ⇒ Error al reencuadrar: $1
+RE: ^Reenquadrado em (\d+)% com (\d+) keyframes( \(primeiros 3 minutos\))?\.$ ⇒ Reframed at $1% with $2 keyframes$3. ⇒ Reencuadrado al $1% con $2 fotogramas clave$3.
+RE: ^Movimento aplicado: (\d+) keyframes$ ⇒ Motion applied: $1 keyframes ⇒ Movimiento aplicado: $1 fotogramas clave
+RE: ^Rampa aplicada: (\d+) trechos(.*)$ ⇒ Ramp applied: $1 segments$2 ⇒ Rampa aplicada: $1 tramos$2
+(primeiros 3 minutos) ⇒ (first 3 minutes) ⇒ (primeros 3 minutos)
+(keyframes removidos) ⇒ (keyframes removed) ⇒ (fotogramas clave eliminados)
+O áudio extraído não acompanha a rampa ⇒ The extracted audio does not follow the ramp ⇒ El audio extraído no sigue la rampa
+Curvas ⇒ Curves ⇒ Curvas
+Luma ⇒ Luma ⇒ Luma
+Vermelho ⇒ Red ⇒ Rojo
+Verde ⇒ Green ⇒ Verde
+Azul ⇒ Blue ⇒ Azul
+Laranja ⇒ Orange ⇒ Naranja
+Amarelo ⇒ Yellow ⇒ Amarillo
+Ciano ⇒ Cyan ⇒ Cian
+Roxo ⇒ Purple ⇒ Morado
+Magenta ⇒ Magenta ⇒ Magenta
+Clique para criar um ponto, arraste para ajustar e dê duplo clique num ponto para removê-lo. ⇒ Click to create a point, drag to adjust and double-click a point to remove it. ⇒ Haz clic para crear un punto, arrastra para ajustar y haz doble clic en un punto para quitarlo.
+Redefinir curvas ⇒ Reset curves ⇒ Restablecer curvas
+HSL ⇒ HSL ⇒ HSL
+Matiz ⇒ Hue ⇒ Matiz
+Luminosidade ⇒ Lightness ⇒ Luminosidad
+Redefinir HSL ⇒ Reset HSL ⇒ Restablecer HSL
+Remover plano de fundo (IA) ⇒ Remove background (AI) ⇒ Quitar fondo (IA)
+Disponível no aplicativo instalado. ⇒ Available in the installed app. ⇒ Disponible en la aplicación instalada.
+Recorta a pessoa do fundo sem precisar de tela verde. Roda no seu computador, usando a placa de vídeo. É preciso baixar o mecanismo uma única vez (cerca de 210 MB). ⇒ Cuts the person out of the background without a green screen. Runs on your computer, using the graphics card. The engine must be downloaded once (about 210 MB). ⇒ Recorta a la persona del fondo sin pantalla verde. Se ejecuta en tu equipo, usando la tarjeta gráfica. Hay que descargar el motor una sola vez (unos 210 MB).
+Baixar mecanismo de IA ⇒ Download AI engine ⇒ Descargar motor de IA
+Baixando o mecanismo de IA… ⇒ Downloading the AI engine… ⇒ Descargando el motor de IA…
+Verificando… ⇒ Checking… ⇒ Comprobando…
+Outro clipe está sendo processado. Aguarde terminar. ⇒ Another clip is being processed. Wait for it to finish. ⇒ Se está procesando otro clip. Espera a que termine.
+O recorte precisa do arquivo original do vídeo. ⇒ The cutout needs the original video file. ⇒ El recorte necesita el archivo original del vídeo.
+Fundo removido ⇒ Background removed ⇒ Fondo quitado
+O recorte vale para o trecho que você processou. Mexer em cor, texto ou posição não precisa refazer. ⇒ The cutout applies to the part you processed. Changing color, text or position does not require redoing it. ⇒ El recorte vale para el tramo que procesaste. Cambiar color, texto o posición no obliga a rehacerlo.
+Refazer ⇒ Redo ⇒ Rehacer
+Remover recorte ⇒ Remove cutout ⇒ Quitar recorte
+O recorte existente cobre só parte deste clipe (o trecho foi estendido). Refaça para cobrir tudo. ⇒ The existing cutout covers only part of this clip (the segment was extended). Redo it to cover everything. ⇒ El recorte existente cubre solo parte de este clip (se amplió el tramo). Rehazlo para cubrirlo todo.
+Processa só o trecho que está na linha do tempo. Corte o que não vai usar antes, para ser mais rápido. Dá para continuar editando enquanto processa. ⇒ Processes only the part that is on the timeline. Cut what you will not use first, to make it faster. You can keep editing while it processes. ⇒ Procesa solo el tramo que está en la línea de tiempo. Corta antes lo que no vayas a usar para que sea más rápido. Puedes seguir editando mientras procesa.
+Remover plano de fundo ⇒ Remove background ⇒ Quitar fondo
+Analisando o vídeo… ⇒ Analyzing the video… ⇒ Analizando el vídeo…
+quadros/s ⇒ frames/s ⇒ fotogramas/s
+faltam ⇒ remaining ⇒ faltan
+Recorte pronto ⇒ Cutout ready ⇒ Recorte listo
+quadros ⇒ frames ⇒ fotogramas
+placa de vídeo ⇒ graphics card ⇒ tarjeta gráfica
+processador ⇒ processor ⇒ procesador
+Não foi possível baixar o mecanismo de IA: ⇒ Could not download the AI engine: ⇒ No se pudo descargar el motor de IA:
+Mecanismo de IA instalado! ⇒ AI engine installed! ⇒ ¡Motor de IA instalado!
+Não foi possível remover o fundo: ⇒ Could not remove the background: ⇒ No se pudo quitar el fondo:
+Baixar o mecanismo de IA (cerca de 210 MB) de nuget.org e github.com? É feito uma única vez e roda no seu computador. ⇒ Download the AI engine (about 210 MB) from nuget.org and github.com? It is done only once and runs on your computer. ⇒ ¿Descargar el motor de IA (unos 210 MB) de nuget.org y github.com? Se hace una sola vez y se ejecuta en tu equipo.
+Cancelado. ⇒ Canceled. ⇒ Cancelado.
+Baixando… ⇒ Downloading… ⇒ Descargando…
+Remove o fundo de pessoas no vídeo, usando a placa de vídeo (DirectML). Baixado uma única vez. ⇒ Removes the background behind people in the video, using the graphics card (DirectML). Downloaded only once. ⇒ Quita el fondo detrás de las personas del vídeo, usando la tarjeta gráfica (DirectML). Se descarga una sola vez.
+Remover este componente? Você poderá baixá-lo de novo depois. ⇒ Remove this component? You can download it again later. ⇒ ¿Quitar este componente? Podrás descargarlo de nuevo después.
+≈ 210 MB ⇒ ≈ 210 MB ⇒ ≈ 210 MB
+Predefinições ⇒ Presets ⇒ Preajustes
+Predefinições de áudio ⇒ Audio presets ⇒ Preajustes de audio
+O que copiar ⇒ What to copy ⇒ Qué copiar
+Cor e efeitos ⇒ Color and effects ⇒ Color y efectos
+Posição e imagem ⇒ Position and image ⇒ Posición e imagen
+Tudo (inclui áudio) ⇒ Everything (includes audio) ⇒ Todo (incluye audio)
+Aplicar ⇒ Apply ⇒ Aplicar
+Todos ⇒ All ⇒ Todos
+Aplicar a todos os clipes ⇒ Apply to all clips ⇒ Aplicar a todos los clips
+Salvar predefinição… ⇒ Save preset… ⇒ Guardar preajuste…
+Aplicar ao clipe selecionado ⇒ Apply to the selected clip ⇒ Aplicar al clip seleccionado
+Excluir predefinição ⇒ Delete preset ⇒ Eliminar preajuste
+Copia os ajustes deste clipe para todos os outros clipes ⇒ Copies this clip's settings to all other clips ⇒ Copia los ajustes de este clip a todos los demás clips
+Nome da predefinição: ⇒ Preset name: ⇒ Nombre del preajuste:
+Predefinição salva. ⇒ Preset saved. ⇒ Preajuste guardado.
+Nenhum outro clipe mudou. ⇒ No other clip changed. ⇒ Ningún otro clip cambió.
+Aplicado a ⇒ Applied to ⇒ Aplicado a
+clipe ⇒ clip ⇒ clip
+clipes ⇒ clips ⇒ clips
+Nada mudou neste clipe. ⇒ Nothing changed on this clip. ⇒ Nada cambió en este clip.
+Mistura ⇒ Blend ⇒ Mezcla
+Modo de mistura ⇒ Blend mode ⇒ Modo de mezcla
+Normal ⇒ Normal ⇒ Normal
+Multiplicar ⇒ Multiply ⇒ Multiplicar
+Tela (clarear) ⇒ Screen ⇒ Pantalla
+Sobrepor ⇒ Overlay ⇒ Superponer
+Escurecer ⇒ Darken ⇒ Oscurecer
+Clarear ⇒ Lighten ⇒ Aclarar
+Subexposição de cor ⇒ Color dodge ⇒ Subexponer color
+Superexposição de cor ⇒ Color burn ⇒ Sobreexponer color
+Luz direta ⇒ Hard light ⇒ Luz fuerte
+Luz suave ⇒ Soft light ⇒ Luz suave
+Diferença ⇒ Difference ⇒ Diferencia
+Exclusão ⇒ Exclusion ⇒ Exclusión
+Adicionar ⇒ Add ⇒ Añadir
+Mistura este clipe com o que está embaixo dele, como em camadas. Funciona melhor em clipes acima do Vídeo 1 (por exemplo, brilhos e texturas). ⇒ Blends this clip with what is below it, like layers. Works best on clips above Video 1 (for example, glows and textures). ⇒ Mezcla este clip con lo que hay debajo, como en capas. Funciona mejor en clips por encima de Vídeo 1 (por ejemplo, brillos y texturas).
+Estabilização ⇒ Stabilization ⇒ Estabilización
+A estabilização precisa do arquivo original do vídeo. ⇒ Stabilization needs the original video file. ⇒ La estabilización necesita el archivo original del vídeo.
+Outro clipe está sendo analisado. Aguarde terminar. ⇒ Another clip is being analyzed. Wait for it to finish. ⇒ Se está analizando otro clip. Espera a que termine.
+Estabilizar ⇒ Stabilize ⇒ Estabilizar
+(aparece ao exportar) ⇒ (appears on export) ⇒ (aparece al exportar)
+Suavidade ⇒ Smoothness ⇒ Suavidad
+Refazer análise ⇒ Redo analysis ⇒ Rehacer análisis
+A análise existente não cobre o trecho atual (ele foi cortado ou estendido). Refaça a análise. ⇒ The existing analysis does not cover the current segment (it was cut or extended). Redo the analysis. ⇒ El análisis existente no cubre el tramo actual (se cortó o amplió). Rehaz el análisis.
+Reduz tremidas de câmera. Analisa só o trecho que está na linha do tempo e aplica a correção ao exportar. Corte o que não vai usar antes, para ser mais rápido. ⇒ Reduces camera shake. Analyzes only the part on the timeline and applies the correction on export. Cut what you will not use first, to make it faster. ⇒ Reduce las sacudidas de cámara. Analiza solo el tramo de la línea de tiempo y aplica la corrección al exportar. Corta antes lo que no vayas a usar para que sea más rápido.
+Analisar e estabilizar ⇒ Analyze and stabilize ⇒ Analizar y estabilizar
+Analisando o movimento… ⇒ Analyzing the motion… ⇒ Analizando el movimiento…
+Análise pronta ⇒ Analysis ready ⇒ Análisis listo
+A estabilização aparece ao exportar. ⇒ The stabilization shows up on export. ⇒ La estabilización aparece al exportar.
+Não foi possível estabilizar: ⇒ Could not stabilize: ⇒ No se pudo estabilizar:
+Isolar voz ⇒ Isolate voice ⇒ Aislar voz
+(reduz música e ruído · ao exportar) ⇒ (reduces music and noise · on export) ⇒ (reduce música y ruido · al exportar)
+Intensidade do isolamento ⇒ Isolation strength ⇒ Intensidad del aislamiento
+Ajustes ⇒ Adjust ⇒ Ajustes
+Animação ⇒ Animation ⇒ Animación
+Pulsar ⇒ Pulse ⇒ Pulsar
+Batida ⇒ Beat ⇒ Latido
+Flutuar ⇒ Float ⇒ Flotar
+Aproximar devagar ⇒ Slow zoom in ⇒ Acercar despacio
+Afastar devagar ⇒ Slow zoom out ⇒ Alejar despacio
+Panorâmica ⇒ Pan ⇒ Panorámica
+Giro completo ⇒ Full spin ⇒ Giro completo
+Combinação ⇒ Combo ⇒ Combinación
+Intensidade ⇒ Strength ⇒ Intensidad
+A animação de combinação acontece durante todo o clipe, ao mesmo tempo que a entrada e a saída. ⇒ The combo animation plays during the whole clip, together with the in and out animations. ⇒ La animación combinada ocurre durante todo el clip, junto con la entrada y la salida.
+Em clipes longos (mais de 25 s) movimentos rápidos, como Tremer, podem sair menos fluidos na exportação. ⇒ On long clips (over 25 s), fast movements such as Shake may look less smooth when exported. ⇒ En clips largos (más de 25 s) los movimientos rápidos, como Temblar, pueden verse menos fluidos al exportar.
+clipes selecionados ⇒ clips selected ⇒ clips seleccionados
+os ajustes abaixo valem para o clipe principal. Para copiar para todos os selecionados, use Predefinições › Aplicar a todos os clipes. ⇒ the settings below apply to the main clip. To copy them to all selected clips, use Presets › Apply to all clips. ⇒ los ajustes de abajo valen para el clip principal. Para copiarlos a todos los seleccionados, usa Preajustes › Aplicar a todos los clips.
+Selecione clipes de vídeo ou imagem ⇒ Select video or image clips ⇒ Selecciona clips de vídeo o imagen
+Posicione o cursor dentro dos clipes selecionados ⇒ Place the cursor inside the selected clips ⇒ Coloca el cursor dentro de los clips seleccionados
+Faixa travada ⇒ Track locked ⇒ Pista bloqueada
+Filtros e efeitos ⇒ Filters and effects ⇒ Filtros y efectos
+Nenhum filtro ou efeito neste clipe. Escolha nas abas Filtros e Efeitos, à esquerda. ⇒ No filters or effects on this clip. Pick them in the Filters and Effects tabs on the left. ⇒ Ningún filtro ni efecto en este clip. Elígelos en las pestañas Filtros y Efectos, a la izquierda.
+Filtro ⇒ Filter ⇒ Filtro
+Efeito ⇒ Effect ⇒ Efecto
+Removido ⇒ Removed ⇒ Eliminado
+Filtro removido ⇒ Filter removed ⇒ Filtro eliminado
+Efeitos removidos ⇒ Effects removed ⇒ Efectos eliminados
+Filtro aplicado ⇒ Filter applied ⇒ Filtro aplicado
+Efeito aplicado ⇒ Effect applied ⇒ Efecto aplicado
+Selecione um clipe de vídeo ou imagem na linha do tempo ⇒ Select a video or image clip on the timeline ⇒ Selecciona un clip de vídeo o imagen en la línea de tiempo
+Transição entre clipes ⇒ Transition between clips ⇒ Transición entre clips
+Mistura o fim do clipe da esquerda com o começo do clipe da direita. Para animar um clipe sozinho, use a aba Animação. ⇒ Blends the end of the left clip with the start of the right clip. To animate a single clip, use the Animation tab. ⇒ Mezcla el final del clip izquierdo con el inicio del derecho. Para animar un clip solo, usa la pestaña Animación.
+Duração ⇒ Duration ⇒ Duración
+Remover transição ⇒ Remove transition ⇒ Eliminar transición
+Transição removida ⇒ Transition removed ⇒ Transición eliminada
+Transição ⇒ Transition ⇒ Transición
+Adicionar transição ⇒ Add transition ⇒ Añadir transición
+Escolha uma transição acima. Com a junção selecionada, Delete remove a transição. ⇒ Pick a transition above. With the junction selected, Delete removes the transition. ⇒ Elige una transición arriba. Con la unión seleccionada, Supr elimina la transición.
+Os dois clipes precisam estar encostados na mesma faixa ⇒ Both clips must touch on the same track ⇒ Los dos clips deben estar pegados en la misma pista
+Sem material extra nos clipes: a transição vira uma animação de entrada. ⇒ No extra footage on the clips: the transition becomes an entrance animation. ⇒ Sin material extra en los clips: la transición pasa a ser una animación de entrada.
+Os clipes não têm material extra (antes do início do da direita nem depois do fim do da esquerda). A transição funciona como uma animação de entrada. Corte um pouco o início ou o fim dos clipes para liberar material. ⇒ The clips have no extra footage (before the start of the right one or after the end of the left one). The transition works as an entrance animation. Trim the start or end of the clips a little to free up footage. ⇒ Los clips no tienen material extra (antes del inicio del derecho ni después del final del izquierdo). La transición funciona como una animación de entrada. Recorta un poco el inicio o el final de los clips para liberar material.
+Transição = mistura entre dois clipes. Arraste um card até o <b>+</b> entre os clipes, ou selecione a junção e clique. Passe o mouse para ver a prévia. ⇒ Transition = a blend between two clips. Drag a card to the <b>+</b> between the clips, or select the junction and click. Hover to see the preview. ⇒ Transición = mezcla entre dos clips. Arrastra una tarjeta hasta el <b>+</b> entre los clips, o selecciona la unión y haz clic. Pasa el ratón para ver la vista previa.
+Selecione a junção entre dois clipes (o + na linha do tempo) ou arraste o card até ela ⇒ Select the junction between two clips (the + on the timeline) or drag the card onto it ⇒ Selecciona la unión entre dos clips (el + en la línea de tiempo) o arrastra la tarjeta hasta ella
+RE: ^Há material extra para ([\d.]+) s\. A transição usa esse tempo\.$ ⇒ There is extra footage for $1 s. The transition uses that time. ⇒ Hay material extra para $1 s. La transición usa ese tiempo.
+Fade in do áudio (s) ⇒ Audio fade in (s) ⇒ Fade in del audio (s)
+Fade out do áudio (s) ⇒ Audio fade out (s) ⇒ Fade out del audio (s)
+Batimento ⇒ Heartbeat ⇒ Latido
+Respirar ⇒ Breathe ⇒ Respirar
+Pêndulo ⇒ Pendulum ⇒ Péndulo
+Ondular ⇒ Wobble ⇒ Ondular
+Quicar ⇒ Bounce ⇒ Rebotar
+Zoom vai e volta ⇒ Zoom in and out ⇒ Zoom de ida y vuelta
+Panorâmica para a direita ⇒ Pan right ⇒ Panorámica a la derecha
+Panorâmica para cima ⇒ Pan up ⇒ Panorámica hacia arriba
+Deriva ⇒ Drift ⇒ Deriva
+Rotação lenta ⇒ Slow rotation ⇒ Rotación lenta
+Glitch ⇒ Glitch ⇒ Glitch
+Piscar ⇒ Flicker ⇒ Parpadeo
+Escolha uma transição na aba Transições, à esquerda. A transição vale só para a imagem. ⇒ Pick a transition in the Transitions tab on the left. The transition only affects the picture. ⇒ Elige una transición en la pestaña Transiciones, a la izquierda. La transición solo afecta a la imagen.
+A transição vale só para a imagem. O áudio dos clipes não muda. ⇒ The transition only affects the picture. The clips' audio does not change. ⇒ La transición solo afecta a la imagen. El audio de los clips no cambia.

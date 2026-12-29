@@ -1,0 +1,536 @@
+Dourado ⇒ Gold ⇒ Dorado
+Dramático ⇒ Dramatic ⇒ Dramático
+Drop grave ⇒ Bass drop ⇒ Caída de graves
+Duplicar ⇒ Duplicate ⇒ Duplicar
+Duplicar clipe ⇒ Duplicate clip ⇒ Duplicar clip
+Duplicar clipe (Ctrl+D) ⇒ Duplicate clip (Ctrl+D) ⇒ Duplicar clip (Ctrl+D)
+Duração ⇒ Duration ⇒ Duración
+Duração (s) ⇒ Duration (s) ⇒ Duración (s)
+Duração da entrada (s) ⇒ Entry duration (s) ⇒ Duración de la entrada (s)
+Duração da saída (s) ⇒ Exit duration (s) ⇒ Duración de la salida (s)
+Duração padrão de imagem ⇒ Default image duration ⇒ Duración predeterminada de imagen
+Duração padrão de transição ⇒ Default transition duration ⇒ Duración predeterminada de transición
+Eco ⇒ Echo ⇒ Eco
+Editar ⇒ Edit ⇒ Editar
+Efeito de voz ⇒ Voice effect ⇒ Efecto de voz
+Efeitos ⇒ Effects ⇒ Efectos
+Efeitos de voz (clipe selecionado) ⇒ Voice effects (selected clip) ⇒ Efectos de voz (clip seleccionado)
+Efeitos sonoros ⇒ Sound effects ⇒ Efectos de sonido
+Efeitos visuais aplicados ao clipe selecionado. ⇒ Visual effects applied to the selected clip. ⇒ Efectos visuales aplicados al clip seleccionado.
+Eixo de pré-visualização ⇒ Preview axis ⇒ Eje de previsualización
+Eixo de pré-visualização (Ctrl+B): mostra o quadro sob o mouse sem mover a agulha ⇒ Preview axis (Ctrl+B): shows the frame under the mouse without moving the playhead ⇒ Eje de previsualización (Ctrl+B): muestra el fotograma bajo el ratón sin mover el cabezal
+Elipse ⇒ Ellipse ⇒ Elipse
+Em breve ⇒ Coming soon ⇒ Próximamente
+Emoções ⇒ Emotions ⇒ Emociones
+Encaixe automático ⇒ Auto snap ⇒ Ajuste automático
+Encaixe automático (N) ⇒ Auto snap (N) ⇒ Ajuste automático (N)
+Equilibrado ⇒ Balanced ⇒ Equilibrado
+Errado ✗ ⇒ Wrong ✗ ⇒ Incorrecto ✗
+Erro ⇒ Error ⇒ Error
+Erro ao preparar a exportação: ⇒ Error preparing the export: ⇒ Error al preparar la exportación:
+Erro na exportação: ⇒ Export error: ⇒ Error en la exportación:
+Erro: ⇒ Error: ⇒ Error:
+Escala ⇒ Scale ⇒ Escala
+Escolha o formato da tela. Dá para trocar a qualquer momento pelo seletor de proporção do reprodutor. ⇒ Choose the screen format. You can change it at any time with the player's aspect ratio selector. ⇒ Elige el formato de pantalla. Puedes cambiarlo en cualquier momento con el selector de proporción del reproductor.
+Escolher layout ao iniciar ⇒ Choose layout at startup ⇒ Elegir formato al iniciar
+Escolher layout… ⇒ Choose layout… ⇒ Elegir formato…
+Escuro ⇒ Dark ⇒ Oscuro
+Esmaecido ⇒ Faded ⇒ Desvaído
+Espada ⇒ Sword ⇒ Espada
+Espanhol ⇒ Spanish ⇒ Español
+Espaço ⇒ Space ⇒ Espacio
+Espelhada ⇒ Mirrored ⇒ Reflejada
+Espelhar ⇒ Flip ⇒ Reflejar
+Espelhar + vinheta ⇒ Flip + vignette ⇒ Reflejar + viñeta
+Espessura da borda ⇒ Border thickness ⇒ Grosor del borde
+Espremer ⇒ Squeeze ⇒ Aplastar
+Estalo de dedos ⇒ Finger snap ⇒ Chasquido de dedos
+Este clipe não vem de um arquivo do disco. ⇒ This clip does not come from a file on disk. ⇒ Este clip no proviene de un archivo del disco.
+Estilo ⇒ Style ⇒ Estilo
+Estrela ⇒ Star ⇒ Estrella
+Estática de rádio ⇒ Radio static ⇒ Estática de radio
+Etiquetas ⇒ Labels ⇒ Etiquetas
+Exclamação ⇒ Exclamation ⇒ Exclamación
+Excluir ⇒ Delete ⇒ Eliminar
+Excluir clipe (Del) ⇒ Delete clip (Del) ⇒ Eliminar clip (Supr)
+Excluir faixa ⇒ Delete track ⇒ Eliminar pista
+Explosão ⇒ Explosion ⇒ Explosión
+Exportar ⇒ Export ⇒ Exportar
+Exportar legendas como arquivo .srt (separado) ⇒ Export captions as a separate .srt file ⇒ Exportar subtítulos como archivo .srt (separado)
+Exportação acelerada pela placa de vídeo. ⇒ Export accelerated by the graphics card. ⇒ Exportación acelerada por la tarjeta gráfica.
+Exportação concluída ⇒ Export finished ⇒ Exportación finalizada
+Exportação concluída! ⇒ Export finished! ⇒ ¡Exportación finalizada!
+Exposição ⇒ Exposure ⇒ Exposición
+Extrair áudio do vídeo ⇒ Extract audio from video ⇒ Extraer audio del vídeo
+Extras ⇒ Extras ⇒ Extras
+Extras (modelos de IA) ⇒ Extras (AI models) ⇒ Extras (modelos de IA)
+FAIL ⇒ FAIL ⇒ FALLO
+FIM ⇒ END ⇒ FIN
+FINAL ⇒ FINAL ⇒ FINAL
+FRETE GRÁTIS ⇒ FREE SHIPPING ⇒ ENVÍO GRATIS
+Fade in (s) ⇒ Fade in (s) ⇒ Fundido de entrada (s)
+Fade out (s) ⇒ Fade out (s) ⇒ Fundido de salida (s)
+Faixa excluída ⇒ Track deleted ⇒ Pista eliminada
+Faixa travada ⇒ Track locked ⇒ Pista bloqueada
+Fala ⇒ Speech ⇒ Voz
+Fala amarelo ⇒ Yellow speech ⇒ Voz amarilla
+Fala escuro ⇒ Dark speech ⇒ Voz oscura
+Fale para testar o microfone. ⇒ Speak to test the microphone. ⇒ Habla para probar el micrófono.
+Falha ⇒ Failure ⇒ Fallo
+Falha no download: ⇒ Download failed: ⇒ Error en la descarga:
+Fechar ⇒ Close ⇒ Cerrar
+Feed Instagram ⇒ Instagram Feed ⇒ Feed de Instagram
+Feed do Instagram ⇒ Instagram feed ⇒ Feed de Instagram
+Filme / TV ⇒ Film / TV ⇒ Cine / TV
+Filme antigo ⇒ Old film ⇒ Película antigua
+Filtros ⇒ Filters ⇒ Filtros
+Fim ⇒ End ⇒ Fin
+Fim de vídeo ⇒ End of video ⇒ Fin del vídeo
+Finalizando… ⇒ Finishing… ⇒ Finalizando…
+Fino elegante ⇒ Thin elegant ⇒ Fino elegante
+Fita voltando ⇒ Rewinding tape ⇒ Cinta rebobinando
+Foco quadrado ⇒ Square focus ⇒ Foco cuadrado
+Fogo ⇒ Fire ⇒ Fuego
+Fogo crepitando ⇒ Crackling fire ⇒ Fuego crepitando
+Foi encontrado um projeto não salvo de uma sessão anterior. Deseja recuperá-lo? ⇒ An unsaved project from a previous session was found. Do you want to recover it? ⇒ Se encontró un proyecto sin guardar de una sesión anterior. ¿Quieres recuperarlo?
+Forma ⇒ Shape ⇒ Forma
+Formas ⇒ Shapes ⇒ Formas
+Formato da tela ⇒ Screen format ⇒ Formato de pantalla
+Formato de áudio ⇒ Audio format ⇒ Formato de audio
+Foto (câmera) ⇒ Photo (camera) ⇒ Foto (cámara)
+Francês ⇒ French ⇒ Francés
+Frio ⇒ Cold ⇒ Frío
+Frio intenso ⇒ Intense cold ⇒ Frío intenso
+Fundo: cantos arredondados ⇒ Background: rounded corners ⇒ Fondo: esquinas redondeadas
+Fundo: margem lateral ⇒ Background: side margin ⇒ Fondo: margen lateral
+Fundo: margem vertical ⇒ Background: vertical margin ⇒ Fondo: margen vertical
+GRÁTIS ⇒ FREE ⇒ GRATIS
+Gelo ⇒ Ice ⇒ Hielo
+Gerando sons… ⇒ Generating sounds… ⇒ Generando sonidos…
+Gerar legendas ⇒ Generate captions ⇒ Generar subtítulos
+Gerenciar extras… ⇒ Manage extras… ⇒ Gestionar extras…
+Gestos ⇒ Gestures ⇒ Gestos
+Girar ⇒ Rotate ⇒ Girar
+Giro total ⇒ Full spin ⇒ Giro completo
+Gota ⇒ Drop ⇒ Gota
+Gravando ⇒ Recording ⇒ Grabando
+Gravando… ⇒ Recording… ⇒ Grabando…
+Gravar locução ⇒ Record voice-over ⇒ Grabar locución
+Gravar locução (Alt+R) ⇒ Record voice-over (Alt+R) ⇒ Grabar locución (Alt+R)
+Graves ⇒ Bass ⇒ Graves
+Grito ⇒ Scream ⇒ Grito
+Hexágono ⇒ Hexagon ⇒ Hexágono
+Hmm... ⇒ Hmm... ⇒ Mmm...
+Há uma exportação em andamento. Fechar mesmo assim? ⇒ An export is in progress. Close anyway? ⇒ Hay una exportación en curso. ¿Cerrar de todos modos?
+INSCREVA-SE ⇒ SUBSCRIBE ⇒ SUSCRÍBETE
+INSCRITO ✓ ⇒ SUBSCRIBED ✓ ⇒ SUSCRITO ✓
+Ideia ⇒ Idea ⇒ Idea
+Idioma ⇒ Language ⇒ Idioma
+Idioma do programa ⇒ Program language ⇒ Idioma del programa
+Idioma falado ⇒ Spoken language ⇒ Idioma hablado
+Imagem ⇒ Image ⇒ Imagen
+Impacto ⇒ Impact ⇒ Impacto
+Importar ⇒ Import ⇒ Importar
+Importar legendas (.srt) ⇒ Import captions (.srt) ⇒ Importar subtítulos (.srt)
+Importar mídia ⇒ Import media ⇒ Importar medios
+Importar áudio ⇒ Import audio ⇒ Importar audio
+Inglês ⇒ English ⇒ Inglés
+Iniciando download… ⇒ Starting download… ⇒ Iniciando descarga…
+Inscreva-se ⇒ Subscribe ⇒ Suscríbete
+Inscrito ✓ ⇒ Subscribed ✓ ⇒ Suscrito ✓
+Instalar ⇒ Install ⇒ Instalar
+Intensidade do efeito ⇒ Effect intensity ⇒ Intensidad del efecto
+Inverter máscara ⇒ Invert mask ⇒ Invertir máscara
+Início ⇒ Start ⇒ Inicio
+Início (s) ⇒ Start (s) ⇒ Inicio (s)
+Ir para o primeiro quadro ⇒ Go to first frame ⇒ Ir al primer fotograma
+Ir para o último quadro ⇒ Go to last frame ⇒ Ir al último fotograma
+Italiano ⇒ Italian ⇒ Italiano
+Japonês ⇒ Japanese ⇒ Japonés
+Já existe uma transcrição em andamento. ⇒ A transcription is already in progress. ⇒ Ya hay una transcripción en curso.
+Karaokê ⇒ Karaoke ⇒ Karaoke
+Karaokê (destaque) ⇒ Karaoke (highlight) ⇒ Karaoke (resaltado)
+Karaokê com pulo ⇒ Karaoke with jump ⇒ Karaoke con salto
+Karaokê menta ⇒ Mint karaoke ⇒ Karaoke menta
+Karaokê pulo ⇒ Karaoke jump ⇒ Karaoke salto
+Karaokê roxo ⇒ Purple karaoke ⇒ Karaoke morado
+LANÇAMENTO ⇒ LAUNCH ⇒ LANZAMIENTO
+LINK NA BIO ⇒ LINK IN BIO ⇒ ENLACE EN LA BIO
+LINK NA DESCRIÇÃO ⬇ ⇒ LINK IN DESCRIPTION ⬇ ⇒ ENLACE EN LA DESCRIPCIÓN ⬇
+Largura ⇒ Width ⇒ Anchura
+Largura do GIF ⇒ GIF width ⇒ Anchura del GIF
+Lavado ⇒ Washed out ⇒ Lavado
+Legenda ⇒ Caption ⇒ Subtítulo
+Legenda amarela ⇒ Yellow caption ⇒ Subtítulo amarillo
+Legenda c/ caixa ⇒ Caption with box ⇒ Subtítulo con caja
+Legenda limpa ⇒ Clean caption ⇒ Subtítulo limpio
+Legendas ⇒ Captions ⇒ Subtítulos
+Legendas automáticas ⇒ Auto captions ⇒ Subtítulos automáticos
+Legendas automáticas · Preciso na placa de vídeo ⇒ Auto captions · Accurate on graphics card ⇒ Subtítulos automáticos · Preciso en la tarjeta gráfica
+Legendas automáticas · Preciso no processador ⇒ Auto captions · Accurate on processor ⇒ Subtítulos automáticos · Preciso en el procesador
+Legendas automáticas · Rápido ⇒ Auto captions · Fast ⇒ Subtítulos automáticos · Rápido
+Letra por letra ⇒ Letter by letter ⇒ Letra por letra
+Ligado ⇒ On ⇒ Activado
+Limpar ⇒ Clear ⇒ Limpiar
+Linha ⇒ Line ⇒ Línea
+Linha do tempo ⇒ Timeline ⇒ Línea de tiempo
+Link na descrição ⇒ Link in description ⇒ Enlace en la descripción
+Locução ⇒ Voice-over ⇒ Locución
+Locução gravada e adicionada à faixa de Áudio ⇒ Voice-over recorded and added to the Audio track ⇒ Locución grabada y añadida a la pista de audio
+Losango ⇒ Diamond ⇒ Rombo
+MAIS VENDIDO ⇒ BEST SELLER ⇒ MÁS VENDIDO
+Magia ⇒ Magic ⇒ Magia
+Manchete ⇒ Headline ⇒ Titular
+Manter legendas gravadas no vídeo mesmo assim ⇒ Keep captions burned into the video anyway ⇒ Mantener subtítulos grabados en el vídeo de todos modos
+Marca-texto ⇒ Highlighter ⇒ Marcador
+Marcadores ⇒ Markers ⇒ Marcadores
+Matiz ⇒ Hue ⇒ Matiz
+Matiz (tint) ⇒ Tint ⇒ Tinte
+Mecanismo de IA (ONNX Runtime) ⇒ AI engine (ONNX Runtime) ⇒ Motor de IA (ONNX Runtime)
+Megafone ⇒ Megaphone ⇒ Megáfono
+Meios-tons ⇒ Midtones ⇒ Medios tonos
+Melhor qualidade ⇒ Best quality ⇒ Mejor calidad
+Meta ⇒ Goal ⇒ Meta
+Meu projeto ⇒ My project ⇒ Mi proyecto
+Meu sticker ⇒ My sticker ⇒ Mi sticker
+Meus stickers ⇒ My stickers ⇒ Mis stickers
+Microfone ⇒ Microphone ⇒ Micrófono
+Microfone da locução ⇒ Voice-over microphone ⇒ Micrófono de la locución
+Microfone padrão do sistema ⇒ System default microphone ⇒ Micrófono predeterminado del sistema
+Modelo Whisper grande no processador. Mais lento, bem fiel. ⇒ Large Whisper model on the processor. Slower, very accurate. ⇒ Modelo Whisper grande en el procesador. Más lento, muy fiel.
+Modelo Whisper pequeno. Rápido, mas erra mais palavras. ⇒ Small Whisper model. Fast, but makes more mistakes. ⇒ Modelo Whisper pequeño. Rápido, pero se equivoca más.
+Modelo de legendas ⇒ Captions model ⇒ Modelo de subtítulos
+Modelo instalado! Agora clique em Gerar legendas. ⇒ Model installed! Now click Generate captions. ⇒ ¡Modelo instalado! Ahora haz clic en Generar subtítulos.
+Modo compatível (gravação em tempo real). ⇒ Compatible mode (real-time recording). ⇒ Modo compatible (grabación en tiempo real).
+Moeda ⇒ Coin ⇒ Moneda
+Mostra a janela de plataforma e formato. ⇒ Shows the platform and format window. ⇒ Muestra la ventana de plataforma y formato.
+Mostrar na pasta ⇒ Show in folder ⇒ Mostrar en la carpeta
+Motor de vídeo (ffmpeg) ⇒ Video engine (ffmpeg) ⇒ Motor de vídeo (ffmpeg)
+Movimento contínuo ⇒ Continuous motion ⇒ Movimiento continuo
+Mudar cor 180° ⇒ Shift color 180° ⇒ Cambiar color 180°
+Mudar cor 270° ⇒ Shift color 270° ⇒ Cambiar color 270°
+Mudar cor 90° ⇒ Shift color 90° ⇒ Cambiar color 90°
+Murmúrio de multidão ⇒ Crowd murmur ⇒ Murmullo de multitud
+Máscara ⇒ Mask ⇒ Máscara
+Máx. caracteres por legenda ⇒ Max characters per caption ⇒ Máx. caracteres por subtítulo
+NOVO VÍDEO ⇒ NEW VIDEO ⇒ NUEVO VÍDEO
+NOVO! ⇒ NEW! ⇒ ¡NUEVO!
+Natureza ⇒ Nature ⇒ Naturaleza
+Negrito ⇒ Bold ⇒ Negrita
+Nenhum ⇒ None ⇒ Ninguno
+Nenhuma ⇒ None ⇒ Ninguna
+Nenhuma fala detectada. ⇒ No speech detected. ⇒ No se detectó voz.
+Nenhuma mídia ainda. ⇒ No media yet. ⇒ Aún no hay medios.
+Neon ⇒ Neon ⇒ Neón
+Neon forte ⇒ Strong neon ⇒ Neón intenso
+Neon menta ⇒ Mint neon ⇒ Neón menta
+Neon pulsante ⇒ Pulsing neon ⇒ Neón pulsante
+Neon rosa ⇒ Pink neon ⇒ Neón rosa
+Nome ⇒ Name ⇒ Nombre
+Nome do projeto ⇒ Project name ⇒ Nombre del proyecto
+Notificação ⇒ Notification ⇒ Notificación
+Novo projeto ⇒ New project ⇒ Nuevo proyecto
+NÃO ⇒ NO ⇒ NO
+Não afeta a exportação. ⇒ Does not affect the export. ⇒ No afecta a la exportación.
+Não foi possível abrir: ⇒ Could not open: ⇒ No se pudo abrir:
+Não foi possível ler o arquivo arrastado. Use o botão Importar. ⇒ Could not read the dragged file. Use the Import button. ⇒ No se pudo leer el archivo arrastrado. Usa el botón Importar.
+Não foi possível ler: ⇒ Could not read: ⇒ No se pudo leer:
+Não foi possível salvar o .srt: ⇒ Could not save the .srt: ⇒ No se pudo guardar el .srt:
+Não foi possível salvar: ⇒ Could not save: ⇒ No se pudo guardar:
+Não foi possível usar o microfone: ⇒ Could not use the microphone: ⇒ No se pudo usar el micrófono:
+Não instalado ⇒ Not installed ⇒ No instalado
+Não mostrar esta janela ao abrir o programa ⇒ Don't show this window when opening the program ⇒ No mostrar esta ventana al abrir el programa
+Não salvar ⇒ Don't save ⇒ No guardar
+Nível de entrada ⇒ Input level ⇒ Nivel de entrada
+O download do modelo já está em andamento… ⇒ The model download is already in progress… ⇒ La descarga del modelo ya está en curso…
+OFERTA ⇒ DEAL ⇒ OFERTA
+OMG ⇒ OMG ⇒ OMG
+OVNI ⇒ UFO ⇒ OVNI
+Objetos ⇒ Objects ⇒ Objetos
+Ocultar/mostrar faixa ⇒ Hide/show track ⇒ Ocultar/mostrar pista
+Oi! ⇒ Hi! ⇒ ¡Hola!
+Olha isso! ⇒ Look at this! ⇒ ¡Mira esto!
+Onda ⇒ Wave ⇒ Onda
+Onda neon ⇒ Neon wave ⇒ Onda neón
+Onde vai ser publicado? ⇒ Where will it be published? ⇒ ¿Dónde se publicará?
+Onde você ouve o projeto, a prévia e os efeitos. ⇒ Where you hear the project, the preview and the effects. ⇒ Dónde escuchas el proyecto, la vista previa y los efectos.
+Opacidade ⇒ Opacity ⇒ Opacidad
+Original ⇒ Original ⇒ Original
+Os extras são gerenciados pelo aplicativo instalado. ⇒ Extras are managed by the installed app. ⇒ Los extras se gestionan desde la aplicación instalada.
+Ou importe um arquivo ⇒ Or import a file ⇒ O importa un archivo
+PARABÉNS ⇒ CONGRATULATIONS ⇒ FELICIDADES
+PARTE 1 ⇒ PART 1 ⇒ PARTE 1
+PARTE 2 ⇒ PART 2 ⇒ PARTE 2
+PROMO -50% ⇒ PROMO -50% ⇒ PROMO -50%
+PROMOÇÃO ⇒ SALE ⇒ PROMOCIÓN
+Palavra por palavra ⇒ Word by word ⇒ Palabra por palabra
+Parar ⇒ Stop ⇒ Detener
+Passos ⇒ Steps ⇒ Pasos
+Pasta padrão de exportação ⇒ Default export folder ⇒ Carpeta de exportación predeterminada
+Pensamento ⇒ Thought ⇒ Pensamiento
+Pensando ⇒ Thinking ⇒ Pensando
+Pentágono ⇒ Pentagon ⇒ Pentágono
+Pergunta ⇒ Question ⇒ Pregunta
+Play / Pausa ⇒ Play / Pause ⇒ Reproducir / Pausa
+Play / Pausa (Espaço) ⇒ Play / Pause (Space) ⇒ Reproducir / Pausa (Espacio)
+Ponto de corte anterior ⇒ Previous cut point ⇒ Punto de corte anterior
+Pop nas palavras ⇒ Pop on words ⇒ Pop en las palabras
+Porta batendo ⇒ Door slam ⇒ Portazo
+Português ⇒ Portuguese ⇒ Portugués
+Português (Brasil) ⇒ Portuguese (Brazil) ⇒ Portugués (Brasil)
+Posição X ⇒ Position X ⇒ Posición X
+Posição Y ⇒ Position Y ⇒ Posición Y
+Post quadrado ⇒ Square post ⇒ Publicación cuadrada
+Posts e carrosséis ⇒ Posts and carousels ⇒ Publicaciones y carruseles
+Precisa na placa de vídeo (mais rápida) ⇒ Accurate on graphics card (fastest) ⇒ Preciso en la tarjeta gráfica (más rápido)
+Precisa no processador ⇒ Accurate on processor ⇒ Preciso en el procesador
+Predefinição ⇒ Preset ⇒ Preajuste
+Preparando exportação… ⇒ Preparing export… ⇒ Preparando exportación…
+Pressione a nova tecla… (Esc cancela) ⇒ Press the new key… (Esc cancels) ⇒ Pulsa la nueva tecla… (Esc cancela)
+Preto e branco ⇒ Black and white ⇒ Blanco y negro
+Preview ⇒ Preview ⇒ Vista previa
+Projeto ⇒ Project ⇒ Proyecto
+Projeto ZL Cut ⇒ ZL Cut project ⇒ Proyecto ZL Cut
+Projeto salvo ⇒ Project saved ⇒ Proyecto guardado
+Promoção ⇒ Promotion ⇒ Promoción
+Pronto para gravar a partir de ⇒ Ready to record from ⇒ Listo para grabar desde
+Pronto! ⇒ Done! ⇒ ¡Listo!
+Proporção ⇒ Aspect ratio ⇒ Proporción
+Pré-visualização: ⇒ Preview: ⇒ Vista previa:
+Próximo ponto de corte ⇒ Next cut point ⇒ Siguiente punto de corte
+Próximo quadro ⇒ Next frame ⇒ Siguiente fotograma
+Pula os silêncios na hora de transcrever. ⇒ Skips silences when transcribing. ⇒ Omite los silencios al transcribir.
+Pulsar ⇒ Pulse ⇒ Pulsar
+Pulsar luz ⇒ Pulse light ⇒ Pulsar luz
+Pulsar zoom ⇒ Pulse zoom ⇒ Pulsar zoom
+Pulso + zoom ⇒ Pulse + zoom ⇒ Pulso + zoom
+Pôr do sol ⇒ Sunset ⇒ Puesta de sol
+Quadrado ⇒ Square ⇒ Cuadrado
+Quadro anterior ⇒ Previous frame ⇒ Fotograma anterior
+Qualidade ⇒ Quality ⇒ Calidad
+Qualidade constante ⇒ Constant quality ⇒ Calidad constante
+Qualidade de trabalho ⇒ Working quality ⇒ Calidad de trabajo
+Qualidade do preview ⇒ Preview quality ⇒ Calidad de la vista previa
+Qualidade do preview (não afeta a exportação) ⇒ Preview quality (does not affect the export) ⇒ Calidad de la vista previa (no afecta a la exportación)
+Quente ⇒ Warm ⇒ Cálido
+Quicar ⇒ Bounce ⇒ Rebotar
+Quicar rosa ⇒ Pink bounce ⇒ Rebote rosa
+Reabrir o último projeto ⇒ Reopen the last project ⇒ Reabrir el último proyecto
+Realces ⇒ Highlights ⇒ Luces
+Reações ⇒ Reactions ⇒ Reacciones
+Recomendada ⇒ Recommended ⇒ Recomendada
+Recorte de pessoas e fala sintética. Em estudo para uma próxima versão. ⇒ People cutout and synthetic speech. Being studied for a future version. ⇒ Recorte de personas y voz sintética. En estudio para una próxima versión.
+Recupera o trabalho se o programa fechar de repente. ⇒ Recovers your work if the program closes unexpectedly. ⇒ Recupera tu trabajo si el programa se cierra de repente.
+Redefinir ajustes ⇒ Reset adjustments ⇒ Restablecer ajustes
+Redefinir atalhos ⇒ Reset shortcuts ⇒ Restablecer atajos
+Redefinir cor ⇒ Reset color ⇒ Restablecer color
+Redes sociais ⇒ Social media ⇒ Redes sociales
+Redes+ ⇒ Social+ ⇒ Redes+
+Reels · Shorts · TikTok ⇒ Reels · Shorts · TikTok ⇒ Reels · Shorts · TikTok
+Refazer ⇒ Redo ⇒ Rehacer
+Refazer (Ctrl+Shift+Z) ⇒ Redo (Ctrl+Shift+Z) ⇒ Rehacer (Ctrl+Shift+Z)
+Refazer (Ctrl+Y) ⇒ Redo (Ctrl+Y) ⇒ Rehacer (Ctrl+Y)
+Remover ⇒ Remove ⇒ Quitar
+Remover este modelo? Você poderá baixá-lo de novo depois. ⇒ Remove this model? You can download it again later. ⇒ ¿Quitar este modelo? Podrás descargarlo de nuevo más tarde.
+Renderizando ⇒ Rendering ⇒ Renderizando
+Renderizando… ⇒ Rendering… ⇒ Renderizando…
+Reprodutor ⇒ Player ⇒ Reproductor
+Reproduzir ⇒ Play ⇒ Reproducir
+Resolução ⇒ Resolution ⇒ Resolución
+Retrato ⇒ Portrait ⇒ Retrato
+Retrô ⇒ Retro ⇒ Retro
+Retângulo ⇒ Rectangle ⇒ Rectángulo
+Retângulo verde ⇒ Green rectangle ⇒ Rectángulo verde
+Retângulo vermelho ⇒ Red rectangle ⇒ Rectángulo rojo
+Revelar ⇒ Reveal ⇒ Revelar
+Revelar da direita ⇒ Reveal from right ⇒ Revelar desde la derecha
+Revelar de baixo ⇒ Reveal from bottom ⇒ Revelar desde abajo
+Revelar de cima ⇒ Reveal from top ⇒ Revelar desde arriba
+Revelar desfoque ⇒ Blur reveal ⇒ Revelar desenfoque
+Reverberação ⇒ Reverb ⇒ Reverberación
+Risada falsa ⇒ Fake laugh ⇒ Risa falsa
+Riser épico ⇒ Epic riser ⇒ Riser épico
+Robô ⇒ Robot ⇒ Robot
+Rodapé informativo ⇒ Info footer ⇒ Pie informativo
+Rosa choque ⇒ Hot pink ⇒ Rosa fucsia
+Rotação ⇒ Rotation ⇒ Rotación
+Rádio ⇒ Radio ⇒ Radio
+Rápida (menos precisa) ⇒ Fast (less accurate) ⇒ Rápida (menos precisa)
+Rápido ⇒ Fast ⇒ Rápido
+SALVE 🔖 ⇒ SAVE 🔖 ⇒ GUARDA 🔖
+SEGUIR ⇒ FOLLOW ⇒ SEGUIR
+SIGA-ME ⇒ FOLLOW ME ⇒ SÍGUEME
+SIM ⇒ YES ⇒ SÍ
+Salvamento automático ⇒ Autosave ⇒ Guardado automático
+Salvar ⇒ Save ⇒ Guardar
+Salvar alterações? ⇒ Save changes? ⇒ ¿Guardar cambios?
+Salvar como… ⇒ Save as… ⇒ Guardar como…
+Salvar em ⇒ Save to ⇒ Guardar en
+Salvar projeto ⇒ Save project ⇒ Guardar proyecto
+Salvar projeto como ⇒ Save project as ⇒ Guardar proyecto como
+Salvar projeto funciona no aplicativo instalado. ⇒ Saving projects works in the installed app. ⇒ Guardar proyectos funciona en la aplicación instalada.
+Salvo em Stickers → Meus stickers ⇒ Saved in Stickers → My stickers ⇒ Guardado en Stickers → Mis stickers
+Saturação ⇒ Saturation ⇒ Saturación
+Saída de áudio ⇒ Audio output ⇒ Salida de audio
+Saída padrão do sistema ⇒ System default output ⇒ Salida predeterminada del sistema
+Saída: ⇒ Output: ⇒ Salida:
+Seguir ⇒ Follow ⇒ Seguir
+Selecione um clipe ⇒ Select a clip ⇒ Selecciona un clip
+Selecione um clipe de vídeo ⇒ Select a video clip ⇒ Selecciona un clip de vídeo
+Selecione um clipe de vídeo ou imagem na linha do tempo ⇒ Select a video or image clip on the timeline ⇒ Selecciona un clip de vídeo o imagen en la línea de tiempo
+Selecione um clipe de vídeo ou imagem na linha do tempo. ⇒ Select a video or image clip on the timeline. ⇒ Selecciona un clip de vídeo o imagen en la línea de tiempo.
+Selecione um clipe de vídeo ou imagem para fazer a correção de cor. ⇒ Select a video or image clip to color-correct it. ⇒ Selecciona un clip de vídeo o imagen para corregir el color.
+Selecione um clipe de vídeo ou áudio na linha do tempo ⇒ Select a video or audio clip on the timeline ⇒ Selecciona un clip de vídeo o audio en la línea de tiempo
+Selecione um clipe de vídeo/imagem e clique num filtro. ⇒ Select a video/image clip and click a filter. ⇒ Selecciona un clip de vídeo/imagen y haz clic en un filtro.
+Selecione um clipe e escolha a animação. O preview toca ao clicar. ⇒ Select a clip and choose the animation. The preview plays when you click. ⇒ Selecciona un clip y elige la animación. La vista previa se reproduce al hacer clic.
+Selecione um clipe na linha do tempo para editar suas propriedades. Use Ctrl + roda do mouse sobre a timeline para dar zoom nela. ⇒ Select a clip on the timeline to edit its properties. Use Ctrl + mouse wheel over the timeline to zoom it. ⇒ Selecciona un clip en la línea de tiempo para editar sus propiedades. Usa Ctrl + rueda del ratón sobre la línea de tiempo para hacer zoom.
+Selecione um clipe visual ⇒ Select a visual clip ⇒ Selecciona un clip visual
+Sem contagem ⇒ No countdown ⇒ Sin cuenta atrás
+Sem essa opção, as legendas ficam gravadas no vídeo. ⇒ Without this option, captions are burned into the video. ⇒ Sin esta opción, los subtítulos quedan grabados en el vídeo.
+Sem preenchimento ⇒ No fill ⇒ Sin relleno
+Seta ⇒ Arrow ⇒ Flecha
+Seta amarela ⇒ Yellow arrow ⇒ Flecha amarilla
+Seta fina ⇒ Thin arrow ⇒ Flecha fina
+Seta verde ⇒ Green arrow ⇒ Flecha verde
+Seta vermelha ⇒ Red arrow ⇒ Flecha roja
+Seta ← ⇒ Arrow ← ⇒ Flecha ←
+Seta ↑ ⇒ Arrow ↑ ⇒ Flecha ↑
+Seta → ⇒ Arrow → ⇒ Flecha →
+Seta ↓ ⇒ Arrow ↓ ⇒ Flecha ↓
+Seta ↗ ⇒ Arrow ↗ ⇒ Flecha ↗
+Seta ↘ ⇒ Arrow ↘ ⇒ Flecha ↘
+Setas ⇒ Arrows ⇒ Flechas
+Seu texto ⇒ Your text ⇒ Tu texto
+Seus áudios ⇒ Your audios ⇒ Tus audios
+Sino ⇒ Bell ⇒ Campana
+Sino de loja ⇒ Shop bell ⇒ Campanilla de tienda
+Sino 🔔 ⇒ Bell 🔔 ⇒ Campana 🔔
+Sirene ⇒ Siren ⇒ Sirena
+Sobre ⇒ About ⇒ Acerca de
+Soco ⇒ Punch ⇒ Puñetazo
+Sombra forte ⇒ Strong shadow ⇒ Sombra fuerte
+Sombras ⇒ Shadows ⇒ Sombras
+Sonho ⇒ Dream ⇒ Sueño
+Sticker de imagem adicionado na faixa Vídeo 2 ⇒ Image sticker added to the Video 2 track ⇒ Sticker de imagen añadido a la pista Vídeo 2
+Suavizar borda ⇒ Soften edge ⇒ Suavizar borde
+Subida ⇒ Rise ⇒ Subida
+Subir palavras ⇒ Rise words ⇒ Subir palabras
+Subir suave ⇒ Soft rise ⇒ Subida suave
+Sublinhado ⇒ Underline ⇒ Subrayado
+Sucesso ⇒ Success ⇒ Éxito
+Super saturado ⇒ Oversaturated ⇒ Sobresaturado
+Suspense ⇒ Suspense ⇒ Suspense
+Susto ⇒ Jump scare ⇒ Susto
+SÓ HOJE ⇒ TODAY ONLY ⇒ SOLO HOY
+Sépia ⇒ Sepia ⇒ Sepia
+Símbolos ⇒ Symbols ⇒ Símbolos
+TOP 1 ⇒ TOP 1 ⇒ TOP 1
+TOP 10 ⇒ TOP 10 ⇒ TOP 10
+TOP! ⇒ TOP! ⇒ ¡TOP!
+Tamanho ⇒ Size ⇒ Tamaño
+Tamanho do texto ⇒ Text size ⇒ Tamaño del texto
+Tarja preta ⇒ Black bar ⇒ Franja negra
+Taxa (kbps) ⇒ Rate (kbps) ⇒ Tasa (kbps)
+Taxa de bits ⇒ Bitrate ⇒ Tasa de bits
+Taxa de quadros ⇒ Frame rate ⇒ Fotogramas por segundo
+Taxa de quadros do projeto ⇒ Project frame rate ⇒ Fotogramas por segundo del proyecto
+Tcharam! ⇒ Ta-da! ⇒ ¡Tachán!
+Tela cheia ⇒ Fullscreen ⇒ Pantalla completa
+Tela cheia do reprodutor ⇒ Player fullscreen ⇒ Pantalla completa del reproductor
+Telefone ⇒ Phone ⇒ Teléfono
+Temperatura ⇒ Temperature ⇒ Temperatura
+Terço inferior ⇒ Lower third ⇒ Tercio inferior
+Texto ⇒ Text ⇒ Texto
+Texto aqui ⇒ Text here ⇒ Texto aquí
+Texto dentro ⇒ Text inside ⇒ Texto dentro
+Tiro ⇒ Gunshot ⇒ Disparo
+Tocar o projeto enquanto grava (use fones de ouvido) ⇒ Play the project while recording (use headphones) ⇒ Reproducir el proyecto mientras grabas (usa auriculares)
+Todos os clipes com áudio ⇒ All clips with audio ⇒ Todos los clips con audio
+Transcreve a fala do clipe com o Whisper (offline, no seu computador) e cria as legendas na linha do tempo. ⇒ Transcribes the clip's speech with Whisper (offline, on your computer) and creates the captions on the timeline. ⇒ Transcribe la voz del clip con Whisper (sin conexión, en tu ordenador) y crea los subtítulos en la línea de tiempo.
+Transcrevendo… ⇒ Transcribing… ⇒ Transcribiendo…
+Transição suave ⇒ Smooth transition ⇒ Transición suave
+Transições ⇒ Transitions ⇒ Transiciones
+Travar/destravar faixa ⇒ Lock/unlock track ⇒ Bloquear/desbloquear pista
+Tremer ⇒ Shake ⇒ Temblar
+Tremor ⇒ Tremor ⇒ Temblor
+Tremor forte ⇒ Strong tremor ⇒ Temblor fuerte
+Tremor+Vinheta ⇒ Tremor+Vignette ⇒ Temblor+Viñeta
+Triste (wah-wah) ⇒ Sad (wah-wah) ⇒ Triste (wah-wah)
+Triângulo ⇒ Triangle ⇒ Triángulo
+Trovão ⇒ Thunder ⇒ Trueno
+Título ⇒ Title ⇒ Título
+Título épico ⇒ Epic title ⇒ Título épico
+Um produto 1Byte Labs ⇒ A 1Byte Labs product ⇒ Un producto de 1Byte Labs
+Velocidade ⇒ Speed ⇒ Velocidad
+Velocidade / precisão ⇒ Speed / accuracy ⇒ Velocidad / precisión
+Ventania ⇒ Strong wind ⇒ Vendaval
+Versão ⇒ Version ⇒ Versión
+Vertical ⇒ Vertical ⇒ Vertical
+Vidro quebrando ⇒ Breaking glass ⇒ Cristal rompiéndose
+Vinculação de vídeo e áudio ⇒ Link video and audio ⇒ Vinculación de vídeo y audio
+Vinculação de vídeo e áudio (~) ⇒ Link video and audio (~) ⇒ Vinculación de vídeo y audio (~)
+Vinculação desligada ⇒ Linking off ⇒ Vinculación desactivada
+Vinculação ligada: vídeo e áudio extraído andam juntos ⇒ Linking on: video and extracted audio move together ⇒ Vinculación activada: el vídeo y el audio extraído se mueven juntos
+Vinheta ⇒ Vignette ⇒ Viñeta
+Vinheta forte ⇒ Strong vignette ⇒ Viñeta fuerte
+Virar ⇒ Flip over ⇒ Voltear
+Vitória ⇒ Victory ⇒ Victoria
+Voltar 2 segundos ⇒ Back 2 seconds ⇒ Retroceder 2 segundos
+Voltar vários quadros ⇒ Back several frames ⇒ Retroceder varios fotogramas
+Vídeo ⇒ Video ⇒ Vídeo
+Vídeo 1 ⇒ Video 1 ⇒ Vídeo 1
+Vídeo 2 ⇒ Video 2 ⇒ Vídeo 2
+Vídeos, áudios e imagens · ou arraste arquivos para a janela ⇒ Videos, audio and images · or drag files into the window ⇒ Vídeos, audios e imágenes · o arrastra archivos a la ventana
+Vívido ⇒ Vivid ⇒ Vívido
+WOW! ⇒ WOW! ⇒ ¡GUAU!
+Whoosh curto ⇒ Short whoosh ⇒ Whoosh corto
+Whoosh grave ⇒ Deep whoosh ⇒ Whoosh grave
+Widescreen de filme ⇒ Widescreen film ⇒ Pantalla ancha de cine
+Zoom ⇒ Zoom ⇒ Zoom
+até ⇒ up to ⇒ hasta
+legendas importadas ⇒ captions imported ⇒ subtítulos importados
+não é um projeto do ZL Cut ⇒ not a ZL Cut project ⇒ no es un proyecto de ZL Cut
+quadros por segundo ⇒ frames per second ⇒ fotogramas por segundo
+Água gotejando ⇒ Dripping water ⇒ Goteo de agua
+Áudio ⇒ Audio ⇒ Audio
+Áudio (do vídeo) ⇒ Audio (from video) ⇒ Audio (del vídeo)
+Áudio extraído para a faixa de Áudio. O vídeo agora não tem mais som. ⇒ Audio extracted to the Audio track. The video no longer has sound. ⇒ Audio extraído a la pista de audio. El vídeo ya no tiene sonido.
+O áudio deste vídeo foi extraído para a faixa de Áudio e ajustado por lá. ⇒ This video's audio was extracted to the Audio track and is adjusted there. ⇒ El audio de este vídeo se extrajo a la pista de audio y se ajusta allí.
+O áudio deste vídeo já foi extraído ⇒ This video's audio has already been extracted ⇒ El audio de este vídeo ya se extrajo
+Âmbar suave ⇒ Soft amber ⇒ Ámbar suave
+É preciso manter pelo menos uma faixa ⇒ At least one track must be kept ⇒ Hay que mantener al menos una pista
+Ímã da faixa principal ⇒ Main track magnet ⇒ Imán de la pista principal
+Ímã da faixa principal (P): fecha os buracos da faixa Vídeo 1 ⇒ Main track magnet (P): closes the gaps on the Video 1 track ⇒ Imán de la pista principal (P): cierra los huecos de la pista Vídeo 1
+Ímã da faixa principal ligado ⇒ Main track magnet on ⇒ Imán de la pista principal activado
+Íris (círculo) ⇒ Iris (circle) ⇒ Iris (círculo)
+ÚLTIMAS UNIDADES ⇒ LAST UNITS ⇒ ÚLTIMAS UNIDADES
+Última pasta usada ⇒ Last folder used ⇒ Última carpeta usada
+■ Parar ⇒ ■ Stop ⇒ ■ Detener
+▲ Mover para cima ⇒ ▲ Move up ⇒ ▲ Mover arriba
+▼ Mover para baixo ⇒ ▼ Move down ⇒ ▼ Mover abajo
+● AO VIVO ⇒ ● LIVE ⇒ ● EN VIVO
+● Gravar ⇒ ● Record ⇒ ● Grabar
+● Incluído ⇒ ● Included ⇒ ● Incluido
+● Instalado ⇒ ● Installed ⇒ ● Instalado
+● alterações não salvas ⇒ ● unsaved changes ⇒ ● cambios sin guardar
+★ Salvar como meu sticker ⇒ ★ Save as my sticker ⇒ ★ Guardar como mi sticker
+⚙ Configurações ⇒ ⚙ Settings ⇒ ⚙ Configuración
+⚠ SPOILER ⇒ ⚠ SPOILER ⇒ ⚠ SPOILER
+✂ Dividir no cursor ⇒ ✂ Split at cursor ⇒ ✂ Dividir en el cursor
+✎ Renomear faixa ⇒ ✎ Rename track ⇒ ✎ Renombrar pista
+⧉ Duplicar ⇒ ⧉ Duplicate ⇒ ⧉ Duplicar
+＋ Faixa de texto ⇒ ＋ Text track ⇒ ＋ Pista de texto
+＋ Faixa de texto acima ⇒ ＋ Text track above ⇒ ＋ Pista de texto arriba
+＋ Faixa de vídeo ⇒ ＋ Video track ⇒ ＋ Pista de vídeo
+＋ Faixa de vídeo abaixo ⇒ ＋ Video track below ⇒ ＋ Pista de vídeo abajo
+＋ Faixa de vídeo acima ⇒ ＋ Video track above ⇒ ＋ Pista de vídeo arriba
+＋ Faixa de áudio ⇒ ＋ Audio track ⇒ ＋ Pista de audio
+＋ Faixa de áudio abaixo ⇒ ＋ Audio track below ⇒ ＋ Pista de audio abajo
+＋ Faixa de áudio acima ⇒ ＋ Audio track above ⇒ ＋ Pista de audio arriba
+＋ Meu sticker (PNG) ⇒ ＋ My sticker (PNG) ⇒ ＋ Mi sticker (PNG)
+🎵 Extrair áudio ⇒ 🎵 Extract audio ⇒ 🎵 Extraer audio
+👍 CURTIR ⇒ 👍 LIKE ⇒ 👍 ME GUSTA
+💬 COMENTE ⇒ 💬 COMMENT ⇒ 💬 COMENTA
+🔇 Silenciar / reativar ⇒ 🔇 Mute / unmute ⇒ 🔇 Silenciar / reactivar
+🗑 Apagar ⇒ 🗑 Delete ⇒ 🗑 Eliminar
+🗑 Excluir faixa ⇒ 🗑 Delete track ⇒ 🗑 Eliminar pista

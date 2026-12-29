@@ -1,0 +1,163 @@
+Entrada ⇒ In ⇒ Entrada
+Saída ⇒ Out ⇒ Salida
+(formato não suportado pelo navegador interno) ⇒ (format not supported by the built-in browser) ⇒ (formato no compatible con el navegador integrado)
+(opcional, só ajusta o formato) ⇒ (optional, only adjusts the format) ⇒ (opcional, solo ajusta el formato)
+10 segundos ⇒ 10 seconds ⇒ 10 segundos
+3 segundos ⇒ 3 seconds ⇒ 3 segundos
+5 segundos ⇒ 5 seconds ⇒ 5 segundos
+3 DICAS ⇒ 3 TIPS ⇒ 3 CONSEJOS
+50% OFF ⇒ 50% OFF ⇒ 50% DTO
+@usuario ⇒ @user ⇒ @usuario
+A gravação falhou ⇒ Recording failed ⇒ La grabación falló
+A linha do tempo está vazia. ⇒ The timeline is empty. ⇒ La línea de tiempo está vacía.
+AAAH! ⇒ AAAH! ⇒ ¡AAAH!
+AI! ⇒ OUCH! ⇒ ¡AY!
+ASSISTA AGORA ⇒ WATCH NOW ⇒ MIRA AHORA
+ATIVE O SINO 🔔 ⇒ TURN ON THE BELL 🔔 ⇒ ACTIVA LA CAMPANA 🔔
+Abafado ⇒ Muffled ⇒ Apagado
+Abrir projeto ⇒ Open project ⇒ Abrir proyecto
+Abrir projeto funciona no aplicativo instalado. ⇒ Opening projects works in the installed app. ⇒ Abrir proyectos funciona en la aplicación instalada.
+Abrir… ⇒ Open… ⇒ Abrir…
+Adicionar faixa ⇒ Add track ⇒ Añadir pista
+Adicionar à linha do tempo ⇒ Add to timeline ⇒ Añadir a la línea de tiempo
+Afastar ⇒ Zoom out ⇒ Alejar
+Ajustar justo ao texto ⇒ Fit tightly to text ⇒ Ajustar al texto
+Ajustar zoom ao projeto ⇒ Fit zoom to project ⇒ Ajustar zoom al proyecto
+Ajustar à janela ⇒ Fit to window ⇒ Ajustar a la ventana
+Ajuste ⇒ Adjust ⇒ Ajustes
+Alemão ⇒ German ⇒ Alemán
+Alerta ⇒ Alert ⇒ Alerta
+Alerta pulsante ⇒ Pulsing alert ⇒ Alerta pulsante
+Alta ⇒ High ⇒ Alta
+Alto contraste ⇒ High contrast ⇒ Alto contraste
+Altura ⇒ Height ⇒ Altura
+Amarelo ⇒ Yellow ⇒ Amarillo
+Animação do texto ⇒ Text animation ⇒ Animación del texto
+Animações ⇒ Animations ⇒ Animaciones
+Ao iniciar o programa. ⇒ When the program starts. ⇒ Al iniciar el programa.
+Ao vivo ⇒ Live ⇒ En vivo
+Apagar (Del) ⇒ Delete (Del) ⇒ Eliminar (Supr)
+Apito ⇒ Whistle ⇒ Silbato
+Aplausos ⇒ Applause ⇒ Aplausos
+Aplicar em ⇒ Apply to ⇒ Aplicar a
+Apresentações ⇒ Presentations ⇒ Presentaciones
+Aproximar ⇒ Zoom in ⇒ Acercar
+Arquivo .srt sem legendas ⇒ .srt file has no captions ⇒ Archivo .srt sin subtítulos
+Arquivo de projeto inválido: ⇒ Invalid project file: ⇒ Archivo de proyecto no válido:
+Arquivos temporários ⇒ Temporary files ⇒ Archivos temporales
+Arraste para alargar ou estreitar os nomes das faixas ⇒ Drag to widen or narrow the track names ⇒ Arrastra para ensanchar o estrechar los nombres de las pistas
+Arredondado ⇒ Rounded ⇒ Redondeado
+As legendas ficam no vídeo e também no arquivo .srt. ⇒ Captions stay in the video and also in the .srt file. ⇒ Los subtítulos quedan en el vídeo y también en el archivo .srt.
+Atalhos ⇒ Shortcuts ⇒ Atajos
+Ativar/desativar clipe ⇒ Enable/disable clip ⇒ Activar/desactivar clip
+Ative o sino ⇒ Turn on the bell ⇒ Activa la campana
+Avançar vários quadros ⇒ Skip several frames ⇒ Avanzar varios fotogramas
+Aviso sonoro ao exportar ⇒ Sound alert when exporting ⇒ Aviso sonoro al exportar
+BOA! ⇒ NICE! ⇒ ¡GENIAL!
+BUM! ⇒ BOOM! ⇒ ¡BUM!
+Baixa ⇒ Low ⇒ Baja
+Baixando modelo… ⇒ Downloading model… ⇒ Descargando modelo…
+Baixar o modelo ⇒ Download the model ⇒ Descargar el modelo
+Balançar ⇒ Swing ⇒ Balancear
+Balão ⇒ Bubble ⇒ Globo
+Balões ⇒ Bubbles ⇒ Globos
+Balões+ ⇒ Bubbles+ ⇒ Globos+
+Batida de coração ⇒ Heartbeat ⇒ Latido
+Bipe ⇒ Beep ⇒ Pitido
+Bipe de censura ⇒ Censor beep ⇒ Pitido de censura
+Bolhas ⇒ Bubbles ⇒ Burbujas
+Brilhante ⇒ Bright ⇒ Brillante
+Brilho ⇒ Brightness ⇒ Brillo
+Brilho forte ⇒ Strong brightness ⇒ Brillo intenso
+Brilho neon ⇒ Neon glow ⇒ Brillo neón
+Bum! ⇒ Boom! ⇒ ¡Bum!
+Bumbo ⇒ Kick drum ⇒ Bombo
+Buzina ⇒ Horn ⇒ Bocina
+Básico ⇒ Basic ⇒ Básico
+COMENTE ↓ ⇒ COMMENT ↓ ⇒ COMENTA ↓
+COMPARTILHE ⇒ SHARE ⇒ COMPARTE
+COMPARTILHE ↗ ⇒ SHARE ↗ ⇒ COMPARTE ↗
+COMPRE JÁ ⇒ BUY NOW ⇒ COMPRA YA
+Cair ⇒ Fall ⇒ Caer
+Cair do alto ⇒ Drop from above ⇒ Caer desde arriba
+Caixa branca ⇒ White box ⇒ Caja blanca
+Caixa de fundo ⇒ Background box ⇒ Caja de fondo
+Campainha ⇒ Doorbell ⇒ Timbre
+Cancelado. ⇒ Canceled. ⇒ Cancelado.
+Cancelar ⇒ Cancel ⇒ Cancelar
+Caverna ⇒ Cave ⇒ Cueva
+Certo ✓ ⇒ Correct ✓ ⇒ Correcto ✓
+Chamada (CTA) ⇒ Call to action ⇒ Llamada a la acción
+Chute ⇒ Kick ⇒ Patada
+Chuva ⇒ Rain ⇒ Lluvia
+Cinema ⇒ Cinema ⇒ Cine
+Clipe selecionado ⇒ Selected clip ⇒ Clip seleccionado
+Clique ⇒ Click ⇒ Clic
+Clique de mouse ⇒ Mouse click ⇒ Clic de ratón
+Clique em um atalho para trocar a tecla. Esc cancela. ⇒ Click a shortcut to change its key. Esc cancels. ⇒ Haz clic en un atajo para cambiar la tecla. Esc cancela.
+Clique para adicionar o texto na posição do cursor. ⇒ Click to add the text at the cursor position. ⇒ Haz clic para añadir el texto en la posición del cursor.
+Clique para adicionar uma forma. Cor, borda, tamanho e rotação em Detalhes. ⇒ Click to add a shape. Color, border, size and rotation in Details. ⇒ Haz clic para añadir una forma. Color, borde, tamaño y rotación en Detalles.
+Clique para adicionar. Depois edite cores, tamanho e texto em Detalhes. ⇒ Click to add. Then edit colors, size and text in Details. ⇒ Haz clic para añadir. Luego edita colores, tamaño y texto en Detalles.
+Clique para escolher a pasta e o arquivo ⇒ Click to choose the folder and file ⇒ Haz clic para elegir la carpeta y el archivo
+Clique para pré-visualizar · arraste para a linha do tempo ⇒ Click to preview · drag to the timeline ⇒ Haz clic para previsualizar · arrastra a la línea de tiempo
+Clique para ver no reprodutor. Arraste para a linha do tempo (ou use o botão +). ⇒ Click to view in the player. Drag to the timeline (or use the + button). ⇒ Haz clic para ver en el reproductor. Arrastra a la línea de tiempo (o usa el botón +).
+Clássico ⇒ Classic ⇒ Clásico
+Codificador ⇒ Encoder ⇒ Codificador
+Codificação acelerada pela placa de vídeo. ⇒ Encoding accelerated by the graphics card. ⇒ Codificación acelerada por la tarjeta gráfica.
+Codificação do vídeo ⇒ Video encoding ⇒ Codificación del vídeo
+Colar ⇒ Paste ⇒ Pegar
+Comente ⇒ Comment ⇒ Comenta
+Comic ⇒ Comic ⇒ Cómic
+Comida ⇒ Food ⇒ Comida
+Compartilhar ⇒ Share ⇒ Compartir
+Concluir ⇒ Finish ⇒ Finalizar
+Configurações ⇒ Settings ⇒ Configuración
+Configurações salvas ⇒ Settings saved ⇒ Configuración guardada
+Contagem ⇒ Count ⇒ Cuenta
+Contagem regressiva ⇒ Countdown ⇒ Cuenta atrás
+Contorno ⇒ Outline ⇒ Contorno
+Contraste ⇒ Contrast ⇒ Contraste
+Copiar ⇒ Copy ⇒ Copiar
+Cor ⇒ Color ⇒ Color
+Cor da borda ⇒ Border color ⇒ Color del borde
+Cor do destaque ⇒ Highlight color ⇒ Color del resaltado
+Cor do texto ⇒ Text color ⇒ Color del texto
+Coração ⇒ Heart ⇒ Corazón
+Correto ✓ ⇒ Correct ✓ ⇒ Correcto ✓
+Cortar ⇒ Cut ⇒ Cortar
+Crescer ⇒ Grow ⇒ Crecer
+Criar projeto ⇒ Create project ⇒ Crear proyecto
+Cruz ⇒ Cross ⇒ Cruz
+Curtir 👍 ⇒ Like 👍 ⇒ Me gusta 👍
+Câmera tremida ⇒ Shaky camera ⇒ Cámara temblorosa
+Círculo ⇒ Circle ⇒ Círculo
+Círculo amarelo ⇒ Yellow circle ⇒ Círculo amarillo
+Círculo vermelho ⇒ Red circle ⇒ Círculo rojo
+Código de tempo ⇒ Timecode ⇒ Código de tiempo
+DEIXE O LIKE 👍 ⇒ LEAVE A LIKE 👍 ⇒ DEJA TU ME GUSTA 👍
+DESTAQUE ⇒ FEATURED ⇒ DESTACADO
+Decidir depois ⇒ Decide later ⇒ Decidir después
+Desempenho ⇒ Performance ⇒ Rendimiento
+Desfazer ⇒ Undo ⇒ Deshacer
+Desfazer (Ctrl+Z) ⇒ Undo (Ctrl+Z) ⇒ Deshacer (Ctrl+Z)
+Desfoque ⇒ Blur ⇒ Desenfoque
+Desfoque forte ⇒ Strong blur ⇒ Desenfoque fuerte
+Desfoque que revela ⇒ Reveal blur ⇒ Desenfoque que revela
+Deslizar ⇒ Slide ⇒ Deslizar
+Deslizar da esquerda ⇒ Slide from left ⇒ Deslizar desde la izquierda
+Deslizar de baixo ⇒ Slide from bottom ⇒ Deslizar desde abajo
+Deslizar de cima ⇒ Slide from top ⇒ Deslizar desde arriba
+Despertador ⇒ Alarm clock ⇒ Despertador
+Destaque menta ⇒ Mint highlight ⇒ Resaltado menta
+Destaque roxo ⇒ Purple highlight ⇒ Resaltado morado
+Destaques ⇒ Highlights ⇒ Destacados
+Detalhes ⇒ Details ⇒ Detalles
+Detectar automaticamente ⇒ Detect automatically ⇒ Detectar automáticamente
+Detector de voz ⇒ Voice detector ⇒ Detector de voz
+Digitando ⇒ Typing ⇒ Escribiendo
+Ding-dong ⇒ Ding-dong ⇒ Din-don
+Dividir ⇒ Split ⇒ Dividir
+Dividir (S) ⇒ Split (S) ⇒ Dividir (S)
+Dividir legenda no cursor ⇒ Split caption at cursor ⇒ Dividir subtítulo en el cursor
+Dividir no cursor (S) ⇒ Split at cursor (S) ⇒ Dividir en el cursor (S)
+Dividir tudo ⇒ Split all ⇒ Dividir todo

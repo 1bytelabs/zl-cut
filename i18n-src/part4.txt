@@ -1,0 +1,55 @@
+Esta mídia está em uso; remover também os clipes? ⇒ This media is in use; also remove its clips? ⇒ Este medio está en uso; ¿quitar también sus clips?
+Mecanismo Whisper não encontrado na instalação. ⇒ Whisper engine not found in the installation. ⇒ Motor Whisper no encontrado en la instalación.
+Modelo não instalado. Use o botão para baixá-lo na aba Legendas. ⇒ Model not installed. Use the button to download it in the Captions tab. ⇒ Modelo no instalado. Usa el botón para descargarlo en la pestaña Subtítulos.
+Extraindo o áudio… ⇒ Extracting audio… ⇒ Extrayendo el audio…
+Não foi possível extrair o áudio (o clipe tem áudio?). ⇒ Could not extract the audio (does the clip have audio?). ⇒ No se pudo extraer el audio (¿el clip tiene audio?).
+Mecanismo de GPU não encontrado na instalação. ⇒ GPU engine not found in the installation. ⇒ Motor de GPU no encontrado en la instalación.
+Não há áudio na linha do tempo para exportar. ⇒ There is no audio on the timeline to export. ⇒ No hay audio en la línea de tiempo para exportar.
+Olá mundo 🎬 ⇒ Hello world 🎬 ⇒ Hola mundo 🎬
+Site ⇒ Site ⇒ Sitio web
+🌐 Site ⇒ 🌐 Website ⇒ 🌐 Sitio web
+♡ Apoiar projeto ⇒ ♡ Support the project ⇒ ♡ Apoyar el proyecto
+Apoiar projeto ⇒ Support the project ⇒ Apoyar el proyecto
+Quadros por segundo ⇒ Frames per second ⇒ Fotogramas por segundo
+Novo projeto ⇒ New project ⇒ Nuevo proyecto
+Formato da tela ⇒ Screen format ⇒ Formato de pantalla
+Qualidade de trabalho ⇒ Working quality ⇒ Calidad de trabajo
+Horizontal ⇒ Horizontal ⇒ Horizontal
+Programa em português ⇒ Program in English ⇒ Programa en español
+Idioma: ⇒ Language: ⇒ Idioma:
+Português (Brasil) ⇒ Português (Brasil) ⇒ Português (Brasil)
+English ⇒ English ⇒ English
+Español ⇒ Español ⇒ Español
+RE: ^(.+) \(duplo clique para renomear · botão direito para mais opções\)$ ⇒ $1 (double-click to rename · right-click for more options) ⇒ $1 (doble clic para renombrar · clic derecho para más opciones)
+RE: ^Duração ([\d:.]+?)\.$ ⇒ Duration $1. ⇒ Duración $1.
+RE: ^Duração ([\d:.]+)$ ⇒ Duration $1 ⇒ Duración $1
+RE: ^Vídeo (\d+)$ ⇒ Video $1 ⇒ Vídeo $1
+RE: ^Áudio (\d+)$ ⇒ Audio $1 ⇒ Audio $1
+RE: ^Texto (\d+)$ ⇒ Text $1 ⇒ Texto $1
+RE: ^Faixa (\d+)$ ⇒ Track $1 ⇒ Pista $1
+Desligado ⇒ Off ⇒ Desactivado
+A cada 30 segundos ⇒ Every 30 seconds ⇒ Cada 30 segundos
+A cada 1 minuto ⇒ Every 1 minute ⇒ Cada 1 minuto
+A cada 5 minutos ⇒ Every 5 minutes ⇒ Cada 5 minutos
+Áudios gerados e gravados que ainda não estão em projetos salvos podem ficar aqui. ⇒ Generated and recorded audio that is not yet in saved projects may stay here. ⇒ Los audios generados y grabados que aún no están en proyectos guardados pueden quedar aquí.
+Silenciar/ativar o som da faixa ⇒ Mute/unmute the track ⇒ Silenciar/activar el sonido de la pista
+Placa de vídeo, se houver (recomendado) ⇒ Graphics card, if available (recommended) ⇒ Tarjeta gráfica, si la hay (recomendado)
+Sempre no processador ⇒ Always on the processor ⇒ Siempre en el procesador
+Preciso na placa de vídeo (mais rápido) ⇒ Accurate on graphics card (fastest) ⇒ Preciso en la tarjeta gráfica (más rápido)
+Preciso no processador ⇒ Accurate on processor ⇒ Preciso en el procesador
+Rápido (menos preciso) ⇒ Fast (less accurate) ⇒ Rápido (menos preciso)
+HH:MM:SS+quadro ⇒ HH:MM:SS+frame ⇒ HH:MM:SS+fotograma
+Controle ⇒ Control ⇒ Control
+Del ⇒ Del ⇒ Supr
+Home ⇒ Home ⇒ Inicio
+End ⇒ End ⇒ Fin
+RE: ^Versão (.+)$ ⇒ Version $1 ⇒ Versión $1
+Clipes ⇒ Clips ⇒ Clips
+Selecione um clipe de vídeo/áudio na linha do tempo (ou escolha "Todos os clipes"). ⇒ Select a video/audio clip on the timeline (or choose "All clips"). ⇒ Selecciona un clip de vídeo/audio en la línea de tiempo (o elige "Todos los clips").
+Todos os clipes ⇒ All clips ⇒ Todos los clips
+áudio ⇒ audio ⇒ audio
+Forma / Sticker ⇒ Shape / Sticker ⇒ Forma / Sticker
+LIVE ⇒ LIVE ⇒ EN VIVO
+Fade ⇒ Fade ⇒ Fundido
+Volume ⇒ Volume ⇒ Volumen
+Linear ⇒ Linear ⇒ Lineal

@@ -1,0 +1,14 @@
+Deixe o cursor onde o objeto aparece e marque-o no reprodutor ⇒ Place the playhead where the object appears and mark it in the player ⇒ Deja el cabezal donde aparece el objeto y márcalo en el reproductor
+Clique em Rastrear ⇒ Click Track ⇒ Haz clic en Rastrear
+Escolha como marcar o objeto: com um retângulo ou desenhando em volta dele com a caneta. ⇒ Choose how to mark the object: with a rectangle or by drawing around it with the pen. ⇒ Elige cómo marcar el objeto: con un rectángulo o dibujando alrededor con la pluma.
+Objeto marcado. Clique em Rastrear. ⇒ Object marked. Click Track. ⇒ Objeto marcado. Haz clic en Rastrear.
+Movimento aplicado. ⇒ Motion applied. ⇒ Movimiento aplicado.
+▭ Marcar com retângulo ⇒ ▭ Mark with rectangle ⇒ ▭ Marcar con rectángulo
+✎ Marcar com a caneta ⇒ ✎ Mark with pen ⇒ ✎ Marcar con la pluma
+Rastrear ⇒ Track ⇒ Rastrear
+Parar ⇒ Stop ⇒ Detener
+⊘ Remover rastreamento ⇒ ⊘ Remove tracking ⇒ ⊘ Quitar seguimiento
+Arraste um retângulo em volta do objeto no reprodutor ⇒ Drag a rectangle around the object in the player ⇒ Arrastra un rectángulo alrededor del objeto en el reproductor
+Desenhe em volta do objeto no reprodutor ⇒ Draw around the object in the player ⇒ Dibuja alrededor del objeto en el reproductor
+Arraste um retângulo em volta do objeto no reprodutor. ⇒ Drag a rectangle around the object in the player. ⇒ Arrastra un rectángulo alrededor del objeto en el reproductor.
+Desenhe em volta do objeto no reprodutor. ⇒ Draw around the object in the player. ⇒ Dibuja alrededor del objeto en el reproductor.

@@ -1,0 +1,50 @@
+ZL Roxo ⇒ ZL Purple ⇒ ZL Morado
+Oceano ⇒ Ocean ⇒ Océano
+Esmeralda ⇒ Emerald ⇒ Esmeralda
+Pôr do sol ⇒ Sunset ⇒ Atardecer
+Carmim ⇒ Carmine ⇒ Carmín
+Rosa neon ⇒ Neon pink ⇒ Rosa neón
+Grafite ⇒ Graphite ⇒ Grafito
+Preto puro ⇒ Pure black ⇒ Negro puro
+Dourado ⇒ Gold ⇒ Dorado
+Claro areia ⇒ Sand light ⇒ Claro arena
+Faixa ⇒ Track ⇒ Pista
+Forma ⇒ Shape ⇒ Forma
+Editar com ⇒ Edit with ⇒ Editar con
+Imagens com ⇒ Images with ⇒ Imágenes con
+Nenhuma ⇒ None ⇒ Ninguna
+Usa a IA instalada neste computador. Descreva o vídeo, o roteiro e onde estão os arquivos. Cada alteração pode ser desfeita com Ctrl+Z. ⇒ Uses the AI installed on this computer. Describe the video, the script and where the files are. Every change can be undone with Ctrl+Z. ⇒ Usa la IA instalada en este equipo. Describe el video, el guion y dónde están los archivos. Cada cambio se puede deshacer con Ctrl+Z.
+Verificando… ⇒ Checking… ⇒ Comprobando…
+Não instalado ⇒ Not installed ⇒ No instalado
+Como instalar ⇒ How to install ⇒ Cómo instalar
+Instalar o CLI ⇒ Install the CLI ⇒ Instalar el CLI
+Falta o Antigravity CLI para pedir por aqui ⇒ The Antigravity CLI is needed to ask from here ⇒ Falta el Antigravity CLI para pedir desde aquí
+Falta entrar na sua conta ⇒ Sign-in needed ⇒ Falta iniciar sesión
+Entrar ⇒ Sign in ⇒ Iniciar sesión
+Pronto ⇒ Ready ⇒ Listo
+se pedir login, use ⇒ if it asks you to log in, use ⇒ si pide iniciar sesión, usa
+Conectado ⇒ Connected ⇒ Conectado
+Desconectar ⇒ Disconnect ⇒ Desconectar
+Não conectado ⇒ Not connected ⇒ No conectado
+Conectar ⇒ Connect ⇒ Conectar
+Entre na sua conta na janela que abriu. Depois clique em Verificar. ⇒ Sign in to your account in the window that opened. Then click Check. ⇒ Inicia sesión en la ventana que se abrió. Luego haz clic en Comprobar.
+Verificar ⇒ Check ⇒ Comprobar
+Não foi possível alterar a configuração. ⇒ Could not change the configuration. ⇒ No se pudo cambiar la configuración.
+Conectado. Feche e abra a IA para ela enxergar o ZL Cut. ⇒ Connected. Close and reopen the AI so it can see ZL Cut. ⇒ Conectado. Cierra y abre la IA para que vea ZL Cut.
+Instale o Claude Code pela página oficial e abra o ZL Cut de novo. ⇒ Install Claude Code from the official page and open ZL Cut again. ⇒ Instala Claude Code desde la página oficial y abre ZL Cut de nuevo.
+Instale o aplicativo Codex da OpenAI, pela Microsoft Store ou pela página oficial, e abra o ZL Cut de novo. ⇒ Install OpenAI's Codex app, from the Microsoft Store or the official page, and open ZL Cut again. ⇒ Instala la aplicación Codex de OpenAI, desde Microsoft Store o la página oficial, y abre ZL Cut de nuevo.
+Para pedir edições pelo ZL Cut, instale o Antigravity CLI: rode este comando no PowerShell (ele baixa o instalador do site do Google). ⇒ To request edits from ZL Cut, install the Antigravity CLI: run this command in PowerShell (it downloads the installer from Google's site). ⇒ Para pedir ediciones desde ZL Cut, instala el Antigravity CLI: ejecuta este comando en PowerShell (descarga el instalador del sitio de Google).
+A IA não está conectada à sua conta. Use o botão Entrar em Configurações → IA. ⇒ The AI is not signed in to your account. Use the Sign in button in Settings → AI. ⇒ La IA no ha iniciado sesión en tu cuenta. Usa el botón Iniciar sesión en Configuración → IA.
+Deixe uma IA instalada neste computador (Claude Code, Codex ou Antigravity) ver e editar o seu projeto: ela lê a linha do tempo, vê o preview, corta, ajusta e adiciona textos. Funciona só neste computador, protegido por uma senha (token). Não passa pelo navegador. ⇒ Let an AI installed on this computer (Claude Code, Codex or Antigravity) see and edit your project: it reads the timeline, sees the preview, cuts, adjusts and adds text. It works only on this computer, protected by a password (token). It does not go through the browser. ⇒ Deja que una IA instalada en este equipo (Claude Code, Codex o Antigravity) vea y edite tu proyecto: lee la línea de tiempo, ve la vista previa, corta, ajusta y añade textos. Funciona solo en este equipo, protegido por una contraseña (token). No pasa por el navegador.
+Conectar grava só o trecho do ZL Cut na configuração da IA (com cópia do arquivo anterior). Com o ZL Cut aberto, você pede a edição na própria IA. ⇒ Connect writes only the ZL Cut section into the AI's configuration (keeping a copy of the previous file). With ZL Cut open, you ask for edits in the AI itself. ⇒ Conectar escribe solo la sección de ZL Cut en la configuración de la IA (con copia del archivo anterior). Con ZL Cut abierto, pides la edición en la propia IA.
+Configuração manual ⇒ Manual setup ⇒ Configuración manual
+O token fica escondido aqui; o botão Copiar leva o texto completo. ⇒ The token is hidden here; the Copy button takes the full text. ⇒ El token se oculta aquí; el botón Copiar lleva el texto completo.
+Antigravity (arquivo ~/.gemini/config/mcp_config.json) ⇒ Antigravity (file ~/.gemini/config/mcp_config.json) ⇒ Antigravity (archivo ~/.gemini/config/mcp_config.json)
+O ChatGPT (aplicativo de conversa) e o aplicativo Gemini não são suportados: eles só se conectam a servidores na internet. ⇒ ChatGPT (the chat app) and the Gemini app are not supported: they only connect to servers on the internet. ⇒ ChatGPT (la aplicación de chat) y la aplicación Gemini no son compatibles: solo se conectan a servidores en internet.
+Gerar um novo token? As IAs conectadas por aqui são atualizadas; as configuradas à mão precisam do comando novo. ⇒ Generate a new token? AIs connected from here are updated; manually configured ones need the new command. ⇒ ¿Generar un token nuevo? Las IAs conectadas desde aquí se actualizan; las configuradas a mano necesitan el comando nuevo.
+gerando uma imagem ⇒ generating an image ⇒ generando una imagen
+aguardando a imagem ⇒ waiting for the image ⇒ esperando la imagen
+Não há faixa suficiente abaixo para a composição. ⇒ There are not enough tracks below for the composition. ⇒ No hay suficientes pistas abajo para la composición.
+Essa faixa já tem clipes nesse trecho. Solte entre duas faixas para criar uma nova. ⇒ That track already has clips there. Drop between two tracks to create a new one. ⇒ Esa pista ya tiene clips en ese tramo. Suelta entre dos pistas para crear una nueva.
+Para tirar a mesclagem, separe os clipes. ⇒ To remove the blend, move the clips apart. ⇒ Para quitar la mezcla, separa los clips.
+Mesclagem automática: os clipes estão sobrepostos. Sobreponha mais ou menos para mudar a duração, ou separe os clipes para tirar. O áudio mescla junto. Na aba Transições dá para trocar o tipo. ⇒ Automatic blend: the clips overlap. Overlap more or less to change the duration, or move them apart to remove it. Audio blends too. You can change the type in the Transitions tab. ⇒ Mezcla automática: los clips se superponen. Superpón más o menos para cambiar la duración, o sepáralos para quitarla. El audio también se mezcla. En la pestaña Transiciones puedes cambiar el tipo.

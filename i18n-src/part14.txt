@@ -1,0 +1,10 @@
+Selecione 2 ou mais clipes (Ctrl + clique) para vincular ⇒ Select 2 or more clips (Ctrl + click) to link ⇒ Selecciona 2 o más clips (Ctrl + clic) para vincular
+Clipes vinculados: andam juntos (ícone 🔗) ⇒ Clips linked: they move together (🔗 icon) ⇒ Clips vinculados: se mueven juntos (icono 🔗)
+Nenhum clipe vinculado na seleção ⇒ No linked clip in the selection ⇒ Ningún clip vinculado en la selección
+Clipes desvinculados ⇒ Clips unlinked ⇒ Clips desvinculados
+🔗 Vincular clipes selecionados ⇒ 🔗 Link selected clips ⇒ 🔗 Vincular clips seleccionados
+⛓ Desvincular ⇒ ⛓ Unlink ⇒ ⛓ Desvincular
+Vinculado: anda junto com os clipes ligados a ele ⇒ Linked: moves together with the clips linked to it ⇒ Vinculado: se mueve junto con los clips enlazados
+Vincular clipes selecionados ⇒ Link selected clips ⇒ Vincular clips seleccionados
+Desvincular clipes selecionados ⇒ Unlink selected clips ⇒ Desvincular clips seleccionados
+Vinculação ligada: clipes com o ícone 🔗 andam juntos. Para vincular, selecione 2 ou mais clipes e use o botão direito › Vincular (~ liga e desliga) ⇒ Linking on: clips with the 🔗 icon move together. To link, select 2 or more clips and right-click › Link (~ toggles) ⇒ Vinculación activada: los clips con el icono 🔗 se mueven juntos. Para vincular, selecciona 2 o más clips y clic derecho › Vincular (~ activa/desactiva)

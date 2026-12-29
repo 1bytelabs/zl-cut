@@ -1,0 +1,132 @@
+Para gerar legendas, o ZL Cut vai baixar: ⇒ To generate captions, ZL Cut will download: ⇒ Para generar subtítulos, ZL Cut va a descargar:
+Preciso na placa de vídeo (modelo de 1,5 GB + motor de 0,4 MB) ⇒ Accurate on the graphics card (1.5 GB model + 0.4 MB engine) ⇒ Preciso en la tarjeta gráfica (modelo de 1,5 GB + motor de 0,4 MB)
+Preciso no processador (modelo de 574 MB + motor e detector de voz, ≈ 10 MB) ⇒ Accurate on the processor (574 MB model + engine and voice detector, ≈ 10 MB) ⇒ Preciso en el procesador (modelo de 574 MB + motor y detector de voz, ≈ 10 MB)
+Rápido no processador (modelo de 190 MB + motor e detector de voz, ≈ 10 MB) ⇒ Fast on the processor (190 MB model + engine and voice detector, ≈ 10 MB) ⇒ Rápido en el procesador (modelo de 190 MB + motor y detector de voz, ≈ 10 MB)
+Os arquivos vêm direto das fontes oficiais (github.com e huggingface.co), são verificados e ficam no seu computador. É feito uma única vez. ⇒ The files come straight from the official sources (github.com and huggingface.co), are verified and stay on your computer. This is done only once. ⇒ Los archivos vienen directamente de las fuentes oficiales (github.com y huggingface.co), se verifican y quedan en tu computadora. Se hace una sola vez.
+Baixar agora? ⇒ Download now? ⇒ ¿Descargar ahora?
+Baixar agora ⇒ Download now ⇒ Descargar ahora
+Baixar ⇒ Download ⇒ Descargar
+Agora não ⇒ Not now ⇒ Ahora no
+Tentar de novo ⇒ Try again ⇒ Intentar de nuevo
+Motor de vídeo instalado! Tudo pronto para editar e exportar. ⇒ Video engine installed! Everything is ready to edit and export. ⇒ ¡Motor de video instalado! Todo listo para editar y exportar.
+Falta o motor de vídeo (ffmpeg) ⇒ The video engine (ffmpeg) is missing ⇒ Falta el motor de video (ffmpeg)
+O ZL Cut usa o ffmpeg para exportar vídeos, criar miniaturas e tratar o áudio. <b>Sem ele não é possível exportar vídeo nem usar a maior parte da edição.</b> ⇒ ZL Cut uses ffmpeg to export videos, create thumbnails and process audio. <b>Without it you cannot export video or use most of the editing.</b> ⇒ ZL Cut usa ffmpeg para exportar videos, crear miniaturas y tratar el audio. <b>Sin él no se puede exportar video ni usar la mayor parte de la edición.</b>
+O ffmpeg é um programa gratuito e de código aberto, feito por terceiros. Por isso ele não vem dentro do instalador: o ZL Cut baixa direto do site oficial (gyan.dev), uma única vez, cerca de 75 MB, e confere a integridade do arquivo. ⇒ ffmpeg is a free, open-source program made by third parties. That is why it is not inside the installer: ZL Cut downloads it straight from the official site (gyan.dev), only once, about 75 MB, and checks the file's integrity. ⇒ ffmpeg es un programa gratuito y de código abierto, hecho por terceros. Por eso no viene dentro del instalador: ZL Cut lo descarga directamente del sitio oficial (gyan.dev), una sola vez, unos 75 MB, y comprueba la integridad del archivo.
+Necessário para exportar vídeo e para a maior parte da edição. Baixado do site oficial (gyan.dev). ⇒ Required to export video and for most of the editing. Downloaded from the official site (gyan.dev). ⇒ Necesario para exportar video y para la mayor parte de la edición. Descargado del sitio oficial (gyan.dev).
+≈ 75 MB ⇒ ≈ 75 MB ⇒ ≈ 75 MB
+≈ 200 MB ⇒ ≈ 200 MB ⇒ ≈ 200 MB
+≈ 575 MB ⇒ ≈ 575 MB ⇒ ≈ 575 MB
+● Necessário ⇒ ● Required ⇒ ● Necesario
+Legendas automáticas · Preciso na placa de vídeo (recomendado) ⇒ Automatic captions · Accurate on the graphics card (recommended) ⇒ Subtítulos automáticos · Preciso en la tarjeta gráfica (recomendado)
+Whisper medium rodando na GPU (DirectX 11): o jeito mais rápido. Inclui o motor (Const-me/Whisper) e o modelo. Precisa de ~2,5 GB de memória de vídeo. ⇒ Whisper medium running on the GPU (DirectX 11): the fastest way. Includes the engine (Const-me/Whisper) and the model. Needs ~2.5 GB of video memory. ⇒ Whisper medium en la GPU (DirectX 11): la forma más rápida. Incluye el motor (Const-me/Whisper) y el modelo. Necesita ~2,5 GB de memoria de video.
+Legendas automáticas · Rápido (processador) ⇒ Automatic captions · Fast (processor) ⇒ Subtítulos automáticos · Rápido (procesador)
+Whisper pequeno no processador. Rápido, mas erra mais palavras. Inclui o motor (whisper.cpp) e o detector de voz. ⇒ Small Whisper on the processor. Fast, but gets more words wrong. Includes the engine (whisper.cpp) and the voice detector. ⇒ Whisper pequeño en el procesador. Rápido, pero se equivoca más. Incluye el motor (whisper.cpp) y el detector de voz.
+Whisper grande no processador. Mais lento, bem fiel. Inclui o motor (whisper.cpp) e o detector de voz. ⇒ Large Whisper on the processor. Slower, very faithful. Includes the engine (whisper.cpp) and the voice detector. ⇒ Whisper grande en el procesador. Más lento, muy fiel. Incluye el motor (whisper.cpp) y el detector de voz.
+Componentes opcionais, baixados só quando você precisa. Tudo é baixado direto das fontes oficiais e fica em AppData\Local\EditorVideo. ⇒ Optional components, downloaded only when you need them. Everything is downloaded straight from the official sources and stays in AppData\Local\EditorVideo. ⇒ Componentes opcionales, descargados solo cuando los necesitas. Todo se descarga directamente de las fuentes oficiales y queda en AppData\Local\EditorVideo.
+Licenças ⇒ Licenses ⇒ Licencias
+Licenças e componentes ⇒ Licenses and components ⇒ Licencias y componentes
+O ZL Cut é gratuito. Os componentes de terceiros abaixo não vêm no instalador nem no repositório: são baixados direto das fontes oficiais, cada um com a sua licença. ⇒ ZL Cut is free. The third-party components below are not in the installer or the repository: they are downloaded straight from the official sources, each under its own license. ⇒ ZL Cut es gratuito. Los componentes de terceros de abajo no vienen en el instalador ni en el repositorio: se descargan directamente de las fuentes oficiales, cada uno con su licencia.
+1Byte Labs · gratuito e de código aberto ⇒ 1Byte Labs · free and open source ⇒ 1Byte Labs · gratuito y de código abierto
+ffmpeg (motor de vídeo) ⇒ ffmpeg (video engine) ⇒ ffmpeg (motor de video)
+GPL v3 · ffmpeg.org / build de gyan.dev ⇒ GPL v3 · ffmpeg.org / build by gyan.dev ⇒ GPL v3 · ffmpeg.org / build de gyan.dev
+whisper.cpp (legendas no processador) ⇒ whisper.cpp (captions on the processor) ⇒ whisper.cpp (subtítulos en el procesador)
+Whisper (modelos de legenda, OpenAI) ⇒ Whisper (caption models, OpenAI) ⇒ Whisper (modelos de subtítulos, OpenAI)
+Const-me/Whisper (legendas na placa de vídeo) ⇒ Const-me/Whisper (captions on the graphics card) ⇒ Const-me/Whisper (subtítulos en la tarjeta gráfica)
+Silero VAD (detector de voz) ⇒ Silero VAD (voice detector) ⇒ Silero VAD (detector de voz)
+ONNX Runtime e DirectML (IA de fundo) ⇒ ONNX Runtime and DirectML (background AI) ⇒ ONNX Runtime y DirectML (IA de fondo)
+MIT / licença Microsoft · nuget.org ⇒ MIT / Microsoft license · nuget.org ⇒ MIT / licencia Microsoft · nuget.org
+U²-Net (modelo de remoção de fundo) ⇒ U²-Net (background removal model) ⇒ U²-Net (modelo de eliminación de fondo)
+Modelo de redução de ruído (rnnoise-models) ⇒ Noise reduction model (rnnoise-models) ⇒ Modelo de reducción de ruido (rnnoise-models)
+Sem direitos autorais · github.com/GregorR/rnnoise-models ⇒ No copyright · github.com/GregorR/rnnoise-models ⇒ Sin derechos de autor · github.com/GregorR/rnnoise-models
+WebView2 e SharpCompress ⇒ WebView2 and SharpCompress ⇒ WebView2 y SharpCompress
+Microsoft (runtime) · MIT (SharpCompress) ⇒ Microsoft (runtime) · MIT (SharpCompress) ⇒ Microsoft (runtime) · MIT (SharpCompress)
+Baixado do site oficial ⇒ Downloaded from the official site ⇒ Descargado del sitio oficial
+Parte do programa ⇒ Part of the program ⇒ Parte del programa
+motor de legendas ⇒ captions engine ⇒ motor de subtítulos
+motor de legendas (GPU) ⇒ captions engine (GPU) ⇒ motor de subtítulos (GPU)
+modelo de legendas ⇒ captions model ⇒ modelo de subtítulos
+modelo de ruído ⇒ noise model ⇒ modelo de ruido
+detector de voz ⇒ voice detector ⇒ detector de voz
+modelo ⇒ model ⇒ modelo
+RE: ^Baixando (.+?)… (\d+)% \((\d+) MB\)$ ⇒ Downloading $1… $2% ($3 MB) ⇒ Descargando $1… $2% ($3 MB)
+RE: ^Não foi possível baixar (.+?)\. Verifique sua conexão com a internet\. \((.*)\)$ ⇒ Could not download $1. Check your internet connection. ($2) ⇒ No se pudo descargar $1. Revisa tu conexión a internet. ($2)
+RE: ^A verificação de integridade falhou para (.+?) \(o arquivo baixado não confere\)\.$ ⇒ The integrity check failed for $1 (the downloaded file does not match). ⇒ La verificación de integridad falló para $1 (el archivo descargado no coincide).
+Falha no download: ⇒ Download failed: ⇒ Falló la descarga:
+Armazenamento ⇒ Storage ⇒ Almacenamiento
+Modelos e componentes ⇒ Models and components ⇒ Modelos y componentes
+ffmpeg, motores e modelos de legenda e de IA baixados. Dá para remover o que você não usa em Extras. ⇒ Downloaded ffmpeg, engines, and caption and AI models. You can remove what you don't use in Extras. ⇒ ffmpeg, motores y modelos de subtítulos y de IA descargados. Puedes quitar lo que no uses en Extras.
+Seus projetos salvos. ⇒ Your saved projects. ⇒ Tus proyectos guardados.
+Abrir pasta ⇒ Open folder ⇒ Abrir carpeta
+Gerenciar… ⇒ Manage… ⇒ Administrar…
+Não foi possível remover o modelo (ele pode estar em uso): ⇒ Could not remove the model (it may be in use): ⇒ No se pudo quitar el modelo (puede estar en uso):
+Remover silêncios ⇒ Remove silences ⇒ Quitar silencios
+Corta as pausas e deixa só a fala. Veja a prévia antes de aplicar. ⇒ Cuts the pauses and keeps only the speech. Check the preview before applying. ⇒ Corta las pausas y deja solo el habla. Mira la vista previa antes de aplicar.
+Remover silêncios: corta as pausas do clipe selecionado ⇒ Remove silences: cuts the pauses of the selected clip ⇒ Quitar silencios: corta las pausas del clip seleccionado
+🤫 Remover silêncios… ⇒ 🤫 Remove silences… ⇒ 🤫 Quitar silencios…
+📋 Copiar atributos ⇒ 📋 Copy attributes ⇒ 📋 Copiar atributos
+📌 Colar atributos ⇒ 📌 Paste attributes ⇒ 📌 Pegar atributos
+📌 Colar só posição e imagem ⇒ 📌 Paste only position and image ⇒ 📌 Pegar solo posición e imagen
+📌 Colar só cor e efeitos ⇒ 📌 Paste only color and effects ⇒ 📌 Pegar solo color y efectos
+📌 Colar só áudio ⇒ 📌 Paste only audio ⇒ 📌 Pegar solo audio
+Acha as pausas do clipe selecionado e corta cada uma, juntando a fala. Cada trecho vira um clipe na linha do tempo; dá para ajustar as pontas depois, ou desfazer com Ctrl+Z. ⇒ Finds the pauses in the selected clip and cuts each one, joining the speech. Each part becomes a clip on the timeline; you can adjust the ends later, or undo with Ctrl+Z. ⇒ Encuentra las pausas del clip seleccionado y corta cada una, uniendo el habla. Cada tramo se vuelve un clip en la línea de tiempo; puedes ajustar los bordes después o deshacer con Ctrl+Z.
+Limiar de silêncio ⇒ Silence threshold ⇒ Umbral de silencio
+Quanto mais alto, mais sons baixos contam como silêncio. Se cortar fala, abaixe. ⇒ The higher it is, the more quiet sounds count as silence. If it cuts speech, lower it. ⇒ Cuanto más alto, más sonidos bajos cuentan como silencio. Si corta habla, bájalo.
+Pausa mínima ⇒ Minimum pause ⇒ Pausa mínima
+Margem a manter ⇒ Margin to keep ⇒ Margen a mantener
+Deixa um respiro antes e depois da fala, para não cortar o começo das palavras. ⇒ Leaves some breathing room before and after speech, so word starts aren't cut. ⇒ Deja un respiro antes y después del habla, para no cortar el inicio de las palabras.
+Analisando o áudio… ⇒ Analyzing the audio… ⇒ Analizando el audio…
+Nenhuma pausa encontrada com esses ajustes. ⇒ No pauses found with these settings. ⇒ No se encontraron pausas con estos ajustes.
+O clipe inteiro seria cortado. Abaixe o limiar de silêncio. ⇒ The whole clip would be cut. Lower the silence threshold. ⇒ Se cortaría todo el clip. Baja el umbral de silencio.
+pausa ⇒ pause ⇒ pausa
+pausas ⇒ pauses ⇒ pausas
+a menos ⇒ less ⇒ menos
+Não foi possível analisar o áudio. ⇒ Could not analyze the audio. ⇒ No se pudo analizar el audio.
+Silêncios removidos: ⇒ Silences removed: ⇒ Silencios quitados:
+Selecione um clipe de vídeo ou de áudio na linha do tempo. ⇒ Select a video or audio clip on the timeline. ⇒ Selecciona un clip de video o de audio en la línea de tiempo.
+Disponível no aplicativo instalado. ⇒ Available in the installed app. ⇒ Disponible en la aplicación instalada.
+Aplicar ⇒ Apply ⇒ Aplicar
+Atributos copiados. Clique com o botão direito em outro clipe para colar. ⇒ Attributes copied. Right-click another clip to paste. ⇒ Atributos copiados. Haz clic derecho en otro clip para pegar.
+Copie os atributos de um clipe primeiro. ⇒ Copy the attributes of a clip first. ⇒ Copia primero los atributos de un clip.
+Atributos colados em ⇒ Attributes pasted on ⇒ Atributos pegados en
+Nada mudou: os clipes já estão iguais. ⇒ Nothing changed: the clips are already the same. ⇒ Nada cambió: los clips ya son iguales.
+Selecione um clipe ⇒ Select a clip ⇒ Selecciona un clip
+Copiar atributos do clipe ⇒ Copy clip attributes ⇒ Copiar atributos del clip
+Colar atributos no clipe ⇒ Paste attributes on the clip ⇒ Pegar atributos en el clip
+Qualidade ⇒ Quality ⇒ Calidad
+Aprimorar imagem ⇒ Enhance image ⇒ Mejorar imagen
+Afina os contornos e limpa o ruído e os blocos da compressão. Aplicado na exportação; a prévia mostra só uma aproximação. ⇒ Sharpens edges and cleans up noise and compression blocks. Applied on export; the preview only shows an approximation. ⇒ Afina los contornos y limpia el ruido y los bloques de compresión. Se aplica al exportar; la vista previa solo muestra una aproximación.
+Cor ⇒ Color ⇒ Color
+Clique para abrir este ajuste ⇒ Click to open this adjustment ⇒ Haz clic para abrir este ajuste
+Fade in do áudio ⇒ Audio fade in ⇒ Fundido de entrada del audio
+Fade out do áudio ⇒ Audio fade out ⇒ Fundido de salida del audio
+Arraste para mudar o volume (Alt+clique cria um ponto) ⇒ Drag to change the volume (Alt+click creates a point) ⇒ Arrastra para cambiar el volumen (Alt+clic crea un punto)
+Arraste para ajustar. Duplo clique remove o ponto. ⇒ Drag to adjust. Double-click removes the point. ⇒ Arrastra para ajustar. Doble clic quita el punto.
+Trecho apagado ⇒ Section deleted ⇒ Tramo eliminado
+buraco fechado pelo ímã ⇒ gap closed by the magnet ⇒ hueco cerrado por el imán
+Preencher as palavras (acumula) ⇒ Fill words (accumulate) ⇒ Rellenar palabras (acumula)
+Preencher com pulo ⇒ Fill with jump ⇒ Rellenar con salto
+Só a palavra falada ⇒ Only the spoken word ⇒ Solo la palabra hablada
+Palavra falada com pulo ⇒ Spoken word with jump ⇒ Palabra hablada con salto
+Palavra falada com caixa ⇒ Spoken word with box ⇒ Palabra hablada con caja
+Palavra falada em zoom ⇒ Spoken word zoom ⇒ Palabra hablada con zoom
+Palavra falada sublinhada ⇒ Spoken word underlined ⇒ Palabra hablada subrayada
+Palavra falada com brilho ⇒ Spoken word with glow ⇒ Palabra hablada con brillo
+Revelar falando ⇒ Reveal as spoken ⇒ Revelar al hablar
+Palavra falada ⇒ Spoken word ⇒ Palabra hablada
+Palavra com pulo ⇒ Word jump ⇒ Palabra con salto
+Palavra com caixa ⇒ Word box ⇒ Palabra con caja
+Palavra em zoom ⇒ Word zoom ⇒ Palabra con zoom
+Palavra sublinhada ⇒ Word underline ⇒ Palabra subrayada
+Palavra neon ⇒ Word neon ⇒ Palabra neón
+Hormozi verde ⇒ Green Hormozi ⇒ Hormozi verde
+Clique na cor para abrir a roda de cores e escolher a que quiser. ⇒ Click the color to open the color wheel and pick any color. ⇒ Haz clic en el color para abrir la rueda de colores y elegir el que quieras.
+Máx. caracteres por linha ⇒ Max characters per line ⇒ Máx. caracteres por línea
+Linhas por legenda ⇒ Lines per caption ⇒ Líneas por subtítulo
+Automático (2 em vertical) ⇒ Automatic (2 in vertical) ⇒ Automático (2 en vertical)
+1 linha ⇒ 1 line ⇒ 1 línea
+2 linhas ⇒ 2 lines ⇒ 2 líneas
+2 linhas em vídeo vertical ⇒ 2 lines in vertical video ⇒ 2 líneas en video vertical
+Quebrar linhas automaticamente ⇒ Wrap lines automatically ⇒ Dividir líneas automáticamente
+Largura máxima do texto ⇒ Maximum text width ⇒ Ancho máximo del texto
+Legendas em 2 linhas ⇒ Captions in 2 lines ⇒ Subtítulos en 2 líneas
+Legendas em 1 linha ⇒ Captions in 1 line ⇒ Subtítulos en 1 línea

@@ -1,0 +1,20 @@
+Revelar da esquerda ⇒ Reveal from left ⇒ Revelar desde la izquierda
+Meu ícone… ⇒ My icon… ⇒ Mi icono…
+Meu ícone ⇒ My icon ⇒ Mi icono
+Escolher arquivo ⇒ Choose file ⇒ Elegir archivo
+Trocar ⇒ Replace ⇒ Cambiar
+Cor do ícone ⇒ Icon color ⇒ Color del icono
+Tamanho do ícone ⇒ Icon size ⇒ Tamaño del icono
+Cor do botão ⇒ Button color ⇒ Color del botón
+Cor do texto do botão ⇒ Button text color ⇒ Color del texto del botón
+Não consegui abrir essa imagem. ⇒ I couldn't open that image. ⇒ No pude abrir esa imagen.
+Nova conversa ⇒ New conversation ⇒ Nueva conversación
+Continuando a conversa anterior ⇒ Continuing the previous conversation ⇒ Continuando la conversación anterior
+Pedidos anteriores ⇒ Previous requests ⇒ Pedidos anteriores
+a IA começa uma conversa nova ⇒ the AI starts a new conversation ⇒ la IA empieza una conversación nueva
+Ver pedidos anteriores ⇒ Show previous requests ⇒ Ver pedidos anteriores
+Esconder pedidos anteriores ⇒ Hide previous requests ⇒ Ocultar pedidos anteriores
+Começar uma conversa nova? A IA deixa de lembrar dos pedidos anteriores. ⇒ Start a new conversation? The AI will no longer remember the previous requests. ⇒ ¿Empezar una conversación nueva? La IA dejará de recordar los pedidos anteriores.
+Não consegui retomar a conversa anterior. Comecei uma nova. ⇒ I couldn't resume the previous conversation. I started a new one. ⇒ No pude retomar la conversación anterior. Empecé una nueva.
+Transparente ⇒ Transparent ⇒ Transparente
+Fundo do ícone ⇒ Icon background ⇒ Fondo del icono

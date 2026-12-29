@@ -1,0 +1,201 @@
+Ir para o início (Home) ⇒ Go to start (Home) ⇒ Ir al inicio (Home)
+Voltar 1 s (Shift: 5 s · Ctrl: 10 s) ⇒ Back 1 s (Shift: 5 s · Ctrl: 10 s) ⇒ Retroceder 1 s (Shift: 5 s · Ctrl: 10 s)
+Quadro anterior (←) ⇒ Previous frame (←) ⇒ Fotograma anterior (←)
+Próximo quadro (→) ⇒ Next frame (→) ⇒ Siguiente fotograma (→)
+Avançar 1 s (Shift: 5 s · Ctrl: 10 s) ⇒ Forward 1 s (Shift: 5 s · Ctrl: 10 s) ⇒ Avanzar 1 s (Shift: 5 s · Ctrl: 10 s)
+Ir para o fim (End) ⇒ Go to end (End) ⇒ Ir al final (End)
+Repetir o trecho marcado (Ctrl+L). Marque o trecho com I e O ou arrastando na régua ⇒ Loop the marked range (Ctrl+L). Mark it with I and O or by dragging on the ruler ⇒ Repetir el tramo marcado (Ctrl+L). Márcalo con I y O o arrastrando en la regla
+Tela cheia ⇒ Fullscreen ⇒ Pantalla completa
+Marcar início do trecho ⇒ Mark range start ⇒ Marcar inicio del tramo
+Marcar fim do trecho ⇒ Mark range end ⇒ Marcar fin del tramo
+Limpar o trecho marcado ⇒ Clear the marked range ⇒ Borrar el tramo marcado
+Repetir o trecho (loop) ⇒ Loop the range ⇒ Repetir el tramo (bucle)
+Voltar 1 segundo ⇒ Back 1 second ⇒ Retroceder 1 segundo
+Avançar 1 segundo ⇒ Forward 1 second ⇒ Avanzar 1 segundo
+Limpar a marcação (Ctrl+Shift+X) ⇒ Clear the marking (Ctrl+Shift+X) ⇒ Borrar la marca (Ctrl+Shift+X)
+Arraste para mover a agulha ⇒ Drag to move the playhead ⇒ Arrastra para mover el cabezal
+Repetição ligada: só o trecho marcado ⇒ Loop on: marked range only ⇒ Repetición activada: solo el tramo marcado
+Repetição ligada: projeto inteiro (marque um trecho com I e O) ⇒ Loop on: whole project (mark a range with I and O) ⇒ Repetición activada: proyecto completo (marca un tramo con I y O)
+Repetição desligada ⇒ Loop off ⇒ Repetición desactivada
+Marcação removida ⇒ Marking removed ⇒ Marca eliminada
+Trecho ⇒ Range ⇒ Tramo
+Exportar só o trecho marcado ⇒ Export only the marked range ⇒ Exportar solo el tramo marcado
+Posicione a agulha dentro do clipe para marcar o keyframe ⇒ Place the playhead inside the clip to set the keyframe ⇒ Coloca el cabezal dentro del clip para marcar el fotograma clave
+Keyframe da intensidade: marca o valor neste ponto da linha do tempo. Com dois ou mais pontos, o filtro aparece e some ao longo do clipe, sem precisar cortar. ⇒ Intensity keyframe: marks the value at this point of the timeline. With two or more points, the filter fades in and out along the clip, without cutting. ⇒ Fotograma clave de intensidad: marca el valor en este punto de la línea de tiempo. Con dos o más puntos, el filtro aparece y desaparece a lo largo del clip, sin cortar.
+Keyframe da intensidade: marca o valor neste ponto da linha do tempo. Com dois ou mais pontos, o efeito aparece e some ao longo do clipe, sem precisar cortar. ⇒ Intensity keyframe: marks the value at this point of the timeline. With two or more points, the effect fades in and out along the clip, without cutting. ⇒ Fotograma clave de intensidad: marca el valor en este punto de la línea de tiempo. Con dos o más puntos, el efecto aparece y desaparece a lo largo del clip, sin cortar.
+Fonte ⇒ Font ⇒ Fuente
+Padrão (Segoe UI) ⇒ Default (Segoe UI) ⇒ Predeterminada (Segoe UI)
+Estilo do texto ⇒ Text style ⇒ Estilo del texto
+Negrito ⇒ Bold ⇒ Negrita
+Itálico ⇒ Italic ⇒ Cursiva
+Sublinhado ⇒ Underline ⇒ Subrayado
+MAIÚSCULAS ⇒ UPPERCASE ⇒ MAYÚSCULAS
+minúsculas ⇒ lowercase ⇒ minúsculas
+Primeira Maiúscula ⇒ Capitalize ⇒ Primera Mayúscula
+Espaçamento entre letras ⇒ Letter spacing ⇒ Espaciado entre letras
+Espaçamento entre linhas ⇒ Line spacing ⇒ Interlineado
+Alinhamento ⇒ Alignment ⇒ Alineación
+À esquerda ⇒ Left ⇒ A la izquierda
+Centralizado ⇒ Centered ⇒ Centrado
+À direita ⇒ Right ⇒ A la derecha
+Estilo predefinido ⇒ Preset style ⇒ Estilo predefinido
+Nenhum ⇒ None ⇒ Ninguno
+Aparência ⇒ Appearance ⇒ Apariencia
+Mistura · opacidade ⇒ Blend · opacity ⇒ Mezcla · opacidad
+Traço ⇒ Stroke ⇒ Trazo
+Cor do traço ⇒ Stroke color ⇒ Color del trazo
+Espessura ⇒ Thickness ⇒ Grosor
+Plano de fundo ⇒ Background ⇒ Fondo
+Cor do fundo ⇒ Background color ⇒ Color de fondo
+Opacidade do fundo ⇒ Background opacity ⇒ Opacidad del fondo
+Largura (margem lateral) ⇒ Width (side margin) ⇒ Ancho (margen lateral)
+Altura (margem vertical) ⇒ Height (vertical margin) ⇒ Alto (margen vertical)
+Cantos arredondados ⇒ Rounded corners ⇒ Esquinas redondeadas
+Ajustar justo ao texto ⇒ Fit snugly to the text ⇒ Ajustar al texto
+Brilho ⇒ Glow ⇒ Brillo
+Cor do brilho ⇒ Glow color ⇒ Color del brillo
+Intensidade ⇒ Intensity ⇒ Intensidad
+Sombra ⇒ Shadow ⇒ Sombra
+Cor da sombra ⇒ Shadow color ⇒ Color de la sombra
+Desfoque ⇒ Blur ⇒ Desenfoque
+Distância ⇒ Distance ⇒ Distancia
+Ângulo ⇒ Angle ⇒ Ángulo
+Degradê ⇒ Gradient ⇒ Degradado
+Segunda cor ⇒ Second color ⇒ Segundo color
+3D (profundidade) ⇒ 3D (depth) ⇒ 3D (profundidad)
+Cor da lateral ⇒ Side color ⇒ Color lateral
+Profundidade ⇒ Depth ⇒ Profundidad
+Curvo ⇒ Curved ⇒ Curvo
+Curvatura (− vale · + arco) ⇒ Curve (− valley · + arch) ⇒ Curvatura (− valle · + arco)
+O texto curvo não acompanha animação de letras, palavras ou karaokê. ⇒ Curved text does not follow letter, word or karaoke animation. ⇒ El texto curvo no sigue la animación de letras, palabras o karaoke.
+Salvar como predefinição ⇒ Save as preset ⇒ Guardar como predefinición
+Nome do estilo ⇒ Style name ⇒ Nombre del estilo
+Guarda cor, traço, fundo, brilho, sombra, degradê e animação deste texto ⇒ Saves this text's color, stroke, background, glow, shadow, gradient and animation ⇒ Guarda el color, trazo, fondo, brillo, sombra, degradado y animación de este texto
+Meu estilo · clique com o botão direito para excluir ⇒ My style · right-click to delete ⇒ Mi estilo · clic derecho para eliminar
+Predefinição salva: ⇒ Preset saved: ⇒ Predefinición guardada:
+Texto padrão ⇒ Default text ⇒ Texto predeterminado
+Adicione o texto e edite fonte, estilo, efeitos e balões em Detalhes, à direita. ⇒ Add the text and edit font, style, effects and balloons in Details, on the right. ⇒ Añade el texto y edita fuente, estilo, efectos y globos en Detalles, a la derecha.
+Rastreamento ⇒ Tracking ⇒ Seguimiento
+Balão ⇒ Balloon ⇒ Globo
+Balões ⇒ Balloons ⇒ Globos
+Efeitos de texto ⇒ Text effects ⇒ Efectos de texto
+Cor do balão ⇒ Balloon color ⇒ Color del globo
+Cor do contorno ⇒ Outline color ⇒ Color del contorno
+Os efeitos mudam só o visual do texto. Ajuste cada um nas seções Traço, Sombra, Brilho, Degradê e 3D da aba Básico. ⇒ Effects only change how the text looks. Adjust each one in the Stroke, Shadow, Glow, Gradient and 3D sections of the Basic tab. ⇒ Los efectos solo cambian el aspecto del texto. Ajusta cada uno en las secciones Trazo, Sombra, Brillo, Degradado y 3D de la pestaña Básico.
+Estilo da legenda ⇒ Caption style ⇒ Estilo del subtítulo
+Estilo ⇒ Style ⇒ Estilo
+Efeitos ⇒ Effects ⇒ Efectos
+Aplicar a todas as legendas ⇒ Apply to all captions ⇒ Aplicar a todos los subtítulos
+O estilo muda só o visual (efeito, brilho, fundo e animação). Fonte, tamanho e posição que você ajustou ficam como estão. ⇒ The style only changes the look (effect, glow, background and animation). Font, size and position you adjusted stay as they are. ⇒ El estilo solo cambia el aspecto (efecto, brillo, fondo y animación). La fuente, el tamaño y la posición que ajustaste se mantienen.
+Máx. caracteres por legenda ⇒ Max characters per caption ⇒ Máx. caracteres por subtítulo
+Divide as legendas mais longas que esse limite em partes menores, com o tempo distribuído pelas palavras ⇒ Splits captions longer than this limit into smaller parts, with time spread across the words ⇒ Divide los subtítulos más largos que este límite en partes menores, con el tiempo repartido entre las palabras
+Nenhuma legenda passa do limite ⇒ No caption exceeds the limit ⇒ Ningún subtítulo supera el límite
+Emoji ou símbolo ⇒ Emoji or symbol ⇒ Emoji o símbolo
+Transformar ⇒ Transform ⇒ Transformar
+Redefinir escala, posição e rotação ⇒ Reset scale, position and rotation ⇒ Restablecer escala, posición y rotación
+Keyframe em tudo neste ponto ⇒ Keyframe everything at this point ⇒ Fotograma clave de todo en este punto
+Posição X ⇒ Position X ⇒ Posición X
+Posição Y ⇒ Position Y ⇒ Posición Y
+Girar ⇒ Rotate ⇒ Girar
+Alinhar à esquerda ⇒ Align left ⇒ Alinear a la izquierda
+Centralizar na horizontal ⇒ Center horizontally ⇒ Centrar horizontalmente
+Alinhar à direita ⇒ Align right ⇒ Alinear a la derecha
+Alinhar ao topo ⇒ Align top ⇒ Alinear arriba
+Centralizar na vertical ⇒ Center vertically ⇒ Centrar verticalmente
+Alinhar à base ⇒ Align bottom ⇒ Alinear abajo
+Distribuir na horizontal (3 ou mais clipes) ⇒ Distribute horizontally (3 or more clips) ⇒ Distribuir horizontalmente (3 o más clips)
+Distribuir na vertical (3 ou mais clipes) ⇒ Distribute vertically (3 or more clips) ⇒ Distribuir verticalmente (3 o más clips)
+Selecione 3 ou mais clipes para distribuir ⇒ Select 3 or more clips to distribute ⇒ Selecciona 3 o más clips para distribuir
+Faz este texto seguir um objeto que se move no vídeo. ⇒ Makes this text follow an object that moves in the video. ⇒ Hace que este texto siga un objeto que se mueve en el vídeo.
+Faz este sticker seguir um objeto que se move no vídeo. ⇒ Makes this sticker follow an object that moves in the video. ⇒ Hace que este sticker siga un objeto que se mueve en el vídeo.
+Há um movimento rastreado pronto. Clique em "Rastreamento" para este clipe segui-lo. ⇒ A tracked movement is ready. Click "Tracking" so this clip follows it. ⇒ Hay un movimiento rastreado listo. Haz clic en "Seguimiento" para que este clip lo siga.
+Ainda não há um objeto rastreado. Ao clicar em "Rastreamento", o vídeo sob o cursor é selecionado: abra a aba Ajustes, marque o objeto e clique em Rastrear. Depois volte aqui. ⇒ There is no tracked object yet. Clicking "Tracking" selects the video under the playhead: open the Adjustments tab, mark the object and click Track. Then come back here. ⇒ Aún no hay un objeto rastreado. Al hacer clic en "Seguimiento" se selecciona el vídeo bajo el cabezal: abre la pestaña Ajustes, marca el objeto y pulsa Rastrear. Luego vuelve aquí.
+Rastreamento removido deste clipe ⇒ Tracking removed from this clip ⇒ Seguimiento eliminado de este clip
+Adicione um vídeo à linha do tempo para rastrear um objeto ⇒ Add a video to the timeline to track an object ⇒ Añade un vídeo a la línea de tiempo para rastrear un objeto
+Vídeo selecionado: abra a aba Ajustes, marque o objeto e clique em Rastrear ⇒ Video selected: open the Adjustments tab, mark the object and click Track ⇒ Vídeo seleccionado: abre la pestaña Ajustes, marca el objeto y pulsa Rastrear
+Pôr do sol ⇒ Sunset ⇒ Atardecer
+Oceano ⇒ Ocean ⇒ Océano
+Menta e roxo ⇒ Mint and purple ⇒ Menta y morado
+Prata ⇒ Silver ⇒ Plata
+3D preto ⇒ 3D black ⇒ 3D negro
+3D roxo ⇒ 3D purple ⇒ 3D morado
+3D amarelo ⇒ 3D yellow ⇒ 3D amarillo
+3D vermelho ⇒ 3D red ⇒ 3D rojo
+Retrô ⇒ Retro ⇒ Retro
+Quadrinhos ⇒ Comic ⇒ Cómic
+Fantasma ⇒ Ghost ⇒ Fantasma
+Neon duplo ⇒ Double neon ⇒ Neón doble
+Metal ⇒ Metal ⇒ Metal
+Gelo ⇒ Ice ⇒ Hielo
+Contorno preto ⇒ Black outline ⇒ Contorno negro
+Contorno branco ⇒ White outline ⇒ Contorno blanco
+Contorno grosso ⇒ Thick outline ⇒ Contorno grueso
+Contorno roxo ⇒ Purple outline ⇒ Contorno morado
+Contorno menta ⇒ Mint outline ⇒ Contorno menta
+Sombra suave ⇒ Soft shadow ⇒ Sombra suave
+Sombra dura ⇒ Hard shadow ⇒ Sombra dura
+Sombra longa ⇒ Long shadow ⇒ Sombra larga
+Sombra roxa ⇒ Purple shadow ⇒ Sombra morada
+Neon rosa ⇒ Pink neon ⇒ Neón rosa
+Neon azul ⇒ Blue neon ⇒ Neón azul
+Neon verde ⇒ Green neon ⇒ Neón verde
+Neon roxo ⇒ Purple neon ⇒ Neón morado
+Neon âmbar ⇒ Amber neon ⇒ Neón ámbar
+Brilho branco ⇒ White glow ⇒ Brillo blanco
+Fala branca ⇒ White speech ⇒ Habla blanca
+Fala preta ⇒ Black speech ⇒ Habla negra
+Fala amarela ⇒ Yellow speech ⇒ Habla amarilla
+Pensamento ⇒ Thought ⇒ Pensamiento
+Explosão amarela ⇒ Yellow burst ⇒ Explosión amarilla
+Explosão vermelha ⇒ Red burst ⇒ Explosión roja
+Etiqueta roxa ⇒ Purple tag ⇒ Etiqueta morada
+Etiqueta menta ⇒ Mint tag ⇒ Etiqueta menta
+Etiqueta âmbar ⇒ Amber tag ⇒ Etiqueta ámbar
+Pílula escura ⇒ Dark pill ⇒ Píldora oscura
+Retângulo vermelho ⇒ Red rectangle ⇒ Rectángulo rojo
+Retângulo preto ⇒ Black rectangle ⇒ Rectángulo negro
+Elipse branca ⇒ White ellipse ⇒ Elipse blanca
+Elipse roxa ⇒ Purple ellipse ⇒ Elipse morada
+Losango âmbar ⇒ Amber diamond ⇒ Rombo ámbar
+Hexágono menta ⇒ Mint hexagon ⇒ Hexágono menta
+Estrela amarela ⇒ Yellow star ⇒ Estrella amarilla
+Coração rosa ⇒ Pink heart ⇒ Corazón rosa
+Contorno branco ⇒ White outline ⇒ Contorno blanco
+Início ⇒ Home ⇒ Inicio
+Voltar à tela inicial (salva o projeto) ⇒ Back to the home screen (saves the project) ⇒ Volver a la pantalla de inicio (guarda el proyecto)
+Salvando… ⇒ Saving… ⇒ Guardando…
+Salvo automaticamente ⇒ Saved automatically ⇒ Guardado automáticamente
+Vazio ⇒ Empty ⇒ Vacío
+Mais opções ⇒ More options ⇒ Más opciones
+Continuar de onde parou ⇒ Continue where you left off ⇒ Continúa donde lo dejaste
+Seu primeiro vídeo ⇒ Your first video ⇒ Tu primer vídeo
+Nada por aqui ainda ⇒ Nothing here yet ⇒ Aún no hay nada aquí
+Escolha um formato ao lado ou arraste seus vídeos para cá. ⇒ Pick a format on the side or drag your videos here. ⇒ Elige un formato al lado o arrastra tus vídeos aquí.
+Editado ⇒ Edited ⇒ Editado
+Continuar ⇒ Continue ⇒ Continuar
+Começar novo ⇒ Start new ⇒ Empezar nuevo
+Mais formatos… ⇒ More formats… ⇒ Más formatos…
+Solte vídeos aqui para começar ⇒ Drop videos here to start ⇒ Suelta vídeos aquí para empezar
+A lixeira está vazia. ⇒ The trash is empty. ⇒ La papelera está vacía.
+Nenhum projeto encontrado. ⇒ No projects found. ⇒ No se encontraron proyectos.
+Hoje ⇒ Today ⇒ Hoy
+Esta semana ⇒ This week ⇒ Esta semana
+Mais antigos ⇒ Older ⇒ Más antiguos
+Na lixeira ⇒ In the trash ⇒ En la papelera
+Projetos ⇒ Projects ⇒ Proyectos
+Lixeira ⇒ Trash ⇒ Papelera
+Buscar projeto ⇒ Search projects ⇒ Buscar proyecto
+Alternar grade e lista ⇒ Toggle grid and list ⇒ Alternar cuadrícula y lista
+Apoiar o projeto ⇒ Support the project ⇒ Apoyar el proyecto
+Restaurar ⇒ Restore ⇒ Restaurar
+Excluir definitivamente ⇒ Delete permanently ⇒ Eliminar definitivamente
+Abrir ⇒ Open ⇒ Abrir
+Renomear ⇒ Rename ⇒ Renombrar
+Duplicar ⇒ Duplicate ⇒ Duplicar
+Excluir ⇒ Delete ⇒ Eliminar
+Renomear projeto ⇒ Rename project ⇒ Renombrar proyecto
+cópia ⇒ copy ⇒ copia
+Movido para a lixeira ⇒ Moved to the trash ⇒ Movido a la papelera
+Excluir definitivamente este projeto? Não dá para desfazer. ⇒ Delete this project permanently? This cannot be undone. ⇒ ¿Eliminar este proyecto definitivamente? No se puede deshacer.
+Seu texto ⇒ Your text ⇒ Tu texto
+Projeto ⇒ Project ⇒ Proyecto

@@ -1,0 +1,12 @@
+Bom dia, vamos editar? ⇒ Good morning, ready to edit? ⇒ Buenos días, ¿editamos?
+Boa tarde, vamos editar? ⇒ Good afternoon, ready to edit? ⇒ Buenas tardes, ¿editamos?
+Boa noite, vamos editar? ⇒ Good evening, ready to edit? ⇒ Buenas noches, ¿editamos?
+Continue de onde parou ou comece algo novo. ⇒ Pick up where you left off or start something new. ⇒ Continúa donde lo dejaste o empieza algo nuevo.
+Continuar editando ⇒ Keep editing ⇒ Seguir editando
+Mais formatos → ⇒ More formats → ⇒ Más formatos →
+Recentes ⇒ Recent ⇒ Recientes
+Seus projetos ⇒ Your projects ⇒ Tus proyectos
+Seus projetos aparecem aqui. ⇒ Your projects will show up here. ⇒ Tus proyectos aparecerán aquí.
+Grade ⇒ Grid ⇒ Cuadrícula
+Lista ⇒ List ⇒ Lista
+Salvamento automático ativo ⇒ Autosave on ⇒ Guardado automático activo

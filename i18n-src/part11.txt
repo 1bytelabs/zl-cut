@@ -1,0 +1,63 @@
+Fala rosa ⇒ Pink speech ⇒ Diálogo rosa
+Fala menta ⇒ Mint speech ⇒ Diálogo menta
+Fala roxa ⇒ Purple speech ⇒ Diálogo morado
+Fala azul ⇒ Blue speech ⇒ Diálogo azul
+Pensamento escuro ⇒ Dark thought ⇒ Pensamiento oscuro
+Pensamento rosa ⇒ Pink thought ⇒ Pensamiento rosa
+Explosão laranja ⇒ Orange burst ⇒ Explosión naranja
+Explosão roxa ⇒ Purple burst ⇒ Explosión morada
+Explosão menta ⇒ Mint burst ⇒ Explosión menta
+Estrela rosa ⇒ Pink star ⇒ Estrella rosa
+Estrela roxa ⇒ Purple star ⇒ Estrella morada
+Coração vermelho ⇒ Red heart ⇒ Corazón rojo
+Pílula amarela ⇒ Yellow pill ⇒ Píldora amarilla
+Pílula branca ⇒ White pill ⇒ Píldora blanca
+Pílula menta contorno ⇒ Mint outline pill ⇒ Píldora menta con contorno
+Retângulo amarelo ⇒ Yellow rectangle ⇒ Rectángulo amarillo
+Retângulo branco ⇒ White rectangle ⇒ Rectángulo blanco
+Retângulo azul ⇒ Blue rectangle ⇒ Rectángulo azul
+Elipse amarela ⇒ Yellow ellipse ⇒ Elipse amarilla
+Hexágono roxo ⇒ Purple hexagon ⇒ Hexágono morado
+Losango rosa ⇒ Pink diamond ⇒ Rombo rosa
+Contorno amarelo ⇒ Yellow outline ⇒ Contorno amarillo
+Contorno menta ⇒ Mint outline ⇒ Contorno menta
+Etiqueta azul ⇒ Blue label ⇒ Etiqueta azul
+Etiqueta rosa ⇒ Pink label ⇒ Etiqueta rosa
+Etiqueta branca ⇒ White label ⇒ Etiqueta blanca
+Impacto preto ⇒ Impact black ⇒ Impacto negro
+Impacto amarelo ⇒ Impact yellow ⇒ Impacto amarillo
+Impacto vermelho ⇒ Impact red ⇒ Impacto rojo
+Fogo degradê ⇒ Fire gradient ⇒ Degradado fuego
+Degradê neon ⇒ Neon gradient ⇒ Degradado neón
+Degradê rosa ⇒ Pink gradient ⇒ Degradado rosa
+3D vermelho ⇒ 3D red ⇒ 3D rojo
+3D amarelo ⇒ 3D yellow ⇒ 3D amarillo
+3D roxo ⇒ 3D purple ⇒ 3D morado
+Brilho azul ⇒ Blue glow ⇒ Brillo azul
+Brilho rosa ⇒ Pink glow ⇒ Brillo rosa
+Brilho dourado ⇒ Gold glow ⇒ Brillo dorado
+Sombra suave ⇒ Soft shadow ⇒ Sombra suave
+Sombra dura ⇒ Hard shadow ⇒ Sombra dura
+Contorno duplo ⇒ Double outline ⇒ Contorno doble
+Caixa amarela ⇒ Yellow box ⇒ Caja amarilla
+Caixa menta ⇒ Mint box ⇒ Caja menta
+Caixa preta 60% ⇒ Black box 60% ⇒ Caja negra 60%
+Caixa branca redonda ⇒ Round white box ⇒ Caja blanca redonda
+Caixa rosa ⇒ Pink box ⇒ Caja rosa
+Inclinado amarelo ⇒ Tilted yellow ⇒ Inclinado amarillo
+Inclinado branco ⇒ Tilted white ⇒ Inclinado blanco
+Inclinado com caixa ⇒ Tilted with box ⇒ Inclinado con caja
+Minimalista ⇒ Minimal ⇒ Minimalista
+Fino neon ⇒ Thin neon ⇒ Neón fino
+Pop amarelo ⇒ Yellow pop ⇒ Pop amarillo
+Digitado neon ⇒ Neon typing ⇒ Tecleado neón
+Subir roxo ⇒ Purple rise ⇒ Subir morado
+Letra dourada ⇒ Golden letters ⇒ Letra dorada
+Onda colorida ⇒ Color wave ⇒ Onda de colores
+Tremor vermelho ⇒ Red shake ⇒ Temblor rojo
+Curvado ⇒ Curved ⇒ Curvado
+Karaokê vermelho ⇒ Red karaoke ⇒ Karaoke rojo
+Karaokê caixa amarela ⇒ Yellow box karaoke ⇒ Karaoke caja amarilla
+Karaokê zoom rosa ⇒ Pink zoom karaoke ⇒ Karaoke zoom rosa
+Pesquisar modelos de texto ⇒ Search text templates ⇒ Buscar plantillas de texto
+Balão ⇒ Balloon ⇒ Globo

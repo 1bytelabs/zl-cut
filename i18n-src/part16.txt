@@ -1,0 +1,62 @@
+Equalizador ⇒ Equalizer ⇒ Ecualizador
+Dinâmica ⇒ Dynamics ⇒ Dinámica
+Compressor ⇒ Compressor ⇒ Compresor
+De-esser ⇒ De-esser ⇒ De-esser
+Ligado ⇒ On ⇒ Activado
+Predefinição ⇒ Preset ⇒ Preajuste
+Personalizado ⇒ Custom ⇒ Personalizado
+Plano ⇒ Flat ⇒ Plano
+Voz (narração) ⇒ Voice (narration) ⇒ Voz (narración)
+Voz mais clara ⇒ Clearer voice ⇒ Voz más clara
+Mais graves ⇒ More bass ⇒ Más graves
+Realçar agudos ⇒ Boost treble ⇒ Realzar agudos
+Telefone / rádio ⇒ Telephone / radio ⇒ Teléfono / radio
+Música suave ⇒ Soft music ⇒ Música suave
+Narração (compressor + de-esser) ⇒ Narration (compressor + de-esser) ⇒ Narración (compresor + de-esser)
+Voz suave ⇒ Soft voice ⇒ Voz suave
+Voz forte (rádio) ⇒ Strong voice (radio) ⇒ Voz fuerte (radio)
+Música (leve) ⇒ Music (light) ⇒ Música (ligera)
+Desligar tudo ⇒ Turn everything off ⇒ Desactivar todo
+Graves ⇒ Bass ⇒ Graves
+Médios graves ⇒ Low mids ⇒ Medios graves
+Médios ⇒ Mids ⇒ Medios
+Médios agudos ⇒ High mids ⇒ Medios agudos
+Agudos ⇒ Treble ⇒ Agudos
+Zerar equalizador ⇒ Reset equalizer ⇒ Restablecer ecualizador
+Sobe ou desce cada faixa de frequência. Você ouve na hora e o mesmo ajuste vale na exportação. ⇒ Raise or lower each frequency band. You hear it right away and the same setting applies on export. ⇒ Sube o baja cada banda de frecuencia. Lo oyes al instante y el mismo ajuste vale al exportar.
+(deixa o volume mais uniforme) ⇒ (makes the volume more even) ⇒ (hace el volumen más uniforme)
+Limite ⇒ Threshold ⇒ Umbral
+Razão ⇒ Ratio ⇒ Relación
+Ataque ⇒ Attack ⇒ Ataque
+Liberação ⇒ Release ⇒ Liberación
+Ganho de saída ⇒ Output gain ⇒ Ganancia de salida
+(suaviza o chiado dos "S") ⇒ (softens harsh "S" sounds) ⇒ (suaviza el siseo de las "S")
+Intensidade ⇒ Amount ⇒ Intensidad
+Frequência do "S" ⇒ "S" frequency ⇒ Frecuencia de la "S"
+Use o de-esser em narrações com "S" estridentes. O compressor deixa a voz mais firme. ⇒ Use the de-esser on narrations with harsh "S" sounds. The compressor makes the voice firmer. ⇒ Usa el de-esser en narraciones con "S" estridentes. El compresor da más firmeza a la voz.
+Descreva como quer o lower third e a IA ajusta textos, cores e animação. ⇒ Describe the lower third you want and the AI adjusts text, colors and animation. ⇒ Describe el lower third que quieres y la IA ajusta textos, colores y animación.
+Ex.: título do anime em letras grandes, cor vermelha, entrada rápida ⇒ E.g.: anime title in big letters, red color, fast entrance ⇒ Ej.: título del anime en letras grandes, color rojo, entrada rápida
+Gerar com IA ⇒ Generate with AI ⇒ Generar con IA
+Básico ⇒ Basic ⇒ Básico
+Modelos ⇒ Models ⇒ Modelos
+Passe o mouse para ver a animação. Clique para usar o modelo. ⇒ Hover to see the animation. Click to use the model. ⇒ Pasa el mouse para ver la animación. Haz clic para usar el modelo.
+Texto do botão (modelo Canal) ⇒ Button text (Channel model) ⇒ Texto del botón (modelo Canal)
+Seu logo ou imagem no lugar do ícone ⇒ Your logo or image in place of the icon ⇒ Tu logo o imagen en lugar del icono
+Título ⇒ Title ⇒ Título
+Subtítulo (opcional) ⇒ Subtitle (optional) ⇒ Subtítulo (opcional)
+Fonte do título ⇒ Title font ⇒ Fuente del título
+Fonte do subtítulo ⇒ Subtitle font ⇒ Fuente del subtítulo
+Cor do título ⇒ Title color ⇒ Color del título
+Cor do subtítulo ⇒ Subtitle color ⇒ Color del subtítulo
+Cor do fundo ⇒ Background color ⇒ Color de fondo
+Cor de destaque ⇒ Accent color ⇒ Color de acento
+Animação de entrada e saída ⇒ In and out animation ⇒ Animación de entrada y salida
+Duração da animação ⇒ Animation length ⇒ Duración de la animación
+Lower third ⇒ Lower third ⇒ Lower third
+Texto carrossel ⇒ Ticker text ⇒ Texto carrusel
+Título animado sobre o vídeo (modelo, textos e animação em Detalhes) ⇒ Animated title over the video (model, texts and animation in Details) ⇒ Título animado sobre el video (modelo, textos y animación en Detalles)
+Faixa de notícias com texto rolando ⇒ News bar with scrolling text ⇒ Barra de noticias con texto en desplazamiento
+Arraste mídias para cá ou clique em + na biblioteca ⇒ Drag media here or click + in the library ⇒ Arrastra medios aquí o haz clic en + en la biblioteca
+Animais (desenhos) ⇒ Animals (drawings) ⇒ Animales (dibujos)
+Automática — usa a melhor placa de vídeo (recomendado) ⇒ Automatic — uses the best graphics card (recommended) ⇒ Automática — usa la mejor tarjeta gráfica (recomendado)
+Processador (x264) — mais lento e usa mais o computador ⇒ Processor (x264) — slower and uses more of the computer ⇒ Procesador (x264) — más lento y usa más el equipo

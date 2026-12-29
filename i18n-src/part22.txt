@@ -1,0 +1,74 @@
+Meus efeitos ⇒ My effects ⇒ Mis efectos
+Seus efeitos sonoros ficam aqui. Narração, música e outros áudios entram pela aba Importar. ⇒ Your sound effects stay here. Narration, music and other audio come in through the Import tab. ⇒ Tus efectos de sonido quedan aquí. La narración, la música y otros audios entran por la pestaña Importar.
+＋ Adicionar meus efeitos ⇒ ＋ Add my effects ⇒ ＋ Añadir mis efectos
+Só efeitos sonoros: cliques, impactos, vinhetas curtas ⇒ Sound effects only: clicks, impacts, short stingers ⇒ Solo efectos de sonido: clics, impactos, cortinillas breves
+Melhor resultado: PNG transparente de 512 a 1024 px ⇒ Best result: transparent PNG from 512 to 1024 px ⇒ Mejor resultado: PNG transparente de 512 a 1024 px
+Nenhum sticker salvo ainda. Envie um PNG acima, ou selecione uma forma na linha do tempo e use "Salvar como meu sticker" em Detalhes. ⇒ No saved stickers yet. Upload a PNG above, or select a shape on the timeline and use "Save as my sticker" in Details. ⇒ Aún no hay stickers guardados. Sube un PNG arriba, o selecciona una forma en la línea de tiempo y usa "Guardar como mi sticker" en Detalles.
+Excluir da lista ⇒ Remove from list ⇒ Quitar de la lista
+Não foi possível salvar o sticker ⇒ Could not save the sticker ⇒ No se pudo guardar el sticker
+O arquivo deste sticker não foi encontrado ⇒ This sticker's file was not found ⇒ No se encontró el archivo de este sticker
+Reduzir o reprodutor ⇒ Zoom the player out ⇒ Reducir el reproductor
+Ampliar o reprodutor ⇒ Zoom the player in ⇒ Ampliar el reproductor
+Corta os clipes onde está a agulha. ⇒ Cuts the clips at the playhead. ⇒ Corta los clips donde está el cabezal.
+Remove o que está selecionado. ⇒ Removes what is selected. ⇒ Elimina lo seleccionado.
+Faz uma cópia do clipe selecionado. ⇒ Makes a copy of the selected clip. ⇒ Hace una copia del clip seleccionado.
+Os clipes grudam uns nos outros ao arrastar. ⇒ Clips snap to each other while dragging. ⇒ Los clips se pegan entre sí al arrastrar.
+Volta a última alteração. ⇒ Undoes the last change. ⇒ Deshace el último cambio.
+Refaz o que foi desfeito. ⇒ Redoes what was undone. ⇒ Rehace lo deshecho.
+Mantém a faixa principal sem buracos. ⇒ Keeps the main track without gaps. ⇒ Mantiene la pista principal sin huecos.
+Mostra o quadro sob o mouse na linha do tempo. ⇒ Shows the frame under the mouse on the timeline. ⇒ Muestra el fotograma bajo el ratón en la línea de tiempo.
+Grava sua voz direto na linha do tempo. ⇒ Records your voice straight to the timeline. ⇒ Graba tu voz directo en la línea de tiempo.
+Mostra o vídeo em outra tela. ⇒ Shows the video on another screen. ⇒ Muestra el vídeo en otra pantalla.
+Detalhes do projeto ⇒ Project details ⇒ Detalles del proyecto
+Tocar ou pausar ⇒ Play or pause ⇒ Reproducir o pausar
+Dividir no cursor ⇒ Split at playhead ⇒ Dividir en el cursor
+Buscar ações ⇒ Search actions ⇒ Buscar acciones
+Clique em um clipe para editar. ⇒ Click a clip to edit it. ⇒ Haz clic en un clip para editarlo.
+Nível do som (esquerda e direita). Borda vermelha = som estourou; clique para limpar ⇒ Sound level (left and right). Red border = the sound clipped; click to clear ⇒ Nivel del sonido (izquierda y derecha). Borde rojo = el sonido saturó; haz clic para limpiar
+Pan (esquerda ↔ direita) ⇒ Pan (left ↔ right) ⇒ Paneo (izquierda ↔ derecha)
+Som 8D ⇒ 8D sound ⇒ Sonido 8D
+Velocidade do 8D ⇒ 8D speed ⇒ Velocidad del 8D
+Intensidade do 8D ⇒ 8D intensity ⇒ Intensidad del 8D
+O som viaja de um lado para o outro. Ouça com fone. ⇒ The sound travels from side to side. Listen with headphones. ⇒ El sonido viaja de un lado a otro. Escucha con auriculares.
+🖌 Ajustar recorte ⇒ 🖌 Adjust cutout ⇒ 🖌 Ajustar recorte
+Ajustar recorte ⇒ Adjust cutout ⇒ Ajustar recorte
+Pinte no reprodutor. Roda: zoom · Espaço + arrastar move a vista · X troca de pincel · [ ] espessura · Ctrl+Z desfaz ⇒ Paint in the player. Wheel: zoom · Space + drag moves the view · X switches brush · [ ] size · Ctrl+Z undoes ⇒ Pinta en el reproductor. Rueda: zoom · Espacio + arrastrar mueve la vista · X cambia de pincel · [ ] grosor · Ctrl+Z deshace
+Mover a vista (ou segure Espaço) ⇒ Move the view (or hold Space) ⇒ Mover la vista (o mantén Espacio)
+Mostrar área removida ⇒ Show removed area ⇒ Mostrar área eliminada
+pinta de vermelho ⇒ paints in red ⇒ pinta de rojo
+apaga o vermelho ⇒ erases the red ⇒ borra el rojo
+Espessura do pincel ⇒ Brush size ⇒ Grosor del pincel
+Limpar tudo (pintar do zero) ⇒ Clear all (paint from scratch) ⇒ Borrar todo (pintar desde cero)
+Voltar ao recorte automático ⇒ Back to the automatic cutout ⇒ Volver al recorte automático
+Pré-visualização ao vivo ⇒ Live preview ⇒ Vista previa en vivo
+O que gravar ⇒ What to record ⇒ Qué grabar
+Fale para testar: a barra deve se mexer. ⇒ Speak to test: the bar should move. ⇒ Habla para probar: la barra debe moverse.
+Escolher tela ou janela ⇒ Choose screen or window ⇒ Elegir pantalla o ventana
+Minimizar enquanto grava ⇒ Minimize while recording ⇒ Minimizar mientras graba
+Moldura da webcam ⇒ Webcam frame ⇒ Marco de la cámara
+Modelo ⇒ Model ⇒ Modelo
+Posição e tamanho ⇒ Position and size ⇒ Posición y tamaño
+↖ Cima esq. ⇒ ↖ Top left ⇒ ↖ Arriba izq.
+↗ Cima dir. ⇒ ↗ Top right ⇒ ↗ Arriba der.
+↙ Baixo esq. ⇒ ↙ Bottom left ⇒ ↙ Abajo izq.
+↘ Baixo dir. ⇒ ↘ Bottom right ⇒ ↘ Abajo der.
+Zoom da câmera ⇒ Camera zoom ⇒ Zoom de la cámara
+Também dá para arrastar a câmera na tela. ⇒ You can also drag the camera on screen. ⇒ También puedes arrastrar la cámara en la pantalla.
+Cores e nome ⇒ Colors and name ⇒ Colores y nombre
+Nome na moldura (opcional) ⇒ Name on the frame (optional) ⇒ Nombre en el marco (opcional)
+Nada é gravado até você clicar em Gravar. ⇒ Nothing is recorded until you click Record. ⇒ No se graba nada hasta que hagas clic en Grabar.
+Abrindo a câmera… ⇒ Opening the camera… ⇒ Abriendo la cámara…
+Somente narração ⇒ Narration only ⇒ Solo narración
+Escolha o que gravar ⇒ Choose what to record ⇒ Elige qué grabar
+Clique em "Escolher tela ou janela" ⇒ Click "Choose screen or window" ⇒ Haz clic en "Elegir pantalla o ventana"
+Escolhido:  ⇒ Chosen:  ⇒ Elegido: 
+um monitor ⇒ a monitor ⇒ un monitor
+uma janela ⇒ a window ⇒ una ventana
+uma tela ⇒ a screen ⇒ una pantalla
+Nada escolhido ainda. ⇒ Nothing chosen yet. ⇒ Aún no se eligió nada.
+gravação pausada ⇒ recording paused ⇒ grabación en pausa
+gravando… ⇒ recording… ⇒ grabando…
+o cursor está em  ⇒ the cursor is at  ⇒ el cursor está en 
+A gravação aparece aqui enquanto acontece, em faixas novas a partir do cursor. ⇒ The recording appears here as it happens, on new tracks from the cursor. ⇒ La grabación aparece aquí mientras ocurre, en pistas nuevas desde el cursor.
+Não foi possível abrir a câmera:  ⇒ Could not open the camera:  ⇒ No se pudo abrir la cámara: 
+Não foi possível abrir o microfone:  ⇒ Could not open the microphone:  ⇒ No se pudo abrir el micrófono: 

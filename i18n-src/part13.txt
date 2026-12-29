@@ -1,0 +1,14 @@
+Colorir e manter ⇒ Color and keep ⇒ Colorear y mantener
+Colorir e manter, com pulo ⇒ Color and keep, with jump ⇒ Colorear y mantener, con salto
+Só a palavra atual ⇒ Current word only ⇒ Solo la palabra actual
+Palavra atual com pulo ⇒ Current word with jump ⇒ Palabra actual con salto
+Palavra atual com caixa ⇒ Current word with box ⇒ Palabra actual con caja
+Palavra atual com zoom ⇒ Current word with zoom ⇒ Palabra actual con zoom
+Palavra atual sublinhada ⇒ Current word underlined ⇒ Palabra actual subrayada
+Palavra atual com brilho ⇒ Current word with glow ⇒ Palabra actual con brillo
+Revelar conforme a fala ⇒ Reveal as spoken ⇒ Revelar según el habla
+Destaque da palavra ⇒ Word highlight ⇒ Resaltado de palabra
+Este estilo já traz o destaque da palavra. Para tirá-lo, escolha outro estilo. ⇒ This style already includes the word highlight. To remove it, pick another style. ⇒ Este estilo ya incluye el resaltado de palabra. Para quitarlo, elige otro estilo.
+Trocar ou remover o efeito ⇒ Change or remove the effect ⇒ Cambiar o quitar el efecto
++ Adicionar destaque na palavra ⇒ + Add word highlight ⇒ + Añadir resaltado de palabra
+Colore ou anima a palavra que está sendo falada. Pode ser somado a qualquer estilo. ⇒ Colors or animates the word being spoken. Can be added to any style. ⇒ Colorea o anima la palabra que se está diciendo. Se puede sumar a cualquier estilo.

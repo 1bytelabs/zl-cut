@@ -1,0 +1,45 @@
+A geração automática funciona no aplicativo instalado (usa o Whisper local). Aqui você pode importar um arquivo .srt. ⇒ Automatic generation works in the installed app (it uses local Whisper). Here you can import an .srt file. ⇒ La generación automática funciona en la aplicación instalada (usa Whisper local). Aquí puedes importar un archivo .srt.
+Componentes opcionais, baixados só quando você precisa. Os modelos ficam em AppData\Local\EditorVideo\models. ⇒ Optional components, downloaded only when you need them. Models are stored in AppData\Local\EditorVideo\models. ⇒ Componentes opcionales, descargados solo cuando los necesitas. Los modelos se guardan en AppData\Local\EditorVideo\models.
+Componentes opcionais, baixados só quando você precisa. Os modelos ficam em AppData\\Local\\EditorVideo\\models. ⇒ Optional components, downloaded only when you need them. Models are stored in AppData\Local\EditorVideo\models. ⇒ Componentes opcionales, descargados solo cuando los necesitas. Los modelos se guardan en AppData\Local\EditorVideo\models.
+Editor de vídeo leve, feito para ser direto e rápido. Legendas automáticas locais (Whisper) e exportação acelerada pela placa de vídeo (ffmpeg). ⇒ A lightweight video editor, built to be direct and fast. Local automatic captions (Whisper) and graphics-card accelerated export (ffmpeg). ⇒ Un editor de vídeo ligero, hecho para ser directo y rápido. Subtítulos automáticos locales (Whisper) y exportación acelerada por la tarjeta gráfica (ffmpeg).
+Nenhum sticker salvo ainda. Selecione uma forma ou sticker na linha do tempo e use "Salvar como meu sticker" em Detalhes. Shift+clique em um sticker daqui o remove. ⇒ No saved stickers yet. Select a shape or sticker on the timeline and use "Save as my sticker" in Details. Shift+click a sticker here to remove it. ⇒ Aún no hay stickers guardados. Selecciona una forma o sticker en la línea de tiempo y usa "Guardar como mi sticker" en Detalles. Shift+clic en un sticker de aquí lo elimina.
+RE: ^Não foi possível ler: (.+) \(formato não suportado pelo navegador interno\)$ ⇒ Could not read: $1 (format not supported by the built-in browser) ⇒ No se pudo leer: $1 (formato no compatible con el navegador integrado)
+RE: ^Erro na exportação:\s+(.+)$ ⇒ Export error: $1 ⇒ Error en la exportación: $1
+RE: ^Erro ao preparar a exportação: (.+)$ ⇒ Error preparing the export: $1 ⇒ Error al preparar la exportación: $1
+RE: ^Erro: (.+)$ ⇒ Error: $1 ⇒ Error: $1
+RE: ^Não foi possível salvar o \.srt: (.+)$ ⇒ Could not save the .srt: $1 ⇒ No se pudo guardar el .srt: $1
+RE: ^Não foi possível salvar: (.+)$ ⇒ Could not save: $1 ⇒ No se pudo guardar: $1
+RE: ^Não foi possível abrir: (.+)$ ⇒ Could not open: $1 ⇒ No se pudo abrir: $1
+RE: ^Arquivo de projeto inválido: (.+)$ ⇒ Invalid project file: $1 ⇒ Archivo de proyecto no válido: $1
+RE: ^Não foi possível usar o microfone: (.+)$ ⇒ Could not use the microphone: $1 ⇒ No se pudo usar el micrófono: $1
+RE: ^Falha no download: (.+)$ ⇒ Download failed: $1 ⇒ Error en la descarga: $1
+RE: ^Preparando áudio \((\d+)/(\d+)\)…$ ⇒ Preparing audio ($1/$2)… ⇒ Preparando audio ($1/$2)…
+RE: ^Extraindo o áudio \((\d+)/(\d+)\)…$ ⇒ Extracting audio ($1/$2)… ⇒ Extrayendo el audio ($1/$2)…
+RE: ^Pronto! (\d+) legendas criadas na faixa "Texto"\.(.*)$ ⇒ Done! $1 captions created on the "Text" track.$2 ⇒ ¡Listo! $1 subtítulos creados en la pista "Texto".$2
+RE: ^(\d+) legendas importadas$ ⇒ $1 captions imported ⇒ $1 subtítulos importados
+RE: ^(\d+) texto\(s\) animado\(s\) saíram sem animação \(limite de quadros da exportação\)$ ⇒ $1 animated text(s) exported without animation (export frame limit) ⇒ $1 texto(s) animado(s) salieron sin animación (límite de fotogramas de la exportación)
+RE: ^Algumas mídias não foram encontradas e os clipes delas foram removidos \((\d+)\):\s*([\s\S]*)$ ⇒ Some media files were not found and their clips were removed ($1): $2 ⇒ No se encontraron algunos medios y sus clips se eliminaron ($1): $2
+RE: ^Projeto (.+) \((.+)\) · (.+)$ ⇒ Project $1 ($2) · $3 ⇒ Proyecto $1 ($2) · $3
+RE: ^"(.+)" foi tirado de "(.+)"$ ⇒ "$1" was taken from "$2" ⇒ "$1" se quitó de "$2"
+RE: ^Faixa adicionada: (.+)$ ⇒ Track added: $1 ⇒ Pista añadida: $1
+RE: ^Gravando (\d.*)$ ⇒ Recording $1 ⇒ Grabando $1
+RE: ^Pronto para gravar a partir de (.+)$ ⇒ Ready to record from $1 ⇒ Listo para grabar desde $1
+RE: ^A gravação começa em (\d+)…$ ⇒ Recording starts in $1… ⇒ La grabación empieza en $1…
+RE: ^Excluir faixa "(.+)"\?$ ⇒ Delete track "$1"? ⇒ ¿Eliminar la pista "$1"?
+RE: ^A faixa tem (\d+) clipes?, que serão excluídos junto\. Você pode desfazer com Ctrl\+Z\.$ ⇒ The track has $1 clip(s), which will be deleted with it. You can undo with Ctrl+Z. ⇒ La pista tiene $1 clip(s), que se eliminarán con ella. Puedes deshacer con Ctrl+Z.
+RE: ^O projeto "(.+)" tem alterações não salvas\.$ ⇒ The project "$1" has unsaved changes. ⇒ El proyecto "$1" tiene cambios sin guardar.
+RE: ^Faixa (.+) criada$ ⇒ Track $1 created ⇒ Pista $1 creada
+RE: ^(.+) — ZL Cut$ ⇒ $1 — ZL Cut ⇒ $1 — ZL Cut
+RE: ^Exportação concluída: (.+)$ ⇒ Export finished: $1 ⇒ Exportación finalizada: $1
+RE: ^Layout: (.+)$ ⇒ Layout: $1 ⇒ Formato: $1
+RE: ^O modelo (.+) do Whisper \((\d+) MB\) ainda não está instalado\.\s*Baixar agora de huggingface\.co\? É feito uma única vez\.$ ⇒ The Whisper model $1 ($2 MB) is not installed yet. Download it now from huggingface.co? This is done only once. ⇒ El modelo $1 de Whisper ($2 MB) aún no está instalado. ¿Descargarlo ahora desde huggingface.co? Solo se hace una vez.
+RE: ^Baixar o modelo (.+) de huggingface\.co\? É feito uma única vez\.$ ⇒ Download the $1 model from huggingface.co? This is done only once. ⇒ ¿Descargar el modelo $1 desde huggingface.co? Solo se hace una vez.
+RE: ^Transcrevendo… ?(.*)$ ⇒ Transcribing… $1 ⇒ Transcribiendo… $1
+RE: ^(\d+)m(\d+)s decorridos$ ⇒ $1m$2s elapsed ⇒ $1m$2s transcurridos
+RE: ^(\d+)s decorridos$ ⇒ $1s elapsed ⇒ $1s transcurridos
+RE: ^faltam ~(.+)$ ⇒ about $1 left ⇒ faltan ~$1
+RE: ^Preciso \(placa de vídeo\)$ ⇒ Accurate (graphics card) ⇒ Preciso (tarjeta gráfica)
+RE: ^Preciso \(processador\)$ ⇒ Accurate (processor) ⇒ Preciso (procesador)
+RE: ^(\d+) fps$ ⇒ $1 fps ⇒ $1 fps
+RE: ^até (\d+)×(\d+)$ ⇒ up to $1×$2 ⇒ hasta $1×$2
+RE: ^Saída: (.+)$ ⇒ Output: $1 ⇒ Salida: $1

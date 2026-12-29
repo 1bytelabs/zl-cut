@@ -1,0 +1,18 @@
+Adicionar minha moldura ⇒ Add my frame ⇒ Añadir mi marco
+Altura do fundo ⇒ Background height ⇒ Alto del fondo
+Cor da letra ⇒ Text color ⇒ Color de la letra
+Cores da moldura ⇒ Frame colors ⇒ Colores del marco
+Essa imagem não tem o meio transparente, então ela cobre a câmera. ⇒ This image has no transparent center, so it covers the camera. ⇒ Esta imagen no tiene el centro transparente, así que cubre la cámara.
+Formato do fundo ⇒ Background shape ⇒ Forma del fondo
+Largura do fundo ⇒ Background width ⇒ Ancho del fondo
+Ligue a Webcam ⇒ Turn on the webcam ⇒ Activa la webcam
+Minha moldura ⇒ My frame ⇒ Mi marco
+Minhas molduras ⇒ My frames ⇒ Mis marcos
+No reprodutor: arraste para mover e puxe as bolinhas para redimensionar. ⇒ In the player: drag to move and pull the dots to resize. ⇒ En el reproductor: arrastra para mover y tira de los puntos para redimensionar.
+Nome na moldura ⇒ Name on the frame ⇒ Nombre en el marco
+Não foi possível ler essa imagem. ⇒ This image could not be read. ⇒ No se pudo leer esa imagen.
+Não foi possível salvar a moldura ⇒ The frame could not be saved ⇒ No se pudo guardar el marco
+Para qual lado ⇒ Which side ⇒ Hacia qué lado
+Para ver a linha do tempo enchendo, deixe desligado. ⇒ Leave it off to watch the timeline fill up. ⇒ Déjalo apagado para ver cómo se llena la línea de tiempo.
+PNG com o meio transparente. Ideal: 512 a 1024 px. A câmera aparece no espaço transparente. ⇒ PNG with a transparent center. Ideal: 512 to 1024 px. The camera shows in the transparent area. ⇒ PNG con el centro transparente. Ideal: 512 a 1024 px. La cámara aparece en el espacio transparente.
+Quanto desloca ⇒ Offset amount ⇒ Cuánto se desplaza

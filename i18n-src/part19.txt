@@ -1,0 +1,120 @@
+AO VIVO ⇒ LIVE ⇒ EN VIVO
+Moldura de câmera ⇒ Camera frame ⇒ Marco de cámara
+Colocar moldura neste vídeo ⇒ Add a frame to this video ⇒ Poner un marco a este video
+Posição ⇒ Position ⇒ Posición
+Ou arraste no reprodutor. ⇒ Or drag it in the player. ⇒ O arrástralo en el reproductor.
+Nome (opcional) ⇒ Name (optional) ⇒ Nombre (opcional)
+Seu nome ⇒ Your name ⇒ Tu nombre
+Tirar a moldura ⇒ Remove frame ⇒ Quitar el marco
+Já existe uma gravação em andamento. ⇒ A recording is already running. ⇒ Ya hay una grabación en curso.
+Câmera ⇒ Camera ⇒ Cámara
+Gravar ⇒ Record ⇒ Grabar
+Tela ⇒ Screen ⇒ Pantalla
+Tela ou janela ⇒ Screen or window ⇒ Pantalla o ventana
+Com moldura ⇒ With a frame ⇒ Con marco
+Narração ⇒ Voice-over ⇒ Narración
+Sua voz pelo microfone ⇒ Your voice through the microphone ⇒ Tu voz por el micrófono
+Padrão do sistema ⇒ System default ⇒ Predeterminado del sistema
+Som do computador ⇒ Computer sound ⇒ Sonido del equipo
+Na janela que abrir, marque também a opção de compartilhar o áudio (vale para a tela inteira). ⇒ In the window that opens, also tick the option to share audio (works for the whole screen). ⇒ En la ventana que se abre, marca también la opción de compartir el audio (vale para la pantalla completa).
+Minimizar o programa enquanto grava ⇒ Minimize the program while recording ⇒ Minimizar el programa mientras graba
+Jogos: use o modo janela ou janela sem bordas. ⇒ Games: use windowed or borderless mode. ⇒ Juegos: usa el modo ventana o ventana sin bordes.
+Contagem antes de começar ⇒ Countdown before starting ⇒ Cuenta atrás antes de empezar
+Pausar: Ctrl+Shift+F9 · Parar: Ctrl+Shift+F10. A gravação entra no cursor, em faixas novas. ⇒ Pause: Ctrl+Shift+F9 · Stop: Ctrl+Shift+F10. The recording is placed at the playhead, on new tracks. ⇒ Pausar: Ctrl+Shift+F9 · Detener: Ctrl+Shift+F10. La grabación entra en el cursor, en pistas nuevas.
+Começar ⇒ Start ⇒ Empezar
+a tela ⇒ the screen ⇒ la pantalla
+a webcam ⇒ the webcam ⇒ la webcam
+a sua voz ⇒ your voice ⇒ tu voz
+Marque pelo menos uma opção para começar. ⇒ Select at least one option to start. ⇒ Marca al menos una opción para empezar.
+Vai gravar: ⇒ Will record: ⇒ Va a grabar:
+sem a sua voz ⇒ without your voice ⇒ sin tu voz
+Gravação cancelada ou sem permissão. ⇒ Recording cancelled or not allowed. ⇒ Grabación cancelada o sin permiso.
+Não foi possível começar a gravar: ⇒ Could not start recording: ⇒ No se pudo empezar a grabar:
+Não foi possível criar o arquivo da gravação: ⇒ Could not create the recording file: ⇒ No se pudo crear el archivo de la grabación:
+Pausar ⇒ Pause ⇒ Pausar
+Os atalhos Ctrl+Shift+F9/F10 estão em uso por outro programa. Use os botões. ⇒ Ctrl+Shift+F9/F10 are being used by another program. Use the buttons. ⇒ Ctrl+Shift+F9/F10 están en uso por otro programa. Usa los botones.
+Salvando a gravação… ⇒ Saving the recording… ⇒ Guardando la grabación…
+Gravação adicionada em faixas novas. ⇒ Recording added on new tracks. ⇒ Grabación añadida en pistas nuevas.
+Gravar a tela, a webcam e a voz ⇒ Record screen, webcam and voice ⇒ Grabar pantalla, webcam y voz
+Distância do fundo deslocado ⇒ Offset background distance ⇒ Distancia del fondo desplazado
+Zoom na imagem ⇒ Image zoom ⇒ Zoom en la imagen
+Cor 1 ⇒ Color 1 ⇒ Color 1
+Cor 2 ⇒ Color 2 ⇒ Color 2
+Tamanho do nome ⇒ Name size ⇒ Tamaño del nombre
+Fundo do nome ⇒ Name background ⇒ Fondo del nombre
+Folga do fundo ⇒ Background padding ⇒ Margen del fondo
+Fundo transparente ⇒ Transparent background ⇒ Fondo transparente
+Onde fica ⇒ Placement ⇒ Ubicación
+Anel degradê ⇒ Gradient ring ⇒ Anillo degradado
+Borda dupla ⇒ Double border ⇒ Borde doble
+Cápsula ⇒ Capsule ⇒ Cápsula
+Janela ⇒ Window ⇒ Ventana
+Polaroide ⇒ Polaroid ⇒ Polaroid
+Cantoneiras ⇒ Corners ⇒ Esquineras
+Fundo deslocado ⇒ Offset background ⇒ Fondo desplazado
+Sem borda ⇒ No border ⇒ Sin borde
+Pílula ⇒ Pill ⇒ Píldora
+Reto ⇒ Square ⇒ Recto
+Sem fundo ⇒ No background ⇒ Sin fondo
+Sobre a borda ⇒ On the edge ⇒ Sobre el borde
+Abaixo ⇒ Below ⇒ Debajo
+Acima ⇒ Above ⇒ Encima
+Buscar qualquer ação ⇒ Search any action ⇒ Buscar cualquier acción
+Claro ou escuro ⇒ Light or dark ⇒ Claro u oscuro
+Nada encontrado. ⇒ Nothing found. ⇒ No se encontró nada.
+Mostrar ou esconder os nomes ⇒ Show or hide names ⇒ Mostrar u ocultar los nombres
+Padrão ⇒ Default ⇒ Estándar
+Placa de vídeo detectada ⇒ Graphics card detected ⇒ Tarjeta gráfica detectada
+tocar ⇒ play ⇒ reproducir
+buscar ações ⇒ search actions ⇒ buscar acciones
+Não salvo ⇒ Not saved ⇒ Sin guardar
+Salvo ⇒ Saved ⇒ Guardado
+Fixar janela ⇒ Pin window ⇒ Fijar ventana
+Soltar janela ⇒ Unpin window ⇒ Soltar ventana
+Arquivo leve ⇒ Small file ⇒ Archivo ligero
+Só áudio ⇒ Audio only ⇒ Solo audio
+Escolha um modelo ou ajuste abaixo. ⇒ Pick a preset or adjust below. ⇒ Elige un modelo o ajusta abajo.
+Editor de vídeo leve, feito para ser direto e rápido. Legendas automáticas no próprio computador e exportação acelerada pela placa de vídeo. ⇒ A lightweight video editor, built to be simple and fast. Automatic captions on your own computer and export accelerated by the graphics card. ⇒ Editor de video ligero, hecho para ser directo y rápido. Subtítulos automáticos en tu propio equipo y exportación acelerada por la tarjeta gráfica.
+Procurar ao abrir o programa ⇒ Check when the program opens ⇒ Buscar al abrir el programa
+Só avisa; nada é instalado sem você mandar. ⇒ It only notifies; nothing is installed unless you ask. ⇒ Solo avisa; nada se instala sin que lo pidas.
+Um produto 1Byte Labs · gratuito e de código aberto ⇒ A 1Byte Labs product · free and open source ⇒ Un producto 1Byte Labs · gratuito y de código abierto
+Procurar atualização ⇒ Check for updates ⇒ Buscar actualización
+Atualizações ⇒ Updates ⇒ Actualizaciones
+Você está usando a versão ⇒ You are using version ⇒ Estás usando la versión
+Procurando… ⇒ Checking… ⇒ Buscando…
+Ainda sem busca automática ⇒ Automatic check not available yet ⇒ Búsqueda automática aún no disponible
+Ela passa a funcionar quando o projeto for publicado no GitHub. ⇒ It starts working once the project is published on GitHub. ⇒ Empezará a funcionar cuando el proyecto se publique en GitHub.
+Não foi possível procurar agora ⇒ Could not check right now ⇒ No se pudo buscar ahora
+Verifique a internet e tente de novo. ⇒ Check your internet connection and try again. ⇒ Revisa la conexión e inténtalo de nuevo.
+Versão nova disponível ⇒ New version available ⇒ Nueva versión disponible
+Abre a página oficial para você baixar e instalar. ⇒ Opens the official page so you can download and install it. ⇒ Abre la página oficial para descargar e instalar.
+Você está na versão mais recente ⇒ You have the latest version ⇒ Tienes la versión más reciente
+Baixar ⇒ Download ⇒ Descargar
+Licenças ⇒ Licenses ⇒ Licencias
+O ZL Cut usa componentes de terceiros, baixados só quando você pede, cada um com a sua própria licença, publicada no site oficial: ffmpeg, whisper.cpp e os modelos Whisper, e os modelos de IA dos Extras. ⇒ ZL Cut uses third-party components, downloaded only when you ask, each under its own license published on its official site: ffmpeg, whisper.cpp and the Whisper models, and the AI models in Extras. ⇒ ZL Cut usa componentes de terceros, descargados solo cuando lo pides, cada uno con su propia licencia publicada en su sitio oficial: ffmpeg, whisper.cpp y los modelos Whisper, y los modelos de IA de Extras.
+veja em Configurações → Sobre ⇒ see Settings → About ⇒ ver en Configuración → Acerca de
+Vídeos ⇒ Videos ⇒ Videos
+Imagens ⇒ Images ⇒ Imágenes
+Áudios ⇒ Audio ⇒ Audios
+Pesquisar por função ou tecla ⇒ Search by action or key ⇒ Buscar por función o tecla
+Nenhum atalho encontrado ⇒ No shortcut found ⇒ No se encontró ningún atajo
+Não consegui salvar no arquivo escolhido. Salvando na pasta do programa. ⇒ Could not save to the chosen file. Saving in the program folder. ⇒ No se pudo guardar en el archivo elegido. Guardando en la carpeta del programa.
+O arquivo escolhido não foi encontrado. Abri a cópia guardada no programa. ⇒ The chosen file was not found. Opened the copy kept by the program. ⇒ No se encontró el archivo elegido. Abrí la copia guardada en el programa.
+A pasta de edição da IA não foi encontrada ⇒ The AI editing folder was not found ⇒ No se encontró la carpeta de edición de la IA
+A pasta de edição da IA não foi encontrada. Escolha a pasta de novo. ⇒ The AI editing folder was not found. Choose the folder again. ⇒ No se encontró la carpeta de edición de la IA. Elige la carpeta de nuevo.
+Fica salva neste projeto. ⇒ Saved with this project. ⇒ Queda guardada en este proyecto.
+Imagem ideal: PNG quadrado de 512 × 512 com fundo transparente. ⇒ Best image: square 512 × 512 PNG with a transparent background. ⇒ Imagen ideal: PNG cuadrado de 512 × 512 con fondo transparente.
+Ícone ⇒ Icon ⇒ Icono
+Ícone à esquerda ⇒ Icon on the left ⇒ Icono a la izquierda
+Ícone à direita ⇒ Icon on the right ⇒ Icono a la derecha
+Sem ícone ⇒ No icon ⇒ Sin icono
+Subir ⇒ Move up ⇒ Subir
+Descer ⇒ Move down ⇒ Bajar
+Minha imagem… ⇒ My image… ⇒ Mi imagen…
+Adicionar texto ⇒ Add text ⇒ Añadir texto
+Ocupar a tela inteira ⇒ Fill the whole screen ⇒ Ocupar toda la pantalla
+Direção ⇒ Direction ⇒ Dirección
+Separador ⇒ Separator ⇒ Separador
+Ex.: URGENTE ⇒ E.g.: URGENT ⇒ Ej.: URGENTE
+Novo texto ⇒ New text ⇒ Texto nuevo
+Nova faixa ⇒ New track ⇒ Pista nueva

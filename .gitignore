@@ -1,0 +1,17 @@
+# só entra o que está liberado aqui
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/THIRD_PARTY_NOTICES.md
+!/*.cs
+!/EditorVideo.csproj
+!/EditorVideo.iss
+!/icon.ico
+!/www/
+!/i18n-src/
+!/installer-art/
+!/brand/
+!/assets/
+installer-art/*_prev.png

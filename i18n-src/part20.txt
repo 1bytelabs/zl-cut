@@ -1,0 +1,85 @@
+Cópia de recuperação ⇒ Recovery copy ⇒ Copia de recuperación
+Os projetos já são salvos sozinhos. Esta cópia extra serve para recuperar o trabalho se o programa fechar de repente. ⇒ Projects are already saved automatically. This extra copy recovers your work if the program closes unexpectedly. ⇒ Los proyectos ya se guardan solos. Esta copia extra sirve para recuperar el trabajo si el programa se cierra de repente.
+Espelhar na horizontal ⇒ Flip horizontally ⇒ Voltear en horizontal
+Espelhar na vertical ⇒ Flip vertically ⇒ Voltear en vertical
+Cor da faixa ⇒ Track color ⇒ Color de la pista
+Agrupar faixas selecionadas ⇒ Group selected tracks ⇒ Agrupar pistas seleccionadas
+▣ Agrupar faixas selecionadas ⇒ ▣ Group selected tracks ⇒ ▣ Agrupar pistas seleccionadas
+▣ Tirar a faixa do grupo ⇒ ▣ Remove track from group ⇒ ▣ Quitar la pista del grupo
+▣ Desfazer o grupo ⇒ ▣ Ungroup ⇒ ▣ Desagrupar
+▣ Agrupar com a faixa de cima ⇒ ▣ Group with track above ⇒ ▣ Agrupar con la pista de arriba
+▣ Agrupar com a faixa de baixo ⇒ ▣ Group with track below ⇒ ▣ Agrupar con la pista de abajo
+✎ Renomear grupo ⇒ ✎ Rename group ⇒ ✎ Renombrar grupo
+Recolher ou abrir o grupo ⇒ Collapse or expand group ⇒ Contraer o abrir el grupo
+Travar/destravar o grupo ⇒ Lock/unlock group ⇒ Bloquear/desbloquear grupo
+Ocultar/mostrar o grupo ⇒ Hide/show group ⇒ Ocultar/mostrar grupo
+Silenciar/ativar o som do grupo ⇒ Mute/unmute group ⇒ Silenciar/activar el grupo
+Personalizado… ⇒ Custom… ⇒ Personalizado…
+Proporção personalizada ⇒ Custom aspect ratio ⇒ Proporción personalizada
+Digite largura e altura, por exemplo 3 e 2, ou o tamanho em pixels (1080 e 1350). ⇒ Type width and height, for example 3 and 2, or the size in pixels (1080 and 1350). ⇒ Escribe ancho y alto, por ejemplo 3 y 2, o el tamaño en píxeles (1080 y 1350).
+Use uma proporção entre 1:4 e 4:1 ⇒ Use a ratio between 1:4 and 4:1 ⇒ Usa una proporción entre 1:4 y 4:1
+Aplicar ⇒ Apply ⇒ Aplicar
+Ampliar ou reduzir o reprodutor (Ctrl + roda do mouse) ⇒ Zoom the player (Ctrl + mouse wheel) ⇒ Ampliar o reducir el reproductor (Ctrl + rueda)
+Zoom in ⇒ Zoom in ⇒ Acercar
+Zoom out ⇒ Zoom out ⇒ Alejar
+Geral ⇒ General ⇒ General
+Edição ⇒ Editing ⇒ Edición
+Armazenamento ⇒ Storage ⇒ Almacenamiento
+Som de exportação pronta ⇒ Export finished sound ⇒ Sonido de exportación lista
+Toca quando o vídeo termina de ser exportado. ⇒ Plays when the video finishes exporting. ⇒ Suena cuando el video termina de exportarse.
+Sininho ⇒ Chime ⇒ Campanilla
+Conquista ⇒ Achievement ⇒ Logro
+Melodia ⇒ Melody ⇒ Melodía
+Brilho ⇒ Sparkle ⇒ Destello
+Ouvir ⇒ Listen ⇒ Escuchar
+Exportando o seu vídeo ⇒ Exporting your video ⇒ Exportando tu video
+Exportação pronta! ⇒ Export complete! ⇒ ¡Exportación lista!
+Decorrido ⇒ Elapsed ⇒ Transcurrido
+Falta cerca de ⇒ About ⇒ Faltan cerca de
+Duração ⇒ Duration ⇒ Duración
+Tamanho ⇒ Size ⇒ Tamaño
+Resolução ⇒ Resolution ⇒ Resolución
+Qualidade ⇒ Quality ⇒ Calidad
+Formato ⇒ Format ⇒ Formato
+Quadros ⇒ Frame rate ⇒ Cuadros
+Salvar em ⇒ Save to ⇒ Guardar en
+Salvo em ⇒ Saved to ⇒ Guardado en
+levou ⇒ took ⇒ tardó
+Abrir pasta ⇒ Open folder ⇒ Abrir carpeta
+Assistir ⇒ Watch ⇒ Ver
+Concluir ⇒ Done ⇒ Terminar
+Buscar ⇒ Search ⇒ Buscar
+Todos ⇒ All ⇒ Todos
+Cores quentes ⇒ Warm colors ⇒ Colores cálidos
+Frios ⇒ Cool ⇒ Fríos
+Vivos ⇒ Vivid ⇒ Vivos
+Preto e branco ⇒ Black and white ⇒ Blanco y negro
+Retrô ⇒ Retro ⇒ Retro
+Cinema ⇒ Cinema ⇒ Cine
+Movimento ⇒ Motion ⇒ Movimiento
+Luz ⇒ Light ⇒ Luz
+Cor ⇒ Color ⇒ Color
+Desfoque ⇒ Blur ⇒ Desenfoque
+Vinheta ⇒ Vignette ⇒ Viñeta
+Básicas ⇒ Basic ⇒ Básicas
+Deslizar ⇒ Slide ⇒ Deslizar
+Restaurar posição, tamanho e cor ⇒ Reset position, size and color ⇒ Restaurar posición, tamaño y color
+Restaurado ⇒ Reset done ⇒ Restaurado
+Foco ⇒ Focus ⇒ Enfoque
+Ajustes do Foco ⇒ Focus settings ⇒ Ajustes del Enfoque
+Aproximar ⇒ Zoom level ⇒ Acercar
+Velocidade ⇒ Speed ⇒ Velocidad
+leva ⇒ takes ⇒ tarda
+No fim ⇒ At the end ⇒ Al final
+Voltar ⇒ Go back ⇒ Volver
+Ficar ⇒ Stay ⇒ Quedarse
+No reprodutor, arraste para desenhar a área. Puxe os cantos para ajustar. A linha amarela mostra o que vai aparecer. ⇒ Drag on the player to draw the area. Pull the corners to adjust. The yellow line shows what will appear. ⇒ Arrastra en el reproductor para dibujar el área. Tira de las esquinas para ajustar. La línea amarilla muestra lo que se verá.
+Ver o efeito ⇒ Preview effect ⇒ Ver el efecto
+Remover este Foco ⇒ Remove this Focus ⇒ Quitar este Enfoque
+Voltar aos detalhes do clipe ⇒ Back to clip details ⇒ Volver a los detalles del clip
+Selecione um clipe de vídeo ou imagem na linha do tempo ⇒ Select a video or image clip on the timeline ⇒ Selecciona un clip de video o imagen en la línea de tiempo
+A faixa está travada ⇒ The track is locked ⇒ La pista está bloqueada
+Não há espaço para outro Foco neste ponto ⇒ No room for another Focus here ⇒ No hay espacio para otro Enfoque aquí
+Desenhe no reprodutor a área que você quer aproximar ⇒ Draw on the player the area you want to zoom into ⇒ Dibuja en el reproductor el área que quieres acercar
+Arraste até o clipe, ou clique para pôr no clipe selecionado, onde está o cursor ⇒ Drag onto a clip, or click to add to the selected clip at the cursor ⇒ Arrastra al clip, o haz clic para ponerlo en el clip seleccionado, donde está el cursor
+Solte o Foco em cima de um clipe de vídeo ou imagem ⇒ Drop Focus onto a video or image clip ⇒ Suelta el Enfoque sobre un clip de video o imagen
