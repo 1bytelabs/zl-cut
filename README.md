@@ -1,8 +1,13 @@
-<p align="center"><img src="./assets/zl-cut-cover.png" alt="ZL Cut — 1Byte Labs" width="100%" /></p>
-
 # ZL Cut
 
-Editor de vídeo leve e gratuito para Windows, da 1Byte Labs.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/capa-clara.png">
+  <img src="assets/capa.png" alt="ZL Cut — 1Byte Labs">
+</picture>
+
+Editor de vídeo leve e gratuito para Windows, com linha do tempo, gravação de tela e webcam e legendas automáticas.
+
+Gratuito e de código aberto, licença MIT.
 
 **[Baixar o instalador](https://github.com/1bytelabs/zl-cut/releases/latest)** · [Apoiar o projeto](https://livepix.gg/1bytelabs) · [1bytelabs.com.br](https://1bytelabs.com.br)
 
@@ -13,26 +18,6 @@ Editor de vídeo leve e gratuito para Windows, da 1Byte Labs.
 - Remover fundo, estabilizar, reduzir ruído, efeitos, transições e cores
 - Exportação usando a placa de vídeo quando disponível
 - Português, inglês e espanhol
-
-## Capturas
-
-![Editor: linha do tempo, reprodutor e detalhes do projeto.](./assets/editor.png)
-*Editor: linha do tempo, reprodutor e detalhes do projeto.*
-
-![Tela inicial: continue de onde parou ou comece um projeto.](./assets/inicio.png)
-*Tela inicial: continue de onde parou ou comece um projeto.*
-
-![Gravação: tela, webcam e narração sem sair do editor.](./assets/gravar.png)
-*Gravação: tela, webcam e narração sem sair do editor.*
-
-![Detalhes do clipe: imagem, áudio, velocidade, animação e cor.](./assets/detalhes.png)
-*Detalhes do clipe: imagem, áudio, velocidade, animação e cor.*
-
-![IA: descreva a edição e a IA do seu computador monta.](./assets/ia-pedir.png)
-*IA: descreva a edição e a IA do seu computador monta.*
-
-![Configurações da IA: funciona só no seu computador.](./assets/ia.png)
-*Configurações da IA: funciona só no seu computador.*
 
 ## Requisitos
 Windows 10 ou 11, 64 bits.
