@@ -44,3 +44,6 @@ dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=
 
 ## Licença
 [MIT](LICENSE). Os componentes de terceiros mantêm as próprias licenças.
+
+## Nome e logo
+O nome "ZL Cut", a logo ZC e a marca 1Byte Labs pertencem à 1Byte Labs e **não fazem parte da licença MIT**. O código pode ser usado, modificado e distribuído conforme a licença, mas uma versão modificada precisa usar outro nome e outra logo, sem dar a entender que é oficial. Compartilhar o instalador oficial, sem alterações, é permitido.
