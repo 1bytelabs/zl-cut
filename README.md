@@ -12,14 +12,14 @@ Gratuito e de código aberto, licença MIT.
 
 <picture><source media="(max-width: 600px)" srcset="assets/readme/t-recursos-m.svg"><img src="assets/readme/t-recursos.svg" width="100%" alt="O que faz" /></picture>
 
-<p><img src="assets/readme/r1.svg" width="340" alt="Linha do tempo com várias faixas de vídeo, áudio, texto, formas e stickers" />
-<img src="assets/readme/r2.svg" width="340" alt="Gravação de tela, webcam (com molduras) e narração na própria tela principal" /></p>
+<p><img src="assets/readme/r1.svg" width="300" alt="Linha do tempo com várias faixas de vídeo, áudio, texto, formas e stickers" />
+<img src="assets/readme/r2.svg" width="300" alt="Gravação de tela, webcam (com molduras) e narração na própria tela principal" /></p>
 
-<p><img src="assets/readme/r3.svg" width="340" alt="Legendas automáticas, no próprio computador" />
-<img src="assets/readme/r4.svg" width="340" alt="Remover fundo, estabilizar, reduzir ruído, efeitos, transições e cores" /></p>
+<p><img src="assets/readme/r3.svg" width="300" alt="Legendas automáticas, no próprio computador" />
+<img src="assets/readme/r4.svg" width="300" alt="Remover fundo, estabilizar, reduzir ruído, efeitos, transições e cores" /></p>
 
-<p><img src="assets/readme/r5.svg" width="340" alt="Exportação usando a placa de vídeo quando disponível" />
-<img src="assets/readme/r6.svg" width="340" alt="Português, inglês e espanhol" /></p>
+<p><img src="assets/readme/r5.svg" width="300" alt="Exportação usando a placa de vídeo quando disponível" />
+<img src="assets/readme/r6.svg" width="300" alt="Português, inglês e espanhol" /></p>
 
 <picture><source media="(max-width: 600px)" srcset="assets/readme/t-telas-m.svg"><img src="assets/readme/t-telas.svg" width="100%" alt="Telas" /></picture>
 
