@@ -1,23 +1,39 @@
-# ZL Cut
+<div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/capa-clara.png">
-  <img src="assets/capa.png" alt="ZL Cut — 1Byte Labs">
-</picture>
+<picture><source media="(max-width: 600px)" srcset="assets/readme/banner-m.svg"><img src="assets/readme/banner.svg" width="100%" alt="ZL CUT — 1Byte Labs" /></picture>
 
 Editor de vídeo leve e gratuito para Windows, com linha do tempo, gravação de tela e webcam e legendas automáticas.
 
 Gratuito e de código aberto, licença MIT.
 
-**[Baixar o instalador](https://github.com/1bytelabs/zl-cut/releases/latest)** · [Apoiar o projeto](https://livepix.gg/1bytelabs) · [1bytelabs.com.br](https://1bytelabs.com.br)
+<a href="https://github.com/1bytelabs/zl-cut/releases/latest"><img src="assets/readme/baixar.svg" width="200" alt="Baixar o instalador" /></a>
+<a href="https://livepix.gg/1bytelabs"><img src="assets/readme/apoiar.svg" width="200" alt="Apoiar o projeto" /></a>
+<a href="https://1bytelabs.com.br"><img src="assets/readme/site.svg" width="200" alt="1bytelabs.com.br" /></a>
 
-## O que faz
-- Linha do tempo com várias faixas de vídeo, áudio, texto, formas e stickers
-- Gravação de tela, webcam (com molduras) e narração na própria tela principal
-- Legendas automáticas, no próprio computador
-- Remover fundo, estabilizar, reduzir ruído, efeitos, transições e cores
-- Exportação usando a placa de vídeo quando disponível
-- Português, inglês e espanhol
+<picture><source media="(max-width: 600px)" srcset="assets/readme/t-recursos-m.svg"><img src="assets/readme/t-recursos.svg" width="100%" alt="O que faz" /></picture>
+
+<p><img src="assets/readme/r1.svg" width="340" alt="Linha do tempo com várias faixas de vídeo, áudio, texto, formas e stickers" />
+<img src="assets/readme/r2.svg" width="340" alt="Gravação de tela, webcam (com molduras) e narração na própria tela principal" /></p>
+
+<p><img src="assets/readme/r3.svg" width="340" alt="Legendas automáticas, no próprio computador" />
+<img src="assets/readme/r4.svg" width="340" alt="Remover fundo, estabilizar, reduzir ruído, efeitos, transições e cores" /></p>
+
+<p><img src="assets/readme/r5.svg" width="340" alt="Exportação usando a placa de vídeo quando disponível" />
+<img src="assets/readme/r6.svg" width="340" alt="Português, inglês e espanhol" /></p>
+
+<picture><source media="(max-width: 600px)" srcset="assets/readme/t-telas-m.svg"><img src="assets/readme/t-telas.svg" width="100%" alt="Telas" /></picture>
+
+<img src="assets/editor.png" width="100%" alt="Editor: linha do tempo, reprodutor e detalhes do projeto." />
+
+<sub>Editor: linha do tempo, reprodutor e detalhes do projeto.</sub>
+
+<img src="assets/gravar.png" width="100%" alt="Gravação: tela, webcam e narração sem sair do editor." />
+
+<sub>Gravação: tela, webcam e narração sem sair do editor.</sub>
+
+<picture><source media="(max-width: 600px)" srcset="assets/readme/t-mais-m.svg"><img src="assets/readme/t-mais.svg" width="100%" alt="Mais informações" /></picture>
+
+</div>
 
 ## Requisitos
 Windows 10 ou 11, 64 bits.
