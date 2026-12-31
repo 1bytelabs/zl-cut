@@ -47,15 +47,15 @@ ffmpeg e os modelos de legenda e de recorte são baixados das fontes oficiais, c
 Precisa do SDK do .NET 8 e, para o instalador, do Inno Setup 6.
 
 Os binários de terceiros não ficam no repositório. Antes de compilar, crie:
-- `engine/whisper-vk/`: `whisper-cli.exe` do [whisper.cpp](https://github.com/ggml-org/whisper.cpp) 1.9.6 compilado com Vulkan
-- `engine/whisper-cpu/`: build oficial do whisper.cpp para processador e o modelo Silero VAD v5.1.2
-- `engine/webview2/MicrosoftEdgeWebview2Setup.exe`: instalador pequeno do [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/)
+- `src/engine/whisper-vk/`: `whisper-cli.exe` do [whisper.cpp](https://github.com/ggml-org/whisper.cpp) 1.9.6 compilado com Vulkan
+- `src/engine/whisper-cpu/`: build oficial do whisper.cpp para processador e o modelo Silero VAD v5.1.2
+- `src/engine/webview2/MicrosoftEdgeWebview2Setup.exe`: instalador pequeno do [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/)
 
 ```powershell
-dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o publish
+dotnet publish src -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o src/publish
 ```
 ```powershell
-& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" EditorVideo.iss
+& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" src\EditorVideo.iss
 ```
 
 ## Licença

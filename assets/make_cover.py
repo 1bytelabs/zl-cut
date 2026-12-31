@@ -3,7 +3,7 @@ import os
 from PIL import Image, ImageDraw, ImageFont
 here=os.path.dirname(os.path.abspath(__file__))
 def f(n,s): return ImageFont.truetype(os.path.join(os.environ['WINDIR'],'Fonts',n),s)
-logo=Image.open(os.path.join(here,'..','brand','ZL-Cut-ZC.png')).convert('RGBA'); logo=logo.crop(logo.getbbox()); logo.thumbnail((220,220),Image.LANCZOS)
+logo=Image.open(os.path.join(here,'..','src','brand','ZL-Cut-ZC.png')).convert('RGBA'); logo=logo.crop(logo.getbbox()); logo.thumbnail((220,220),Image.LANCZOS)
 for nome,titulo,frase,marca in [('capa.png',(230,237,243),(139,148,158),(88,166,255)),('capa-clara.png',(31,35,40),(89,99,110),(9,105,218))]:
     img=Image.new('RGBA',(1200,320),(0,0,0,0)); d=ImageDraw.Draw(img)
     img.alpha_composite(logo,(90,(320-logo.height)//2))

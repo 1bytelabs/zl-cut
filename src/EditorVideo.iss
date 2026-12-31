@@ -5,7 +5,7 @@ AppPublisher=1Byte Labs
 DefaultDirName={code:DefDirName}
 UsePreviousAppDir=no
 DefaultGroupName=ZL Cut
-OutputDir=installer
+OutputDir=..\installer
 OutputBaseFilename=ZLCut-Setup-2.45.0
 SetupIconFile=icon.ico
 UninstallDisplayIcon={app}\ZL-Cut-ZC.ico
@@ -74,7 +74,7 @@ Source: "publish\ZLCut.exe"; DestDir: "{app}"; Flags: ignoreversion; BeforeInsta
 Source: "www\*"; DestDir: "{app}\www"; Flags: ignoreversion recursesubdirs; BeforeInstall: MostraArquivo
 ; ícone com nome próprio: o Windows não reaproveita o ícone antigo guardado em cache
 Source: "icon.ico"; DestDir: "{app}"; DestName: "ZL-Cut-ZC.ico"; Flags: ignoreversion; BeforeInstall: MostraArquivo
-Source: "THIRD_PARTY_NOTICES.md"; DestDir: "{app}"; Flags: ignoreversion; BeforeInstall: MostraArquivo
+Source: "..\THIRD_PARTY_NOTICES.md"; DestDir: "{app}"; Flags: ignoreversion; BeforeInstall: MostraArquivo
 Source: "engine\whisper-vk\*"; DestDir: "{app}\engine\whisper-vk"; Flags: ignoreversion; BeforeInstall: MostraArquivo
 Source: "engine\whisper-cpu\*"; DestDir: "{app}\engine\whisper-cpu"; Flags: ignoreversion; BeforeInstall: MostraArquivo
 Source: "engine\webview2\MicrosoftEdgeWebview2Setup.exe"; DestDir: "{tmp}"; Flags: dontcopy
